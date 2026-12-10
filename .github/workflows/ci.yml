@@ -1,0 +1,43 @@
+name: CI - Tests Python
+
+# Cuándo se ejecutará este workflow
+on:
+  # Cuando se abra o actualice un Pull Request
+  pull_request:
+    branches:
+      - develop
+      - preproduction
+      - main
+
+  # Cuando se integren cambios en estas ramas
+  push:
+    branches:
+      - develop
+      - preproduction
+      - main
+
+jobs:
+  tests:
+    name: Ejecutar tests
+    runs-on: ubuntu-latest
+
+    steps:
+      # Descargar el código del repositorio
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      # Instalar Python
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      # Instalar dependencias
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      # Ejecutar pruebas
+      - name: Ejecutar pytest
+        run: python -m pytest -v
