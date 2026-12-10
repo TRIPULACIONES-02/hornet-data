@@ -20,3 +20,18 @@ def test_health_check():
         "status": "ok",
         "message": "Hornet Data API funcionando correctamente"
     }
+
+
+def test_home():
+    response = client.get("/")
+
+    assert response.status_code == 200
+    assert response.json()["message"] == "Bienvenido a Hornet Data API"
+
+
+def test_api_info():
+    response = client.get("/info")
+
+    assert response.status_code == 200
+    assert response.json()["nombre"] == "Hornet Data API"
+    assert response.json()["framework"] == "FastAPI"
