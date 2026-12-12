@@ -1,0 +1,7120 @@
+{
+  "pesos_ccaa_sector": [
+    {
+      "ccaa": "Andalucía",
+      "sector": "Industria",
+      "peso": 0.007957
+    },
+    {
+      "ccaa": "Aragón",
+      "sector": "Industria",
+      "peso": 0.001695
+    },
+    {
+      "ccaa": "Asturias, Principado de",
+      "sector": "Industria",
+      "peso": 0.000902
+    },
+    {
+      "ccaa": "Balears, Illes",
+      "sector": "Industria",
+      "peso": 0.00136
+    },
+    {
+      "ccaa": "Canarias",
+      "sector": "Industria",
+      "peso": 0.001488
+    },
+    {
+      "ccaa": "Cantabria",
+      "sector": "Industria",
+      "peso": 0.000551
+    },
+    {
+      "ccaa": "Castilla y León",
+      "sector": "Industria",
+      "peso": 0.00308
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "sector": "Industria",
+      "peso": 0.002971
+    },
+    {
+      "ccaa": "Cataluña",
+      "sector": "Industria",
+      "peso": 0.009454
+    },
+    {
+      "ccaa": "Comunitat Valenciana",
+      "sector": "Industria",
+      "peso": 0.006518
+    },
+    {
+      "ccaa": "Extremadura",
+      "sector": "Industria",
+      "peso": 0.001304
+    },
+    {
+      "ccaa": "Galicia",
+      "sector": "Industria",
+      "peso": 0.003117
+    },
+    {
+      "ccaa": "Madrid, Comunidad de",
+      "sector": "Industria",
+      "peso": 0.005275
+    },
+    {
+      "ccaa": "Murcia, Región de",
+      "sector": "Industria",
+      "peso": 0.001971
+    },
+    {
+      "ccaa": "Navarra,Comunidad Foral de",
+      "sector": "Industria",
+      "peso": 0.001124
+    },
+    {
+      "ccaa": "País Vasco",
+      "sector": "Industria",
+      "peso": 0.002874
+    },
+    {
+      "ccaa": "Rioja, La",
+      "sector": "Industria",
+      "peso": 0.000606
+    },
+    {
+      "ccaa": "Andalucía",
+      "sector": "Construcción",
+      "peso": 0.017515
+    },
+    {
+      "ccaa": "Aragón",
+      "sector": "Construcción",
+      "peso": 0.003095
+    },
+    {
+      "ccaa": "Asturias, Principado de",
+      "sector": "Construcción",
+      "peso": 0.002229
+    },
+    {
+      "ccaa": "Balears, Illes",
+      "sector": "Construcción",
+      "peso": 0.005345
+    },
+    {
+      "ccaa": "Canarias",
+      "sector": "Construcción",
+      "peso": 0.0045
+    },
+    {
+      "ccaa": "Cantabria",
+      "sector": "Construcción",
+      "peso": 0.001584
+    },
+    {
+      "ccaa": "Castilla y León",
+      "sector": "Construcción",
+      "peso": 0.006223
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "sector": "Construcción",
+      "peso": 0.005701
+    },
+    {
+      "ccaa": "Cataluña",
+      "sector": "Construcción",
+      "peso": 0.020627
+    },
+    {
+      "ccaa": "Comunitat Valenciana",
+      "sector": "Construcción",
+      "peso": 0.013304
+    },
+    {
+      "ccaa": "Extremadura",
+      "sector": "Construcción",
+      "peso": 0.002342
+    },
+    {
+      "ccaa": "Galicia",
+      "sector": "Construcción",
+      "peso": 0.007454
+    },
+    {
+      "ccaa": "Madrid, Comunidad de",
+      "sector": "Construcción",
+      "peso": 0.016465
+    },
+    {
+      "ccaa": "Murcia, Región de",
+      "sector": "Construcción",
+      "peso": 0.003372
+    },
+    {
+      "ccaa": "Navarra,Comunidad Foral de",
+      "sector": "Construcción",
+      "peso": 0.001668
+    },
+    {
+      "ccaa": "País Vasco",
+      "sector": "Construcción",
+      "peso": 0.005431
+    },
+    {
+      "ccaa": "Rioja, La",
+      "sector": "Construcción",
+      "peso": 0.000734
+    },
+    {
+      "ccaa": "Andalucía",
+      "sector": "Comercio",
+      "peso": 0.036293
+    },
+    {
+      "ccaa": "Aragón",
+      "sector": "Comercio",
+      "peso": 0.0046
+    },
+    {
+      "ccaa": "Asturias, Principado de",
+      "sector": "Comercio",
+      "peso": 0.003583
+    },
+    {
+      "ccaa": "Balears, Illes",
+      "sector": "Comercio",
+      "peso": 0.004312
+    },
+    {
+      "ccaa": "Canarias",
+      "sector": "Comercio",
+      "peso": 0.007803
+    },
+    {
+      "ccaa": "Cantabria",
+      "sector": "Comercio",
+      "peso": 0.002051
+    },
+    {
+      "ccaa": "Castilla y León",
+      "sector": "Comercio",
+      "peso": 0.009267
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "sector": "Comercio",
+      "peso": 0.008403
+    },
+    {
+      "ccaa": "Cataluña",
+      "sector": "Comercio",
+      "peso": 0.032044
+    },
+    {
+      "ccaa": "Comunitat Valenciana",
+      "sector": "Comercio",
+      "peso": 0.022123
+    },
+    {
+      "ccaa": "Extremadura",
+      "sector": "Comercio",
+      "peso": 0.00499
+    },
+    {
+      "ccaa": "Galicia",
+      "sector": "Comercio",
+      "peso": 0.011479
+    },
+    {
+      "ccaa": "Madrid, Comunidad de",
+      "sector": "Comercio",
+      "peso": 0.023782
+    },
+    {
+      "ccaa": "Murcia, Región de",
+      "sector": "Comercio",
+      "peso": 0.006499
+    },
+    {
+      "ccaa": "Navarra,Comunidad Foral de",
+      "sector": "Comercio",
+      "peso": 0.002386
+    },
+    {
+      "ccaa": "País Vasco",
+      "sector": "Comercio",
+      "peso": 0.007716
+    },
+    {
+      "ccaa": "Rioja, La",
+      "sector": "Comercio",
+      "peso": 0.001307
+    },
+    {
+      "ccaa": "Andalucía",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.009553
+    },
+    {
+      "ccaa": "Aragón",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.001932
+    },
+    {
+      "ccaa": "Asturias, Principado de",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.00139
+    },
+    {
+      "ccaa": "Balears, Illes",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.001608
+    },
+    {
+      "ccaa": "Canarias",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.003043
+    },
+    {
+      "ccaa": "Cantabria",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.000724
+    },
+    {
+      "ccaa": "Castilla y León",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.002782
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.002777
+    },
+    {
+      "ccaa": "Cataluña",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.012777
+    },
+    {
+      "ccaa": "Comunitat Valenciana",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.006141
+    },
+    {
+      "ccaa": "Extremadura",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.00105
+    },
+    {
+      "ccaa": "Galicia",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.003537
+    },
+    {
+      "ccaa": "Madrid, Comunidad de",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.01116
+    },
+    {
+      "ccaa": "Murcia, Región de",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.0016
+    },
+    {
+      "ccaa": "Navarra,Comunidad Foral de",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.000982
+    },
+    {
+      "ccaa": "País Vasco",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.002755
+    },
+    {
+      "ccaa": "Rioja, La",
+      "sector": "Transporte y Almacenamiento",
+      "peso": 0.000312
+    },
+    {
+      "ccaa": "Andalucía",
+      "sector": "Hostelería",
+      "peso": 0.014824
+    },
+    {
+      "ccaa": "Aragón",
+      "sector": "Hostelería",
+      "peso": 0.002141
+    },
+    {
+      "ccaa": "Asturias, Principado de",
+      "sector": "Hostelería",
+      "peso": 0.002166
+    },
+    {
+      "ccaa": "Balears, Illes",
+      "sector": "Hostelería",
+      "peso": 0.003094
+    },
+    {
+      "ccaa": "Canarias",
+      "sector": "Hostelería",
+      "peso": 0.004579
+    },
+    {
+      "ccaa": "Cantabria",
+      "sector": "Hostelería",
+      "peso": 0.001235
+    },
+    {
+      "ccaa": "Castilla y León",
+      "sector": "Hostelería",
+      "peso": 0.004541
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "sector": "Hostelería",
+      "peso": 0.003039
+    },
+    {
+      "ccaa": "Cataluña",
+      "sector": "Hostelería",
+      "peso": 0.01291
+    },
+    {
+      "ccaa": "Comunitat Valenciana",
+      "sector": "Hostelería",
+      "peso": 0.009168
+    },
+    {
+      "ccaa": "Extremadura",
+      "sector": "Hostelería",
+      "peso": 0.001846
+    },
+    {
+      "ccaa": "Galicia",
+      "sector": "Hostelería",
+      "peso": 0.005191
+    },
+    {
+      "ccaa": "Madrid, Comunidad de",
+      "sector": "Hostelería",
+      "peso": 0.008382
+    },
+    {
+      "ccaa": "Murcia, Región de",
+      "sector": "Hostelería",
+      "peso": 0.002129
+    },
+    {
+      "ccaa": "Navarra,Comunidad Foral de",
+      "sector": "Hostelería",
+      "peso": 0.000942
+    },
+    {
+      "ccaa": "País Vasco",
+      "sector": "Hostelería",
+      "peso": 0.003748
+    },
+    {
+      "ccaa": "Rioja, La",
+      "sector": "Hostelería",
+      "peso": 0.000574
+    },
+    {
+      "ccaa": "Andalucía",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.014327
+    },
+    {
+      "ccaa": "Aragón",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.002208
+    },
+    {
+      "ccaa": "Asturias, Principado de",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.001785
+    },
+    {
+      "ccaa": "Balears, Illes",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.002194
+    },
+    {
+      "ccaa": "Canarias",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.004018
+    },
+    {
+      "ccaa": "Cantabria",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.001081
+    },
+    {
+      "ccaa": "Castilla y León",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.003457
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.0027
+    },
+    {
+      "ccaa": "Cataluña",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.016622
+    },
+    {
+      "ccaa": "Comunitat Valenciana",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.009408
+    },
+    {
+      "ccaa": "Extremadura",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.001589
+    },
+    {
+      "ccaa": "Galicia",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.004902
+    },
+    {
+      "ccaa": "Madrid, Comunidad de",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.016461
+    },
+    {
+      "ccaa": "Murcia, Región de",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.002376
+    },
+    {
+      "ccaa": "Navarra,Comunidad Foral de",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.001078
+    },
+    {
+      "ccaa": "País Vasco",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.004199
+    },
+    {
+      "ccaa": "Rioja, La",
+      "sector": "Educación, Sanidad y Servicios sociales",
+      "peso": 0.000504
+    },
+    {
+      "ccaa": "Andalucía",
+      "sector": "Resto de servicios",
+      "peso": 0.063149
+    },
+    {
+      "ccaa": "Aragón",
+      "sector": "Resto de servicios",
+      "peso": 0.010064
+    },
+    {
+      "ccaa": "Asturias, Principado de",
+      "sector": "Resto de servicios",
+      "peso": 0.007504
+    },
+    {
+      "ccaa": "Balears, Illes",
+      "sector": "Resto de servicios",
+      "peso": 0.013367
+    },
+    {
+      "ccaa": "Canarias",
+      "sector": "Resto de servicios",
+      "peso": 0.01877
+    },
+    {
+      "ccaa": "Cantabria",
+      "sector": "Resto de servicios",
+      "peso": 0.004381
+    },
+    {
+      "ccaa": "Castilla y León",
+      "sector": "Resto de servicios",
+      "peso": 0.01566
+    },
+    {
+      "ccaa": "Castilla-La Mancha",
+      "sector": "Resto de servicios",
+      "peso": 0.011957
+    },
+    {
+      "ccaa": "Cataluña",
+      "sector": "Resto de servicios",
+      "peso": 0.080254
+    },
+    {
+      "ccaa": "Comunitat Valenciana",
+      "sector": "Resto de servicios",
+      "peso": 0.045991
+    },
+    {
+      "ccaa": "Extremadura",
+      "sector": "Resto de servicios",
+      "peso": 0.00633
+    },
+    {
+      "ccaa": "Galicia",
+      "sector": "Resto de servicios",
+      "peso": 0.020917
+    },
+    {
+      "ccaa": "Madrid, Comunidad de",
+      "sector": "Resto de servicios",
+      "peso": 0.077893
+    },
+    {
+      "ccaa": "Murcia, Región de",
+      "sector": "Resto de servicios",
+      "peso": 0.010496
+    },
+    {
+      "ccaa": "Navarra,Comunidad Foral de",
+      "sector": "Resto de servicios",
+      "peso": 0.004648
+    },
+    {
+      "ccaa": "País Vasco",
+      "sector": "Resto de servicios",
+      "peso": 0.014131
+    },
+    {
+      "ccaa": "Rioja, La",
+      "sector": "Resto de servicios",
+      "peso": 0.002466
+    }
+  ],
+  "municipios_por_ccaa": {
+    "Andalucía": [
+      {
+        "municipio": "Adra",
+        "provincia": "Almería",
+        "lat": 36.7493,
+        "lon": -3.01455,
+        "poblacion": 25579
+      },
+      {
+        "municipio": "Albox",
+        "provincia": "Almería",
+        "lat": 37.38968,
+        "lon": -2.14684,
+        "poblacion": 12872
+      },
+      {
+        "municipio": "Almería",
+        "provincia": "Almería",
+        "lat": 36.84011,
+        "lon": -2.46767,
+        "poblacion": 204772
+      },
+      {
+        "municipio": "Berja",
+        "provincia": "Almería",
+        "lat": 36.84643,
+        "lon": -2.94945,
+        "poblacion": 12997
+      },
+      {
+        "municipio": "Cuevas del Almanzora",
+        "provincia": "Almería",
+        "lat": 37.29706,
+        "lon": -1.88134,
+        "poblacion": 15435
+      },
+      {
+        "municipio": "Garrucha",
+        "provincia": "Almería",
+        "lat": 37.17939,
+        "lon": -1.82188,
+        "poblacion": 10823
+      },
+      {
+        "municipio": "Huércal de Almería",
+        "provincia": "Almería",
+        "lat": 36.87875,
+        "lon": -2.44164,
+        "poblacion": 18763
+      },
+      {
+        "municipio": "Huércal-Overa",
+        "provincia": "Almería",
+        "lat": 37.39055,
+        "lon": -1.94353,
+        "poblacion": 20801
+      },
+      {
+        "municipio": "Níjar",
+        "provincia": "Almería",
+        "lat": 36.96578,
+        "lon": -2.20661,
+        "poblacion": 32772
+      },
+      {
+        "municipio": "Pulpí",
+        "provincia": "Almería",
+        "lat": 37.41206,
+        "lon": -1.74514,
+        "poblacion": 12462
+      },
+      {
+        "municipio": "Roquetas de Mar",
+        "provincia": "Almería",
+        "lat": 36.76431,
+        "lon": -2.61497,
+        "poblacion": 110054
+      },
+      {
+        "municipio": "Vera",
+        "provincia": "Almería",
+        "lat": 37.24695,
+        "lon": -1.86831,
+        "poblacion": 20193
+      },
+      {
+        "municipio": "Vícar",
+        "provincia": "Almería",
+        "lat": 36.83102,
+        "lon": -2.64319,
+        "poblacion": 29104
+      },
+      {
+        "municipio": "El Ejido",
+        "provincia": "Almería",
+        "lat": 36.77484,
+        "lon": -2.81274,
+        "poblacion": 90617
+      },
+      {
+        "municipio": "Algeciras",
+        "provincia": "Cádiz",
+        "lat": 36.13198,
+        "lon": -5.44764,
+        "poblacion": 126500
+      },
+      {
+        "municipio": "Arcos de la Frontera",
+        "provincia": "Cádiz",
+        "lat": 36.74815,
+        "lon": -5.80677,
+        "poblacion": 31281
+      },
+      {
+        "municipio": "Barbate",
+        "provincia": "Cádiz",
+        "lat": 36.19288,
+        "lon": -5.91888,
+        "poblacion": 22686
+      },
+      {
+        "municipio": "Los Barrios",
+        "provincia": "Cádiz",
+        "lat": 36.18567,
+        "lon": -5.49296,
+        "poblacion": 24588
+      },
+      {
+        "municipio": "Cádiz",
+        "provincia": "Cádiz",
+        "lat": 36.52959,
+        "lon": -6.29295,
+        "poblacion": 110123
+      },
+      {
+        "municipio": "Conil de la Frontera",
+        "provincia": "Cádiz",
+        "lat": 36.277,
+        "lon": -6.08802,
+        "poblacion": 24133
+      },
+      {
+        "municipio": "Chiclana de la Frontera",
+        "provincia": "Cádiz",
+        "lat": 36.4196,
+        "lon": -6.14935,
+        "poblacion": 90997
+      },
+      {
+        "municipio": "Chipiona",
+        "provincia": "Cádiz",
+        "lat": 36.74096,
+        "lon": -6.43594,
+        "poblacion": 20078
+      },
+      {
+        "municipio": "Jerez de la Frontera",
+        "provincia": "Cádiz",
+        "lat": 36.68268,
+        "lon": -6.13825,
+        "poblacion": 215025
+      },
+      {
+        "municipio": "La Línea de la Concepción",
+        "provincia": "Cádiz",
+        "lat": 36.15965,
+        "lon": -5.3509,
+        "poblacion": 65420
+      },
+      {
+        "municipio": "Medina Sidonia",
+        "provincia": "Cádiz",
+        "lat": 36.45606,
+        "lon": -5.92759,
+        "poblacion": 11870
+      },
+      {
+        "municipio": "El Puerto de Santa María",
+        "provincia": "Cádiz",
+        "lat": 36.60046,
+        "lon": -6.2254,
+        "poblacion": 90242
+      },
+      {
+        "municipio": "Puerto Real",
+        "provincia": "Cádiz",
+        "lat": 36.52887,
+        "lon": -6.19231,
+        "poblacion": 42472
+      },
+      {
+        "municipio": "Rota",
+        "provincia": "Cádiz",
+        "lat": 36.61695,
+        "lon": -6.35802,
+        "poblacion": 29620
+      },
+      {
+        "municipio": "San Fernando",
+        "provincia": "Cádiz",
+        "lat": 36.46487,
+        "lon": -6.19866,
+        "poblacion": 93490
+      },
+      {
+        "municipio": "Sanlúcar de Barrameda",
+        "provincia": "Cádiz",
+        "lat": 36.77573,
+        "lon": -6.35464,
+        "poblacion": 69952
+      },
+      {
+        "municipio": "San Roque",
+        "provincia": "Cádiz",
+        "lat": 36.21028,
+        "lon": -5.39167,
+        "poblacion": 34873
+      },
+      {
+        "municipio": "Tarifa",
+        "provincia": "Cádiz",
+        "lat": 36.01172,
+        "lon": -5.60205,
+        "poblacion": 18627
+      },
+      {
+        "municipio": "Ubrique",
+        "provincia": "Cádiz",
+        "lat": 36.67746,
+        "lon": -5.44314,
+        "poblacion": 16624
+      },
+      {
+        "municipio": "Vejer de la Frontera",
+        "provincia": "Cádiz",
+        "lat": 36.25335,
+        "lon": -5.96299,
+        "poblacion": 13117
+      },
+      {
+        "municipio": "Villamartín",
+        "provincia": "Cádiz",
+        "lat": 36.86121,
+        "lon": -5.6415,
+        "poblacion": 12264
+      },
+      {
+        "municipio": "Aguilar de la Frontera",
+        "provincia": "Córdoba",
+        "lat": 37.51487,
+        "lon": -4.65625,
+        "poblacion": 13119
+      },
+      {
+        "municipio": "Baena",
+        "provincia": "Córdoba",
+        "lat": 37.61443,
+        "lon": -4.32633,
+        "poblacion": 18335
+      },
+      {
+        "municipio": "Cabra",
+        "provincia": "Córdoba",
+        "lat": 37.47335,
+        "lon": -4.44244,
+        "poblacion": 19986
+      },
+      {
+        "municipio": "La Carlota",
+        "provincia": "Córdoba",
+        "lat": 37.67363,
+        "lon": -4.93269,
+        "poblacion": 14520
+      },
+      {
+        "municipio": "Córdoba",
+        "provincia": "Córdoba",
+        "lat": 37.8852,
+        "lon": -4.77624,
+        "poblacion": 324159
+      },
+      {
+        "municipio": "Lucena",
+        "provincia": "Córdoba",
+        "lat": 37.40881,
+        "lon": -4.48568,
+        "poblacion": 43410
+      },
+      {
+        "municipio": "Montilla",
+        "provincia": "Córdoba",
+        "lat": 37.5863,
+        "lon": -4.64001,
+        "poblacion": 22192
+      },
+      {
+        "municipio": "Palma del Río",
+        "provincia": "Córdoba",
+        "lat": 37.70168,
+        "lon": -5.28366,
+        "poblacion": 20535
+      },
+      {
+        "municipio": "Peñarroya-Pueblonuevo",
+        "provincia": "Córdoba",
+        "lat": 38.29975,
+        "lon": -5.26857,
+        "poblacion": 10252
+      },
+      {
+        "municipio": "Pozoblanco",
+        "provincia": "Córdoba",
+        "lat": 38.37721,
+        "lon": -4.84819,
+        "poblacion": 16918
+      },
+      {
+        "municipio": "Priego de Córdoba",
+        "provincia": "Córdoba",
+        "lat": 37.43895,
+        "lon": -4.19499,
+        "poblacion": 21731
+      },
+      {
+        "municipio": "Puente Genil",
+        "provincia": "Córdoba",
+        "lat": 37.38765,
+        "lon": -4.77862,
+        "poblacion": 29977
+      },
+      {
+        "municipio": "Albolote",
+        "provincia": "Granada",
+        "lat": 37.23058,
+        "lon": -3.65729,
+        "poblacion": 19770
+      },
+      {
+        "municipio": "Alhendín",
+        "provincia": "Granada",
+        "lat": 37.10793,
+        "lon": -3.64594,
+        "poblacion": 10507
+      },
+      {
+        "municipio": "Almuñécar",
+        "provincia": "Granada",
+        "lat": 36.73384,
+        "lon": -3.69116,
+        "poblacion": 28011
+      },
+      {
+        "municipio": "Armilla",
+        "provincia": "Granada",
+        "lat": 37.14282,
+        "lon": -3.62782,
+        "poblacion": 25259
+      },
+      {
+        "municipio": "Atarfe",
+        "provincia": "Granada",
+        "lat": 37.22271,
+        "lon": -3.6865,
+        "poblacion": 20952
+      },
+      {
+        "municipio": "Baza",
+        "provincia": "Granada",
+        "lat": 37.49062,
+        "lon": -2.77431,
+        "poblacion": 20657
+      },
+      {
+        "municipio": "Churriana de la Vega",
+        "provincia": "Granada",
+        "lat": 37.14769,
+        "lon": -3.64603,
+        "poblacion": 16911
+      },
+      {
+        "municipio": "Granada",
+        "provincia": "Granada",
+        "lat": 37.17429,
+        "lon": -3.59869,
+        "poblacion": 235294
+      },
+      {
+        "municipio": "Guadix",
+        "provincia": "Granada",
+        "lat": 37.3006,
+        "lon": -3.13534,
+        "poblacion": 18877
+      },
+      {
+        "municipio": "Huétor Tájar",
+        "provincia": "Granada",
+        "lat": 37.19406,
+        "lon": -4.04692,
+        "poblacion": 10760
+      },
+      {
+        "municipio": "Huétor Vega",
+        "provincia": "Granada",
+        "lat": 37.14564,
+        "lon": -3.56962,
+        "poblacion": 12276
+      },
+      {
+        "municipio": "Loja",
+        "provincia": "Granada",
+        "lat": 37.16639,
+        "lon": -4.14996,
+        "poblacion": 20923
+      },
+      {
+        "municipio": "Maracena",
+        "provincia": "Granada",
+        "lat": 37.20753,
+        "lon": -3.63295,
+        "poblacion": 22372
+      },
+      {
+        "municipio": "Motril",
+        "provincia": "Granada",
+        "lat": 36.74535,
+        "lon": -3.52046,
+        "poblacion": 60160
+      },
+      {
+        "municipio": "Ogíjares",
+        "provincia": "Granada",
+        "lat": 37.12006,
+        "lon": -3.60691,
+        "poblacion": 15242
+      },
+      {
+        "municipio": "Peligros",
+        "provincia": "Granada",
+        "lat": 37.23082,
+        "lon": -3.62863,
+        "poblacion": 11705
+      },
+      {
+        "municipio": "Salobreña",
+        "provincia": "Granada",
+        "lat": 36.74672,
+        "lon": -3.58724,
+        "poblacion": 12711
+      },
+      {
+        "municipio": "Santa Fe",
+        "provincia": "Granada",
+        "lat": 37.18957,
+        "lon": -3.71815,
+        "poblacion": 15526
+      },
+      {
+        "municipio": "La Zubia",
+        "provincia": "Granada",
+        "lat": 37.12062,
+        "lon": -3.58498,
+        "poblacion": 20398
+      },
+      {
+        "municipio": "Las Gabias",
+        "provincia": "Granada",
+        "lat": 37.13647,
+        "lon": -3.66926,
+        "poblacion": 23763
+      },
+      {
+        "municipio": "Vegas del Genil",
+        "provincia": "Granada",
+        "lat": 37.17165,
+        "lon": -3.66745,
+        "poblacion": 12433
+      },
+      {
+        "municipio": "Aljaraque",
+        "provincia": "Huelva",
+        "lat": 37.27103,
+        "lon": -7.02155,
+        "poblacion": 22772
+      },
+      {
+        "municipio": "Almonte",
+        "provincia": "Huelva",
+        "lat": 37.26231,
+        "lon": -6.51821,
+        "poblacion": 25236
+      },
+      {
+        "municipio": "Ayamonte",
+        "provincia": "Huelva",
+        "lat": 37.21433,
+        "lon": -7.40902,
+        "poblacion": 22238
+      },
+      {
+        "municipio": "Bollullos Par del Condado",
+        "provincia": "Huelva",
+        "lat": 37.3359,
+        "lon": -6.53542,
+        "poblacion": 14377
+      },
+      {
+        "municipio": "Cartaya",
+        "provincia": "Huelva",
+        "lat": 37.28291,
+        "lon": -7.15512,
+        "poblacion": 21639
+      },
+      {
+        "municipio": "Gibraleón",
+        "provincia": "Huelva",
+        "lat": 37.37473,
+        "lon": -6.97044,
+        "poblacion": 13432
+      },
+      {
+        "municipio": "Huelva",
+        "provincia": "Huelva",
+        "lat": 37.25654,
+        "lon": -6.94957,
+        "poblacion": 143774
+      },
+      {
+        "municipio": "Isla Cristina",
+        "provincia": "Huelva",
+        "lat": 37.19943,
+        "lon": -7.32506,
+        "poblacion": 21617
+      },
+      {
+        "municipio": "Lepe",
+        "provincia": "Huelva",
+        "lat": 37.25411,
+        "lon": -7.20325,
+        "poblacion": 29869
+      },
+      {
+        "municipio": "Moguer",
+        "provincia": "Huelva",
+        "lat": 37.27457,
+        "lon": -6.83853,
+        "poblacion": 24014
+      },
+      {
+        "municipio": "La Palma del Condado",
+        "provincia": "Huelva",
+        "lat": 37.38777,
+        "lon": -6.55345,
+        "poblacion": 10858
+      },
+      {
+        "municipio": "Palos de la Frontera",
+        "provincia": "Huelva",
+        "lat": 37.22838,
+        "lon": -6.8934,
+        "poblacion": 13289
+      },
+      {
+        "municipio": "Punta Umbría",
+        "provincia": "Huelva",
+        "lat": 37.18247,
+        "lon": -6.96714,
+        "poblacion": 16274
+      },
+      {
+        "municipio": "San Juan del Puerto",
+        "provincia": "Huelva",
+        "lat": 37.3141,
+        "lon": -6.84087,
+        "poblacion": 10006
+      },
+      {
+        "municipio": "Valverde del Camino",
+        "provincia": "Huelva",
+        "lat": 37.57321,
+        "lon": -6.75348,
+        "poblacion": 12739
+      },
+      {
+        "municipio": "Alcalá la Real",
+        "provincia": "Jaén",
+        "lat": 37.46348,
+        "lon": -3.92507,
+        "poblacion": 21577
+      },
+      {
+        "municipio": "Alcaudete",
+        "provincia": "Jaén",
+        "lat": 37.59097,
+        "lon": -4.08671,
+        "poblacion": 10182
+      },
+      {
+        "municipio": "Andújar",
+        "provincia": "Jaén",
+        "lat": 38.03658,
+        "lon": -4.05438,
+        "poblacion": 35677
+      },
+      {
+        "municipio": "Baeza",
+        "provincia": "Jaén",
+        "lat": 37.99352,
+        "lon": -3.46964,
+        "poblacion": 15567
+      },
+      {
+        "municipio": "Bailén",
+        "provincia": "Jaén",
+        "lat": 38.09599,
+        "lon": -3.77484,
+        "poblacion": 17128
+      },
+      {
+        "municipio": "La Carolina",
+        "provincia": "Jaén",
+        "lat": 38.27438,
+        "lon": -3.61529,
+        "poblacion": 14692
+      },
+      {
+        "municipio": "Jaén",
+        "provincia": "Jaén",
+        "lat": 37.76458,
+        "lon": -3.79087,
+        "poblacion": 112119
+      },
+      {
+        "municipio": "Jódar",
+        "provincia": "Jaén",
+        "lat": 37.84424,
+        "lon": -3.35288,
+        "poblacion": 11279
+      },
+      {
+        "municipio": "Linares",
+        "provincia": "Jaén",
+        "lat": 38.0938,
+        "lon": -3.63611,
+        "poblacion": 55689
+      },
+      {
+        "municipio": "Mancha Real",
+        "provincia": "Jaén",
+        "lat": 37.78644,
+        "lon": -3.61259,
+        "poblacion": 11479
+      },
+      {
+        "municipio": "Martos",
+        "provincia": "Jaén",
+        "lat": 37.72283,
+        "lon": -3.9659,
+        "poblacion": 24441
+      },
+      {
+        "municipio": "Mengíbar",
+        "provincia": "Jaén",
+        "lat": 37.96834,
+        "lon": -3.80856,
+        "poblacion": 10278
+      },
+      {
+        "municipio": "Torredelcampo",
+        "provincia": "Jaén",
+        "lat": 37.77045,
+        "lon": -3.89696,
+        "poblacion": 13894
+      },
+      {
+        "municipio": "Torredonjimeno",
+        "provincia": "Jaén",
+        "lat": 37.76576,
+        "lon": -3.95887,
+        "poblacion": 13217
+      },
+      {
+        "municipio": "Úbeda",
+        "provincia": "Jaén",
+        "lat": 38.00822,
+        "lon": -3.36845,
+        "poblacion": 33605
+      },
+      {
+        "municipio": "Villacarrillo",
+        "provincia": "Jaén",
+        "lat": 38.11535,
+        "lon": -3.08731,
+        "poblacion": 10323
+      },
+      {
+        "municipio": "Alhaurín de la Torre",
+        "provincia": "Málaga",
+        "lat": 36.66167,
+        "lon": -4.56556,
+        "poblacion": 45324
+      },
+      {
+        "municipio": "Alhaurín el Grande",
+        "provincia": "Málaga",
+        "lat": 36.64192,
+        "lon": -4.69161,
+        "poblacion": 27610
+      },
+      {
+        "municipio": "Álora",
+        "provincia": "Málaga",
+        "lat": 36.82288,
+        "lon": -4.70698,
+        "poblacion": 13639
+      },
+      {
+        "municipio": "Antequera",
+        "provincia": "Málaga",
+        "lat": 37.01944,
+        "lon": -4.56246,
+        "poblacion": 41823
+      },
+      {
+        "municipio": "Benalmádena",
+        "provincia": "Málaga",
+        "lat": 36.59501,
+        "lon": -4.57337,
+        "poblacion": 78787
+      },
+      {
+        "municipio": "Cártama",
+        "provincia": "Málaga",
+        "lat": 36.71057,
+        "lon": -4.63238,
+        "poblacion": 29264
+      },
+      {
+        "municipio": "Coín",
+        "provincia": "Málaga",
+        "lat": 36.6583,
+        "lon": -4.76103,
+        "poblacion": 26474
+      },
+      {
+        "municipio": "Estepona",
+        "provincia": "Málaga",
+        "lat": 36.42478,
+        "lon": -5.14982,
+        "poblacion": 79593
+      },
+      {
+        "municipio": "Fuengirola",
+        "provincia": "Málaga",
+        "lat": 36.53712,
+        "lon": -4.62692,
+        "poblacion": 84857
+      },
+      {
+        "municipio": "Málaga",
+        "provincia": "Málaga",
+        "lat": 36.72026,
+        "lon": -4.41498,
+        "poblacion": 597173
+      },
+      {
+        "municipio": "Manilva",
+        "provincia": "Málaga",
+        "lat": 36.3769,
+        "lon": -5.24923,
+        "poblacion": 18044
+      },
+      {
+        "municipio": "Marbella",
+        "provincia": "Málaga",
+        "lat": 36.51052,
+        "lon": -4.88514,
+        "poblacion": 160478
+      },
+      {
+        "municipio": "Mijas",
+        "provincia": "Málaga",
+        "lat": 36.59658,
+        "lon": -4.63675,
+        "poblacion": 94320
+      },
+      {
+        "municipio": "Nerja",
+        "provincia": "Málaga",
+        "lat": 36.74546,
+        "lon": -3.87678,
+        "poblacion": 22062
+      },
+      {
+        "municipio": "Pizarra",
+        "provincia": "Málaga",
+        "lat": 36.76538,
+        "lon": -4.70875,
+        "poblacion": 10383
+      },
+      {
+        "municipio": "Rincón de la Victoria",
+        "provincia": "Málaga",
+        "lat": 36.71604,
+        "lon": -4.28536,
+        "poblacion": 52355
+      },
+      {
+        "municipio": "Ronda",
+        "provincia": "Málaga",
+        "lat": 36.73703,
+        "lon": -5.16491,
+        "poblacion": 33708
+      },
+      {
+        "municipio": "Torrox",
+        "provincia": "Málaga",
+        "lat": 36.75847,
+        "lon": -3.95265,
+        "poblacion": 21795
+      },
+      {
+        "municipio": "Vélez-Málaga",
+        "provincia": "Málaga",
+        "lat": 36.78134,
+        "lon": -4.1043,
+        "poblacion": 87798
+      },
+      {
+        "municipio": "Torremolinos",
+        "provincia": "Málaga",
+        "lat": 36.62136,
+        "lon": -4.50775,
+        "poblacion": 71270
+      },
+      {
+        "municipio": "Alcalá de Guadaíra",
+        "provincia": "Sevilla",
+        "lat": 37.3338,
+        "lon": -5.84925,
+        "poblacion": 77718
+      },
+      {
+        "municipio": "Alcalá del Río",
+        "provincia": "Sevilla",
+        "lat": 37.51809,
+        "lon": -5.97856,
+        "poblacion": 12353
+      },
+      {
+        "municipio": "La Algaba",
+        "provincia": "Sevilla",
+        "lat": 37.46187,
+        "lon": -6.01397,
+        "poblacion": 16862
+      },
+      {
+        "municipio": "Arahal",
+        "provincia": "Sevilla",
+        "lat": 37.26249,
+        "lon": -5.5453,
+        "poblacion": 19558
+      },
+      {
+        "municipio": "Bollullos de la Mitación",
+        "provincia": "Sevilla",
+        "lat": 37.34055,
+        "lon": -6.1388,
+        "poblacion": 11443
+      },
+      {
+        "municipio": "Bormujos",
+        "provincia": "Sevilla",
+        "lat": 37.37227,
+        "lon": -6.07112,
+        "poblacion": 23086
+      },
+      {
+        "municipio": "Brenes",
+        "provincia": "Sevilla",
+        "lat": 37.55079,
+        "lon": -5.87287,
+        "poblacion": 12931
+      },
+      {
+        "municipio": "Las Cabezas de San Juan",
+        "provincia": "Sevilla",
+        "lat": 36.98161,
+        "lon": -5.94011,
+        "poblacion": 16393
+      },
+      {
+        "municipio": "Camas",
+        "provincia": "Sevilla",
+        "lat": 37.40089,
+        "lon": -6.0329,
+        "poblacion": 29191
+      },
+      {
+        "municipio": "Cantillana",
+        "provincia": "Sevilla",
+        "lat": 37.6087,
+        "lon": -5.82588,
+        "poblacion": 10768
+      },
+      {
+        "municipio": "Carmona",
+        "provincia": "Sevilla",
+        "lat": 37.47237,
+        "lon": -5.63805,
+        "poblacion": 30408
+      },
+      {
+        "municipio": "Castilleja de la Cuesta",
+        "provincia": "Sevilla",
+        "lat": 37.38697,
+        "lon": -6.05229,
+        "poblacion": 17068
+      },
+      {
+        "municipio": "Coria del Río",
+        "provincia": "Sevilla",
+        "lat": 37.28514,
+        "lon": -6.05157,
+        "poblacion": 31292
+      },
+      {
+        "municipio": "Dos Hermanas",
+        "provincia": "Sevilla",
+        "lat": 37.28375,
+        "lon": -5.92234,
+        "poblacion": 142463
+      },
+      {
+        "municipio": "Écija",
+        "provincia": "Sevilla",
+        "lat": 37.54181,
+        "lon": -5.07967,
+        "poblacion": 39797
+      },
+      {
+        "municipio": "Espartinas",
+        "provincia": "Sevilla",
+        "lat": 37.38017,
+        "lon": -6.12296,
+        "poblacion": 16574
+      },
+      {
+        "municipio": "Estepa",
+        "provincia": "Sevilla",
+        "lat": 37.29168,
+        "lon": -4.8781,
+        "poblacion": 12437
+      },
+      {
+        "municipio": "Gelves",
+        "provincia": "Sevilla",
+        "lat": 37.33404,
+        "lon": -6.02602,
+        "poblacion": 10558
+      },
+      {
+        "municipio": "Gines",
+        "provincia": "Sevilla",
+        "lat": 37.38713,
+        "lon": -6.07799,
+        "poblacion": 13660
+      },
+      {
+        "municipio": "Guillena",
+        "provincia": "Sevilla",
+        "lat": 37.5393,
+        "lon": -6.05213,
+        "poblacion": 14251
+      },
+      {
+        "municipio": "Lebrija",
+        "provincia": "Sevilla",
+        "lat": 36.91967,
+        "lon": -6.07861,
+        "poblacion": 27767
+      },
+      {
+        "municipio": "Lora del Río",
+        "provincia": "Sevilla",
+        "lat": 37.65452,
+        "lon": -5.53083,
+        "poblacion": 18215
+      },
+      {
+        "municipio": "Mairena del Alcor",
+        "provincia": "Sevilla",
+        "lat": 37.37317,
+        "lon": -5.74774,
+        "poblacion": 24354
+      },
+      {
+        "municipio": "Mairena del Aljarafe",
+        "provincia": "Sevilla",
+        "lat": 37.34462,
+        "lon": -6.06502,
+        "poblacion": 48032
+      },
+      {
+        "municipio": "Marchena",
+        "provincia": "Sevilla",
+        "lat": 37.32992,
+        "lon": -5.41604,
+        "poblacion": 19416
+      },
+      {
+        "municipio": "Morón de la Frontera",
+        "provincia": "Sevilla",
+        "lat": 37.12221,
+        "lon": -5.45185,
+        "poblacion": 27200
+      },
+      {
+        "municipio": "Osuna",
+        "provincia": "Sevilla",
+        "lat": 37.23709,
+        "lon": -5.10299,
+        "poblacion": 17390
+      },
+      {
+        "municipio": "Los Palacios y Villafranca",
+        "provincia": "Sevilla",
+        "lat": 37.15846,
+        "lon": -5.92453,
+        "poblacion": 38778
+      },
+      {
+        "municipio": "Pilas",
+        "provincia": "Sevilla",
+        "lat": 37.30149,
+        "lon": -6.30242,
+        "poblacion": 14251
+      },
+      {
+        "municipio": "La Puebla de Cazalla",
+        "provincia": "Sevilla",
+        "lat": 37.22243,
+        "lon": -5.31062,
+        "poblacion": 10837
+      },
+      {
+        "municipio": "La Puebla del Río",
+        "provincia": "Sevilla",
+        "lat": 37.26754,
+        "lon": -6.06252,
+        "poblacion": 11897
+      },
+      {
+        "municipio": "La Rinconada",
+        "provincia": "Sevilla",
+        "lat": 37.48772,
+        "lon": -5.97943,
+        "poblacion": 40747
+      },
+      {
+        "municipio": "San Juan de Aznalfarache",
+        "provincia": "Sevilla",
+        "lat": 37.35974,
+        "lon": -6.02784,
+        "poblacion": 23455
+      },
+      {
+        "municipio": "Sanlúcar la Mayor",
+        "provincia": "Sevilla",
+        "lat": 37.38571,
+        "lon": -6.20166,
+        "poblacion": 14633
+      },
+      {
+        "municipio": "Sevilla",
+        "provincia": "Sevilla",
+        "lat": 37.38864,
+        "lon": -5.99448,
+        "poblacion": 688714
+      },
+      {
+        "municipio": "Tomares",
+        "provincia": "Sevilla",
+        "lat": 37.37393,
+        "lon": -6.04507,
+        "poblacion": 25577
+      },
+      {
+        "municipio": "Utrera",
+        "provincia": "Sevilla",
+        "lat": 37.18318,
+        "lon": -5.78124,
+        "poblacion": 52489
+      },
+      {
+        "municipio": "El Viso del Alcor",
+        "provincia": "Sevilla",
+        "lat": 37.38842,
+        "lon": -5.71891,
+        "poblacion": 19473
+      }
+    ],
+    "Aragón": [
+      {
+        "municipio": "Barbastro",
+        "provincia": "Huesca",
+        "lat": 42.03688,
+        "lon": 0.12338,
+        "poblacion": 17799
+      },
+      {
+        "municipio": "Binéfar",
+        "provincia": "Huesca",
+        "lat": 41.8516,
+        "lon": 0.29317,
+        "poblacion": 10169
+      },
+      {
+        "municipio": "Fraga",
+        "provincia": "Huesca",
+        "lat": 41.52126,
+        "lon": 0.35216,
+        "poblacion": 15400
+      },
+      {
+        "municipio": "Huesca",
+        "provincia": "Huesca",
+        "lat": 42.14063,
+        "lon": -0.40902,
+        "poblacion": 55033
+      },
+      {
+        "municipio": "Jaca",
+        "provincia": "Huesca",
+        "lat": 42.569,
+        "lon": -0.54951,
+        "poblacion": 14012
+      },
+      {
+        "municipio": "Monzón",
+        "provincia": "Huesca",
+        "lat": 41.91085,
+        "lon": 0.19246,
+        "poblacion": 18465
+      },
+      {
+        "municipio": "Alcañiz",
+        "provincia": "Teruel",
+        "lat": 41.05032,
+        "lon": -0.13266,
+        "poblacion": 16447
+      },
+      {
+        "municipio": "Teruel",
+        "provincia": "Teruel",
+        "lat": 40.34354,
+        "lon": -1.10803,
+        "poblacion": 36521
+      },
+      {
+        "municipio": "Calatayud",
+        "provincia": "Zaragoza",
+        "lat": 41.35315,
+        "lon": -1.64185,
+        "poblacion": 20152
+      },
+      {
+        "municipio": "Caspe",
+        "provincia": "Zaragoza",
+        "lat": 41.23654,
+        "lon": -0.03962,
+        "poblacion": 10405
+      },
+      {
+        "municipio": "Cuarte de Huerva",
+        "provincia": "Zaragoza",
+        "lat": 41.59164,
+        "lon": -0.93235,
+        "poblacion": 15380
+      },
+      {
+        "municipio": "Ejea de los Caballeros",
+        "provincia": "Zaragoza",
+        "lat": 42.12666,
+        "lon": -1.13853,
+        "poblacion": 17219
+      },
+      {
+        "municipio": "Tarazona",
+        "provincia": "Zaragoza",
+        "lat": 41.90519,
+        "lon": -1.72729,
+        "poblacion": 10872
+      },
+      {
+        "municipio": "Utebo",
+        "provincia": "Zaragoza",
+        "lat": 41.70982,
+        "lon": -0.99828,
+        "poblacion": 19135
+      },
+      {
+        "municipio": "Zaragoza",
+        "provincia": "Zaragoza",
+        "lat": 41.65621,
+        "lon": -0.87732,
+        "poblacion": 699007
+      }
+    ],
+    "Asturias, Principado de": [
+      {
+        "municipio": "Aller",
+        "provincia": "Asturias",
+        "lat": 43.16105,
+        "lon": -5.62242,
+        "poblacion": 10007
+      },
+      {
+        "municipio": "Avilés",
+        "provincia": "Asturias",
+        "lat": 43.55569,
+        "lon": -5.92189,
+        "poblacion": 75915
+      },
+      {
+        "municipio": "Cangas del Narcea",
+        "provincia": "Asturias",
+        "lat": 43.1761,
+        "lon": -6.54895,
+        "poblacion": 11290
+      },
+      {
+        "municipio": "Carreño",
+        "provincia": "Asturias",
+        "lat": 43.59022,
+        "lon": -5.76363,
+        "poblacion": 10296
+      },
+      {
+        "municipio": "Castrillón",
+        "provincia": "Asturias",
+        "lat": 43.55956,
+        "lon": -5.97769,
+        "poblacion": 21986
+      },
+      {
+        "municipio": "Corvera de Asturias",
+        "provincia": "Asturias",
+        "lat": 43.52602,
+        "lon": -5.87395,
+        "poblacion": 15793
+      },
+      {
+        "municipio": "Gijón",
+        "provincia": "Asturias",
+        "lat": 43.54505,
+        "lon": -5.66213,
+        "poblacion": 271259
+      },
+      {
+        "municipio": "Gozón",
+        "provincia": "Asturias",
+        "lat": 43.61349,
+        "lon": -5.79383,
+        "poblacion": 10396
+      },
+      {
+        "municipio": "Langreo",
+        "provincia": "Asturias",
+        "lat": 43.29543,
+        "lon": -5.68402,
+        "poblacion": 38615
+      },
+      {
+        "municipio": "Laviana",
+        "provincia": "Asturias",
+        "lat": 43.24712,
+        "lon": -5.56394,
+        "poblacion": 12393
+      },
+      {
+        "municipio": "Lena",
+        "provincia": "Asturias",
+        "lat": 43.15784,
+        "lon": -5.82914,
+        "poblacion": 10411
+      },
+      {
+        "municipio": "Valdés",
+        "provincia": "Asturias",
+        "lat": 43.54406,
+        "lon": -6.53602,
+        "poblacion": 10763
+      },
+      {
+        "municipio": "Llanera",
+        "provincia": "Asturias",
+        "lat": 43.43966,
+        "lon": -5.85075,
+        "poblacion": 14010
+      },
+      {
+        "municipio": "Llanes",
+        "provincia": "Asturias",
+        "lat": 43.42119,
+        "lon": -4.75564,
+        "poblacion": 13529
+      },
+      {
+        "municipio": "Mieres",
+        "provincia": "Asturias",
+        "lat": 43.24879,
+        "lon": -5.77266,
+        "poblacion": 36368
+      },
+      {
+        "municipio": "Oviedo",
+        "provincia": "Asturias",
+        "lat": 43.36052,
+        "lon": -5.84463,
+        "poblacion": 223576
+      },
+      {
+        "municipio": "San Martín del Rey Aurelio",
+        "provincia": "Asturias",
+        "lat": 43.27535,
+        "lon": -5.6049,
+        "poblacion": 15526
+      },
+      {
+        "municipio": "Siero",
+        "provincia": "Asturias",
+        "lat": 43.39258,
+        "lon": -5.66056,
+        "poblacion": 52997
+      },
+      {
+        "municipio": "Villaviciosa",
+        "provincia": "Asturias",
+        "lat": 43.48143,
+        "lon": -5.43313,
+        "poblacion": 15386
+      }
+    ],
+    "Balears, Illes": [
+      {
+        "municipio": "Alaior",
+        "provincia": "Illes Balears",
+        "lat": 39.93416,
+        "lon": 4.13975,
+        "poblacion": 10356
+      },
+      {
+        "municipio": "Alcúdia",
+        "provincia": "Illes Balears",
+        "lat": 39.85295,
+        "lon": 3.12115,
+        "poblacion": 22459
+      },
+      {
+        "municipio": "Andratx",
+        "provincia": "Illes Balears",
+        "lat": 39.57631,
+        "lon": 2.42455,
+        "poblacion": 12424
+      },
+      {
+        "municipio": "Calvià",
+        "provincia": "Illes Balears",
+        "lat": 39.56361,
+        "lon": 2.50528,
+        "poblacion": 54082
+      },
+      {
+        "municipio": "Campos",
+        "provincia": "Illes Balears",
+        "lat": 39.43054,
+        "lon": 3.01815,
+        "poblacion": 12510
+      },
+      {
+        "municipio": "Capdepera",
+        "provincia": "Illes Balears",
+        "lat": 39.70269,
+        "lon": 3.43216,
+        "poblacion": 13298
+      },
+      {
+        "municipio": "Ciutadella de Menorca",
+        "provincia": "Illes Balears",
+        "lat": 40.00081,
+        "lon": 3.83534,
+        "poblacion": 32719
+      },
+      {
+        "municipio": "Felanitx",
+        "provincia": "Illes Balears",
+        "lat": 39.46872,
+        "lon": 3.14918,
+        "poblacion": 19215
+      },
+      {
+        "municipio": "Formentera",
+        "provincia": "Illes Balears",
+        "lat": 38.70534,
+        "lon": 1.42872,
+        "poblacion": 11690
+      },
+      {
+        "municipio": "Eivissa",
+        "provincia": "Illes Balears",
+        "lat": 38.90719,
+        "lon": 1.43796,
+        "poblacion": 54628
+      },
+      {
+        "municipio": "Inca",
+        "provincia": "Illes Balears",
+        "lat": 39.72127,
+        "lon": 2.91012,
+        "poblacion": 36076
+      },
+      {
+        "municipio": "Llucmajor",
+        "provincia": "Illes Balears",
+        "lat": 39.49104,
+        "lon": 2.89158,
+        "poblacion": 40450
+      },
+      {
+        "municipio": "Maó",
+        "provincia": "Illes Balears",
+        "lat": 39.88976,
+        "lon": 4.2643,
+        "poblacion": 30986
+      },
+      {
+        "municipio": "Manacor",
+        "provincia": "Illes Balears",
+        "lat": 39.56915,
+        "lon": 3.20772,
+        "poblacion": 49275
+      },
+      {
+        "municipio": "Marratxí",
+        "provincia": "Illes Balears",
+        "lat": 39.62198,
+        "lon": 2.75022,
+        "poblacion": 40434
+      },
+      {
+        "municipio": "Palma",
+        "provincia": "Illes Balears",
+        "lat": 39.56908,
+        "lon": 2.65043,
+        "poblacion": 443196
+      },
+      {
+        "municipio": "Pollença",
+        "provincia": "Illes Balears",
+        "lat": 39.87841,
+        "lon": 3.0147,
+        "poblacion": 17801
+      },
+      {
+        "municipio": "Sa Pobla",
+        "provincia": "Illes Balears",
+        "lat": 39.76979,
+        "lon": 3.02479,
+        "poblacion": 15106
+      },
+      {
+        "municipio": "Sant Antoni de Portmany",
+        "provincia": "Illes Balears",
+        "lat": 38.97901,
+        "lon": 1.30042,
+        "poblacion": 29455
+      },
+      {
+        "municipio": "Sant Josep de sa Talaia",
+        "provincia": "Illes Balears",
+        "lat": 38.9213,
+        "lon": 1.29437,
+        "poblacion": 30702
+      },
+      {
+        "municipio": "Santa Eulària des Riu",
+        "provincia": "Illes Balears",
+        "lat": 38.98511,
+        "lon": 1.53332,
+        "poblacion": 42496
+      },
+      {
+        "municipio": "Santa Margalida",
+        "provincia": "Illes Balears",
+        "lat": 39.70309,
+        "lon": 3.10127,
+        "poblacion": 14137
+      },
+      {
+        "municipio": "Santanyí",
+        "provincia": "Illes Balears",
+        "lat": 39.35433,
+        "lon": 3.12835,
+        "poblacion": 12928
+      },
+      {
+        "municipio": "Sóller",
+        "provincia": "Illes Balears",
+        "lat": 39.76609,
+        "lon": 2.71495,
+        "poblacion": 13996
+      },
+      {
+        "municipio": "Son Servera",
+        "provincia": "Illes Balears",
+        "lat": 39.6211,
+        "lon": 3.36032,
+        "poblacion": 12583
+      }
+    ],
+    "Canarias": [
+      {
+        "municipio": "Agüimes",
+        "provincia": "Las Palmas",
+        "lat": 27.90383,
+        "lon": -15.44577,
+        "poblacion": 33875
+      },
+      {
+        "municipio": "Antigua",
+        "provincia": "Las Palmas",
+        "lat": 28.42344,
+        "lon": -14.01395,
+        "poblacion": 14027
+      },
+      {
+        "municipio": "Arrecife",
+        "provincia": "Las Palmas",
+        "lat": 28.95943,
+        "lon": -13.54666,
+        "poblacion": 70265
+      },
+      {
+        "municipio": "Arucas",
+        "provincia": "Las Palmas",
+        "lat": 28.11861,
+        "lon": -15.52538,
+        "poblacion": 39193
+      },
+      {
+        "municipio": "Gáldar",
+        "provincia": "Las Palmas",
+        "lat": 28.14562,
+        "lon": -15.65321,
+        "poblacion": 25167
+      },
+      {
+        "municipio": "Ingenio",
+        "provincia": "Las Palmas",
+        "lat": 27.9196,
+        "lon": -15.44359,
+        "poblacion": 32846
+      },
+      {
+        "municipio": "Mogán",
+        "provincia": "Las Palmas",
+        "lat": 27.88394,
+        "lon": -15.72384,
+        "poblacion": 21403
+      },
+      {
+        "municipio": "La Oliva",
+        "provincia": "Las Palmas",
+        "lat": 28.61024,
+        "lon": -13.92773,
+        "poblacion": 29864
+      },
+      {
+        "municipio": "Pájara",
+        "provincia": "Las Palmas",
+        "lat": 28.35098,
+        "lon": -14.10787,
+        "poblacion": 21254
+      },
+      {
+        "municipio": "Las Palmas de Gran Canaria",
+        "provincia": "Las Palmas",
+        "lat": 28.12492,
+        "lon": -15.42847,
+        "poblacion": 384023
+      },
+      {
+        "municipio": "Puerto del Rosario",
+        "provincia": "Las Palmas",
+        "lat": 28.49877,
+        "lon": -13.85971,
+        "poblacion": 46182
+      },
+      {
+        "municipio": "San Bartolomé",
+        "provincia": "Las Palmas",
+        "lat": 29.00144,
+        "lon": -13.61407,
+        "poblacion": 19744
+      },
+      {
+        "municipio": "San Bartolomé de Tirajana",
+        "provincia": "Las Palmas",
+        "lat": 27.92499,
+        "lon": -15.57288,
+        "poblacion": 54925
+      },
+      {
+        "municipio": "Santa Brígida",
+        "provincia": "Las Palmas",
+        "lat": 28.03384,
+        "lon": -15.49918,
+        "poblacion": 18790
+      },
+      {
+        "municipio": "Santa Lucía de Tirajana",
+        "provincia": "Las Palmas",
+        "lat": 27.91206,
+        "lon": -15.54064,
+        "poblacion": 79506
+      },
+      {
+        "municipio": "Santa María de Guía de Gran Canaria",
+        "provincia": "Las Palmas",
+        "lat": 28.13894,
+        "lon": -15.6329,
+        "poblacion": 14334
+      },
+      {
+        "municipio": "Teguise",
+        "provincia": "Las Palmas",
+        "lat": 29.05723,
+        "lon": -13.56133,
+        "poblacion": 23946
+      },
+      {
+        "municipio": "Telde",
+        "provincia": "Las Palmas",
+        "lat": 28.00322,
+        "lon": -15.4147,
+        "poblacion": 104933
+      },
+      {
+        "municipio": "Teror",
+        "provincia": "Las Palmas",
+        "lat": 28.05955,
+        "lon": -15.54842,
+        "poblacion": 13244
+      },
+      {
+        "municipio": "Tías",
+        "provincia": "Las Palmas",
+        "lat": 28.95221,
+        "lon": -13.65435,
+        "poblacion": 21671
+      },
+      {
+        "municipio": "Tuineje",
+        "provincia": "Las Palmas",
+        "lat": 28.32474,
+        "lon": -14.04948,
+        "poblacion": 16948
+      },
+      {
+        "municipio": "Yaiza",
+        "provincia": "Las Palmas",
+        "lat": 28.95248,
+        "lon": -13.76449,
+        "poblacion": 18698
+      },
+      {
+        "municipio": "Adeje",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.12266,
+        "lon": -16.7242,
+        "poblacion": 50612
+      },
+      {
+        "municipio": "Arona",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.09999,
+        "lon": -16.68069,
+        "poblacion": 89036
+      },
+      {
+        "municipio": "Candelaria",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.35524,
+        "lon": -16.37003,
+        "poblacion": 29240
+      },
+      {
+        "municipio": "Granadilla de Abona",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.12267,
+        "lon": -16.57661,
+        "poblacion": 59126
+      },
+      {
+        "municipio": "Guía de Isora",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.20928,
+        "lon": -16.77853,
+        "poblacion": 22846
+      },
+      {
+        "municipio": "Güímar",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.31416,
+        "lon": -16.41138,
+        "poblacion": 22010
+      },
+      {
+        "municipio": "Icod de los Vinos",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.36776,
+        "lon": -16.71932,
+        "poblacion": 24675
+      },
+      {
+        "municipio": "San Cristóbal de La Laguna",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.48721,
+        "lon": -16.31403,
+        "poblacion": 161927
+      },
+      {
+        "municipio": "Los Llanos de Aridane",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.65859,
+        "lon": -17.91319,
+        "poblacion": 20662
+      },
+      {
+        "municipio": "La Orotava",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.38907,
+        "lon": -16.52472,
+        "poblacion": 42669
+      },
+      {
+        "municipio": "Puerto de la Cruz",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.41791,
+        "lon": -16.5483,
+        "poblacion": 31589
+      },
+      {
+        "municipio": "Los Realejos",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.38163,
+        "lon": -16.58398,
+        "poblacion": 38161
+      },
+      {
+        "municipio": "El Rosario",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.45098,
+        "lon": -16.36718,
+        "poblacion": 18028
+      },
+      {
+        "municipio": "San Miguel de Abona",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.09676,
+        "lon": -16.616,
+        "poblacion": 24307
+      },
+      {
+        "municipio": "Santa Cruz de la Palma",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.68334,
+        "lon": -17.7647,
+        "poblacion": 15763
+      },
+      {
+        "municipio": "Santa Cruz de Tenerife",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.47001,
+        "lon": -16.25449,
+        "poblacion": 211498
+      },
+      {
+        "municipio": "Santa Úrsula",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.42512,
+        "lon": -16.49151,
+        "poblacion": 15450
+      },
+      {
+        "municipio": "Santiago del Teide",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.29743,
+        "lon": -16.81548,
+        "poblacion": 12656
+      },
+      {
+        "municipio": "Tacoronte",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.48091,
+        "lon": -16.41275,
+        "poblacion": 24694
+      },
+      {
+        "municipio": "Tegueste",
+        "provincia": "Santa Cruz de Tenerife",
+        "lat": 28.52267,
+        "lon": -16.33656,
+        "poblacion": 11513
+      }
+    ],
+    "Cantabria": [
+      {
+        "municipio": "El Astillero",
+        "provincia": "Cantabria",
+        "lat": 43.40025,
+        "lon": -3.81911,
+        "poblacion": 18445
+      },
+      {
+        "municipio": "Camargo",
+        "provincia": "Cantabria",
+        "lat": 43.42353,
+        "lon": -3.85508,
+        "poblacion": 30557
+      },
+      {
+        "municipio": "Castro-Urdiales",
+        "provincia": "Cantabria",
+        "lat": 43.38375,
+        "lon": -3.21767,
+        "poblacion": 33392
+      },
+      {
+        "municipio": "Los Corrales de Buelna",
+        "provincia": "Cantabria",
+        "lat": 43.25561,
+        "lon": -4.06831,
+        "poblacion": 10950
+      },
+      {
+        "municipio": "Laredo",
+        "provincia": "Cantabria",
+        "lat": 43.40989,
+        "lon": -3.41432,
+        "poblacion": 10675
+      },
+      {
+        "municipio": "Piélagos",
+        "provincia": "Cantabria",
+        "lat": 43.35606,
+        "lon": -3.95658,
+        "poblacion": 26859
+      },
+      {
+        "municipio": "Santa Cruz de Bezana",
+        "provincia": "Cantabria",
+        "lat": 43.44044,
+        "lon": -3.90472,
+        "poblacion": 13886
+      },
+      {
+        "municipio": "Santander",
+        "provincia": "Cantabria",
+        "lat": 43.46234,
+        "lon": -3.80999,
+        "poblacion": 175082
+      },
+      {
+        "municipio": "Santoña",
+        "provincia": "Cantabria",
+        "lat": 43.44487,
+        "lon": -3.45617,
+        "poblacion": 10881
+      },
+      {
+        "municipio": "Torrelavega",
+        "provincia": "Cantabria",
+        "lat": 43.34911,
+        "lon": -4.05064,
+        "poblacion": 51668
+      }
+    ],
+    "Castilla y León": [
+      {
+        "municipio": "Ávila",
+        "provincia": "Ávila",
+        "lat": 40.65681,
+        "lon": -4.70007,
+        "poblacion": 59480
+      },
+      {
+        "municipio": "Aranda de Duero",
+        "provincia": "Burgos",
+        "lat": 41.67019,
+        "lon": -3.68969,
+        "poblacion": 33904
+      },
+      {
+        "municipio": "Burgos",
+        "provincia": "Burgos",
+        "lat": 42.34058,
+        "lon": -3.70218,
+        "poblacion": 178370
+      },
+      {
+        "municipio": "Miranda de Ebro",
+        "provincia": "Burgos",
+        "lat": 42.68286,
+        "lon": -2.95239,
+        "poblacion": 36617
+      },
+      {
+        "municipio": "Astorga",
+        "provincia": "León",
+        "lat": 42.4542,
+        "lon": -6.05296,
+        "poblacion": 10300
+      },
+      {
+        "municipio": "La Bañeza",
+        "provincia": "León",
+        "lat": 42.29998,
+        "lon": -5.89705,
+        "poblacion": 10326
+      },
+      {
+        "municipio": "León",
+        "provincia": "León",
+        "lat": 42.59763,
+        "lon": -5.57423,
+        "poblacion": 124091
+      },
+      {
+        "municipio": "Ponferrada",
+        "provincia": "León",
+        "lat": 42.5455,
+        "lon": -6.59065,
+        "poblacion": 63112
+      },
+      {
+        "municipio": "San Andrés del Rabanedo",
+        "provincia": "León",
+        "lat": 42.60715,
+        "lon": -5.6049,
+        "poblacion": 29996
+      },
+      {
+        "municipio": "Villaquilambre",
+        "provincia": "León",
+        "lat": 42.6389,
+        "lon": -5.55768,
+        "poblacion": 18968
+      },
+      {
+        "municipio": "Palencia",
+        "provincia": "Palencia",
+        "lat": 42.01112,
+        "lon": -4.5328,
+        "poblacion": 77369
+      },
+      {
+        "municipio": "Béjar",
+        "provincia": "Salamanca",
+        "lat": 40.3878,
+        "lon": -5.77281,
+        "poblacion": 11990
+      },
+      {
+        "municipio": "Ciudad Rodrigo",
+        "provincia": "Salamanca",
+        "lat": 40.59724,
+        "lon": -6.53318,
+        "poblacion": 11733
+      },
+      {
+        "municipio": "Salamanca",
+        "provincia": "Salamanca",
+        "lat": 40.9655,
+        "lon": -5.66363,
+        "poblacion": 145583
+      },
+      {
+        "municipio": "Santa Marta de Tormes",
+        "provincia": "Salamanca",
+        "lat": 40.94901,
+        "lon": -5.63087,
+        "poblacion": 14949
+      },
+      {
+        "municipio": "El Espinar",
+        "provincia": "Segovia",
+        "lat": 40.71863,
+        "lon": -4.24746,
+        "poblacion": 10410
+      },
+      {
+        "municipio": "Segovia",
+        "provincia": "Segovia",
+        "lat": 40.95056,
+        "lon": -4.12423,
+        "poblacion": 52189
+      },
+      {
+        "municipio": "Soria",
+        "provincia": "Soria",
+        "lat": 41.76303,
+        "lon": -2.46407,
+        "poblacion": 40941
+      },
+      {
+        "municipio": "Arroyo de la Encomienda",
+        "provincia": "Valladolid",
+        "lat": 41.62621,
+        "lon": -4.7733,
+        "poblacion": 22778
+      },
+      {
+        "municipio": "Laguna de Duero",
+        "provincia": "Valladolid",
+        "lat": 41.58212,
+        "lon": -4.72149,
+        "poblacion": 22999
+      },
+      {
+        "municipio": "Medina del Campo",
+        "provincia": "Valladolid",
+        "lat": 41.30785,
+        "lon": -4.9158,
+        "poblacion": 20238
+      },
+      {
+        "municipio": "Valladolid",
+        "provincia": "Valladolid",
+        "lat": 41.65252,
+        "lon": -4.72869,
+        "poblacion": 301798
+      },
+      {
+        "municipio": "Benavente",
+        "provincia": "Zamora",
+        "lat": 42.00336,
+        "lon": -5.67768,
+        "poblacion": 17276
+      },
+      {
+        "municipio": "Zamora",
+        "provincia": "Zamora",
+        "lat": 41.5039,
+        "lon": -5.74702,
+        "poblacion": 59857
+      }
+    ],
+    "Castilla-La Mancha": [
+      {
+        "municipio": "Albacete",
+        "provincia": "Albacete",
+        "lat": 38.99613,
+        "lon": -1.85568,
+        "poblacion": 175068
+      },
+      {
+        "municipio": "Almansa",
+        "provincia": "Albacete",
+        "lat": 38.87007,
+        "lon": -1.09367,
+        "poblacion": 24603
+      },
+      {
+        "municipio": "Caudete",
+        "provincia": "Albacete",
+        "lat": 38.70385,
+        "lon": -0.98902,
+        "poblacion": 10481
+      },
+      {
+        "municipio": "Hellín",
+        "provincia": "Albacete",
+        "lat": 38.51225,
+        "lon": -1.70243,
+        "poblacion": 30911
+      },
+      {
+        "municipio": "La Roda",
+        "provincia": "Albacete",
+        "lat": 39.20769,
+        "lon": -2.15739,
+        "poblacion": 15792
+      },
+      {
+        "municipio": "Villarrobledo",
+        "provincia": "Albacete",
+        "lat": 39.26442,
+        "lon": -2.60438,
+        "poblacion": 25418
+      },
+      {
+        "municipio": "Alcázar de San Juan",
+        "provincia": "Ciudad Real",
+        "lat": 39.38907,
+        "lon": -3.21053,
+        "poblacion": 31907
+      },
+      {
+        "municipio": "Bolaños de Calatrava",
+        "provincia": "Ciudad Real",
+        "lat": 38.90592,
+        "lon": -3.66668,
+        "poblacion": 12121
+      },
+      {
+        "municipio": "Campo de Criptana",
+        "provincia": "Ciudad Real",
+        "lat": 39.40525,
+        "lon": -3.12541,
+        "poblacion": 12883
+      },
+      {
+        "municipio": "Ciudad Real",
+        "provincia": "Ciudad Real",
+        "lat": 38.9849,
+        "lon": -3.92849,
+        "poblacion": 76087
+      },
+      {
+        "municipio": "Daimiel",
+        "provincia": "Ciudad Real",
+        "lat": 39.06936,
+        "lon": -3.61239,
+        "poblacion": 17741
+      },
+      {
+        "municipio": "Manzanares",
+        "provincia": "Ciudad Real",
+        "lat": 38.99608,
+        "lon": -3.37184,
+        "poblacion": 17699
+      },
+      {
+        "municipio": "Miguelturra",
+        "provincia": "Ciudad Real",
+        "lat": 38.96467,
+        "lon": -3.88941,
+        "poblacion": 15890
+      },
+      {
+        "municipio": "Puertollano",
+        "provincia": "Ciudad Real",
+        "lat": 38.68661,
+        "lon": -4.11107,
+        "poblacion": 45699
+      },
+      {
+        "municipio": "Socuéllamos",
+        "provincia": "Ciudad Real",
+        "lat": 39.28648,
+        "lon": -2.79259,
+        "poblacion": 12236
+      },
+      {
+        "municipio": "La Solana",
+        "provincia": "Ciudad Real",
+        "lat": 38.94218,
+        "lon": -3.23877,
+        "poblacion": 15214
+      },
+      {
+        "municipio": "Tomelloso",
+        "provincia": "Ciudad Real",
+        "lat": 39.15878,
+        "lon": -3.02153,
+        "poblacion": 37185
+      },
+      {
+        "municipio": "Valdepeñas",
+        "provincia": "Ciudad Real",
+        "lat": 38.76019,
+        "lon": -3.38522,
+        "poblacion": 30698
+      },
+      {
+        "municipio": "Cuenca",
+        "provincia": "Cuenca",
+        "lat": 40.07785,
+        "lon": -2.13008,
+        "poblacion": 53761
+      },
+      {
+        "municipio": "Tarancón",
+        "provincia": "Cuenca",
+        "lat": 40.01302,
+        "lon": -3.00414,
+        "poblacion": 17207
+      },
+      {
+        "municipio": "Alovera",
+        "provincia": "Guadalajara",
+        "lat": 40.59504,
+        "lon": -3.2482,
+        "poblacion": 14533
+      },
+      {
+        "municipio": "Azuqueca de Henares",
+        "provincia": "Guadalajara",
+        "lat": 40.56538,
+        "lon": -3.26833,
+        "poblacion": 35733
+      },
+      {
+        "municipio": "Cabanillas del Campo",
+        "provincia": "Guadalajara",
+        "lat": 40.63647,
+        "lon": -3.2335,
+        "poblacion": 11538
+      },
+      {
+        "municipio": "El Casar",
+        "provincia": "Guadalajara",
+        "lat": 40.70246,
+        "lon": -3.42787,
+        "poblacion": 13924
+      },
+      {
+        "municipio": "Guadalajara",
+        "provincia": "Guadalajara",
+        "lat": 40.63361,
+        "lon": -3.16741,
+        "poblacion": 92798
+      },
+      {
+        "municipio": "Bargas",
+        "provincia": "Toledo",
+        "lat": 39.94059,
+        "lon": -4.02052,
+        "poblacion": 11325
+      },
+      {
+        "municipio": "Fuensalida",
+        "provincia": "Toledo",
+        "lat": 40.05286,
+        "lon": -4.20915,
+        "poblacion": 12662
+      },
+      {
+        "municipio": "Illescas",
+        "provincia": "Toledo",
+        "lat": 40.124,
+        "lon": -3.84959,
+        "poblacion": 33167
+      },
+      {
+        "municipio": "Madridejos",
+        "provincia": "Toledo",
+        "lat": 39.46966,
+        "lon": -3.53539,
+        "poblacion": 10072
+      },
+      {
+        "municipio": "Mora",
+        "provincia": "Toledo",
+        "lat": 39.68471,
+        "lon": -3.77274,
+        "poblacion": 10174
+      },
+      {
+        "municipio": "Ocaña",
+        "provincia": "Toledo",
+        "lat": 39.95841,
+        "lon": -3.50111,
+        "poblacion": 16039
+      },
+      {
+        "municipio": "Quintanar de la Orden",
+        "provincia": "Toledo",
+        "lat": 39.59095,
+        "lon": -3.04411,
+        "poblacion": 11321
+      },
+      {
+        "municipio": "Seseña",
+        "provincia": "Toledo",
+        "lat": 40.10451,
+        "lon": -3.69734,
+        "poblacion": 30889
+      },
+      {
+        "municipio": "Sonseca",
+        "provincia": "Toledo",
+        "lat": 39.67588,
+        "lon": -3.97513,
+        "poblacion": 11419
+      },
+      {
+        "municipio": "Talavera de la Reina",
+        "provincia": "Toledo",
+        "lat": 39.95818,
+        "lon": -4.83305,
+        "poblacion": 84413
+      },
+      {
+        "municipio": "Toledo",
+        "provincia": "Toledo",
+        "lat": 39.85649,
+        "lon": -4.02528,
+        "poblacion": 87074
+      },
+      {
+        "municipio": "Torrijos",
+        "provincia": "Toledo",
+        "lat": 39.9829,
+        "lon": -4.28795,
+        "poblacion": 14313
+      },
+      {
+        "municipio": "Yuncos",
+        "provincia": "Toledo",
+        "lat": 40.08547,
+        "lon": -3.87449,
+        "poblacion": 13435
+      }
+    ],
+    "Cataluña": [
+      {
+        "municipio": "Abrera",
+        "provincia": "Barcelona",
+        "lat": 41.5164,
+        "lon": 1.90157,
+        "poblacion": 13207
+      },
+      {
+        "municipio": "Alella",
+        "provincia": "Barcelona",
+        "lat": 41.49361,
+        "lon": 2.29532,
+        "poblacion": 10251
+      },
+      {
+        "municipio": "Arenys de Mar",
+        "provincia": "Barcelona",
+        "lat": 41.57949,
+        "lon": 2.55171,
+        "poblacion": 16982
+      },
+      {
+        "municipio": "Argentona",
+        "provincia": "Barcelona",
+        "lat": 41.55541,
+        "lon": 2.4003,
+        "poblacion": 12891
+      },
+      {
+        "municipio": "Badalona",
+        "provincia": "Barcelona",
+        "lat": 41.45017,
+        "lon": 2.24763,
+        "poblacion": 230642
+      },
+      {
+        "municipio": "Barcelona",
+        "provincia": "Barcelona",
+        "lat": 41.38229,
+        "lon": 2.17744,
+        "poblacion": 1713247
+      },
+      {
+        "municipio": "Berga",
+        "provincia": "Barcelona",
+        "lat": 42.10421,
+        "lon": 1.84606,
+        "poblacion": 17539
+      },
+      {
+        "municipio": "Bigues i Riells del Fai",
+        "provincia": "Barcelona",
+        "lat": 41.67936,
+        "lon": 2.2082,
+        "poblacion": 10124
+      },
+      {
+        "municipio": "Caldes de Montbui",
+        "provincia": "Barcelona",
+        "lat": 41.63451,
+        "lon": 2.16234,
+        "poblacion": 18554
+      },
+      {
+        "municipio": "Calella",
+        "provincia": "Barcelona",
+        "lat": 41.61328,
+        "lon": 2.65749,
+        "poblacion": 20775
+      },
+      {
+        "municipio": "Canet de Mar",
+        "provincia": "Barcelona",
+        "lat": 41.58844,
+        "lon": 2.58191,
+        "poblacion": 15191
+      },
+      {
+        "municipio": "Canovelles",
+        "provincia": "Barcelona",
+        "lat": 41.62156,
+        "lon": 2.27696,
+        "poblacion": 17445
+      },
+      {
+        "municipio": "Cardedeu",
+        "provincia": "Barcelona",
+        "lat": 41.63803,
+        "lon": 2.35446,
+        "poblacion": 19050
+      },
+      {
+        "municipio": "Castellar del Vallès",
+        "provincia": "Barcelona",
+        "lat": 41.61853,
+        "lon": 2.08782,
+        "poblacion": 25395
+      },
+      {
+        "municipio": "Castellbisbal",
+        "provincia": "Barcelona",
+        "lat": 41.47628,
+        "lon": 1.98293,
+        "poblacion": 13058
+      },
+      {
+        "municipio": "Castelldefels",
+        "provincia": "Barcelona",
+        "lat": 41.28011,
+        "lon": 1.97669,
+        "poblacion": 69689
+      },
+      {
+        "municipio": "Corbera de Llobregat",
+        "provincia": "Barcelona",
+        "lat": 41.41634,
+        "lon": 1.92782,
+        "poblacion": 16044
+      },
+      {
+        "municipio": "Cornellà de Llobregat",
+        "provincia": "Barcelona",
+        "lat": 41.35516,
+        "lon": 2.07011,
+        "poblacion": 92255
+      },
+      {
+        "municipio": "Cubelles",
+        "provincia": "Barcelona",
+        "lat": 41.20822,
+        "lon": 1.67231,
+        "poblacion": 17648
+      },
+      {
+        "municipio": "Esparreguera",
+        "provincia": "Barcelona",
+        "lat": 41.53903,
+        "lon": 1.87071,
+        "poblacion": 22639
+      },
+      {
+        "municipio": "Esplugues de Llobregat",
+        "provincia": "Barcelona",
+        "lat": 41.37763,
+        "lon": 2.08856,
+        "poblacion": 48424
+      },
+      {
+        "municipio": "Les Franqueses del Vallès",
+        "provincia": "Barcelona",
+        "lat": 41.63633,
+        "lon": 2.29727,
+        "poblacion": 20855
+      },
+      {
+        "municipio": "La Garriga",
+        "provincia": "Barcelona",
+        "lat": 41.68499,
+        "lon": 2.28576,
+        "poblacion": 17386
+      },
+      {
+        "municipio": "Gavà",
+        "provincia": "Barcelona",
+        "lat": 41.30409,
+        "lon": 1.99851,
+        "poblacion": 48181
+      },
+      {
+        "municipio": "Granollers",
+        "provincia": "Barcelona",
+        "lat": 41.60811,
+        "lon": 2.28724,
+        "poblacion": 65123
+      },
+      {
+        "municipio": "L'Hospitalet de Llobregat",
+        "provincia": "Barcelona",
+        "lat": 41.35923,
+        "lon": 2.09977,
+        "poblacion": 292161
+      },
+      {
+        "municipio": "Igualada",
+        "provincia": "Barcelona",
+        "lat": 41.57871,
+        "lon": 1.61768,
+        "poblacion": 42449
+      },
+      {
+        "municipio": "La Llagosta",
+        "provincia": "Barcelona",
+        "lat": 41.51317,
+        "lon": 2.19324,
+        "poblacion": 13254
+      },
+      {
+        "municipio": "Llinars del Vallès",
+        "provincia": "Barcelona",
+        "lat": 41.63931,
+        "lon": 2.40434,
+        "poblacion": 10931
+      },
+      {
+        "municipio": "Lliçà d'Amunt",
+        "provincia": "Barcelona",
+        "lat": 41.60847,
+        "lon": 2.23945,
+        "poblacion": 16519
+      },
+      {
+        "municipio": "Malgrat de Mar",
+        "provincia": "Barcelona",
+        "lat": 41.64571,
+        "lon": 2.74108,
+        "poblacion": 19630
+      },
+      {
+        "municipio": "Manlleu",
+        "provincia": "Barcelona",
+        "lat": 42.00017,
+        "lon": 2.28352,
+        "poblacion": 21321
+      },
+      {
+        "municipio": "Manresa",
+        "provincia": "Barcelona",
+        "lat": 41.72296,
+        "lon": 1.82691,
+        "poblacion": 80692
+      },
+      {
+        "municipio": "Martorell",
+        "provincia": "Barcelona",
+        "lat": 41.47435,
+        "lon": 1.93082,
+        "poblacion": 28989
+      },
+      {
+        "municipio": "El Masnou",
+        "provincia": "Barcelona",
+        "lat": 41.47922,
+        "lon": 2.31919,
+        "poblacion": 24727
+      },
+      {
+        "municipio": "Masquefa",
+        "provincia": "Barcelona",
+        "lat": 41.50212,
+        "lon": 1.8112,
+        "poblacion": 10111
+      },
+      {
+        "municipio": "Mataró",
+        "provincia": "Barcelona",
+        "lat": 41.53982,
+        "lon": 2.4449,
+        "poblacion": 131370
+      },
+      {
+        "municipio": "Molins de Rei",
+        "provincia": "Barcelona",
+        "lat": 41.41362,
+        "lon": 2.01605,
+        "poblacion": 27291
+      },
+      {
+        "municipio": "Mollet del Vallès",
+        "provincia": "Barcelona",
+        "lat": 41.53546,
+        "lon": 2.21045,
+        "poblacion": 52759
+      },
+      {
+        "municipio": "Montcada i Reixac",
+        "provincia": "Barcelona",
+        "lat": 41.48003,
+        "lon": 2.18722,
+        "poblacion": 37446
+      },
+      {
+        "municipio": "Montgat",
+        "provincia": "Barcelona",
+        "lat": 41.4667,
+        "lon": 2.27899,
+        "poblacion": 12835
+      },
+      {
+        "municipio": "Montornès del Vallès",
+        "provincia": "Barcelona",
+        "lat": 41.54537,
+        "lon": 2.26731,
+        "poblacion": 17062
+      },
+      {
+        "municipio": "Olesa de Montserrat",
+        "provincia": "Barcelona",
+        "lat": 41.54411,
+        "lon": 1.89126,
+        "poblacion": 25000
+      },
+      {
+        "municipio": "Palafolls",
+        "provincia": "Barcelona",
+        "lat": 41.66699,
+        "lon": 2.74913,
+        "poblacion": 10026
+      },
+      {
+        "municipio": "Palau-solità i Plegamans",
+        "provincia": "Barcelona",
+        "lat": 41.58753,
+        "lon": 2.1785,
+        "poblacion": 15584
+      },
+      {
+        "municipio": "Pallejà",
+        "provincia": "Barcelona",
+        "lat": 41.42254,
+        "lon": 1.99682,
+        "poblacion": 11976
+      },
+      {
+        "municipio": "Parets del Vallès",
+        "provincia": "Barcelona",
+        "lat": 41.57319,
+        "lon": 2.23379,
+        "poblacion": 18899
+      },
+      {
+        "municipio": "Piera",
+        "provincia": "Barcelona",
+        "lat": 41.51806,
+        "lon": 1.74346,
+        "poblacion": 17884
+      },
+      {
+        "municipio": "Pineda de Mar",
+        "provincia": "Barcelona",
+        "lat": 41.62754,
+        "lon": 2.68953,
+        "poblacion": 30071
+      },
+      {
+        "municipio": "El Prat de Llobregat",
+        "provincia": "Barcelona",
+        "lat": 41.33079,
+        "lon": 2.09304,
+        "poblacion": 66251
+      },
+      {
+        "municipio": "Premià de Mar",
+        "provincia": "Barcelona",
+        "lat": 41.49183,
+        "lon": 2.35831,
+        "poblacion": 29348
+      },
+      {
+        "municipio": "Ripollet",
+        "provincia": "Barcelona",
+        "lat": 41.49649,
+        "lon": 2.15344,
+        "poblacion": 39773
+      },
+      {
+        "municipio": "La Roca del Vallès",
+        "provincia": "Barcelona",
+        "lat": 41.5875,
+        "lon": 2.32544,
+        "poblacion": 11021
+      },
+      {
+        "municipio": "Rubí",
+        "provincia": "Barcelona",
+        "lat": 41.49369,
+        "lon": 2.03106,
+        "poblacion": 82825
+      },
+      {
+        "municipio": "Sabadell",
+        "provincia": "Barcelona",
+        "lat": 41.54632,
+        "lon": 2.10855,
+        "poblacion": 224589
+      },
+      {
+        "municipio": "Sant Adrià de Besòs",
+        "provincia": "Barcelona",
+        "lat": 41.42995,
+        "lon": 2.2177,
+        "poblacion": 38980
+      },
+      {
+        "municipio": "Sant Andreu de la Barca",
+        "provincia": "Barcelona",
+        "lat": 41.45001,
+        "lon": 1.9712,
+        "poblacion": 27069
+      },
+      {
+        "municipio": "Sant Andreu de Llavaneres",
+        "provincia": "Barcelona",
+        "lat": 41.57454,
+        "lon": 2.48335,
+        "poblacion": 11910
+      },
+      {
+        "municipio": "Sant Boi de Llobregat",
+        "provincia": "Barcelona",
+        "lat": 41.34765,
+        "lon": 2.04324,
+        "poblacion": 85317
+      },
+      {
+        "municipio": "Sant Celoni",
+        "provincia": "Barcelona",
+        "lat": 41.69011,
+        "lon": 2.49241,
+        "poblacion": 18916
+      },
+      {
+        "municipio": "Sant Cugat del Vallès",
+        "provincia": "Barcelona",
+        "lat": 41.47052,
+        "lon": 2.08528,
+        "poblacion": 97959
+      },
+      {
+        "municipio": "Sant Feliu de Llobregat",
+        "provincia": "Barcelona",
+        "lat": 41.38082,
+        "lon": 2.04502,
+        "poblacion": 46688
+      },
+      {
+        "municipio": "Sant Joan Despí",
+        "provincia": "Barcelona",
+        "lat": 41.36785,
+        "lon": 2.05501,
+        "poblacion": 35811
+      },
+      {
+        "municipio": "Sant Joan de Vilatorrada",
+        "provincia": "Barcelona",
+        "lat": 41.74568,
+        "lon": 1.80536,
+        "poblacion": 11109
+      },
+      {
+        "municipio": "Vilassar de Mar",
+        "provincia": "Barcelona",
+        "lat": 41.50249,
+        "lon": 2.39244,
+        "poblacion": 21234
+      },
+      {
+        "municipio": "Sant Just Desvern",
+        "provincia": "Barcelona",
+        "lat": 41.38607,
+        "lon": 2.07557,
+        "poblacion": 21045
+      },
+      {
+        "municipio": "Premià de Dalt",
+        "provincia": "Barcelona",
+        "lat": 41.50551,
+        "lon": 2.3462,
+        "poblacion": 10601
+      },
+      {
+        "municipio": "Sant Pere de Ribes",
+        "provincia": "Barcelona",
+        "lat": 41.26245,
+        "lon": 1.77208,
+        "poblacion": 32613
+      },
+      {
+        "municipio": "Sant Quirze del Vallès",
+        "provincia": "Barcelona",
+        "lat": 41.53328,
+        "lon": 2.08075,
+        "poblacion": 20175
+      },
+      {
+        "municipio": "Sant Sadurní d'Anoia",
+        "provincia": "Barcelona",
+        "lat": 41.42412,
+        "lon": 1.78683,
+        "poblacion": 12930
+      },
+      {
+        "municipio": "Santa Coloma de Gramenet",
+        "provincia": "Barcelona",
+        "lat": 41.45223,
+        "lon": 2.20788,
+        "poblacion": 123250
+      },
+      {
+        "municipio": "Santa Margarida de Montbui",
+        "provincia": "Barcelona",
+        "lat": 41.57463,
+        "lon": 1.60867,
+        "poblacion": 10601
+      },
+      {
+        "municipio": "Barberà del Vallès",
+        "provincia": "Barcelona",
+        "lat": 41.51554,
+        "lon": 2.12478,
+        "poblacion": 34031
+      },
+      {
+        "municipio": "Santa Maria de Palautordera",
+        "provincia": "Barcelona",
+        "lat": 41.69297,
+        "lon": 2.44614,
+        "poblacion": 10060
+      },
+      {
+        "municipio": "Santa Perpètua de Mogoda",
+        "provincia": "Barcelona",
+        "lat": 41.53449,
+        "lon": 2.18351,
+        "poblacion": 26101
+      },
+      {
+        "municipio": "Sant Vicenç de Castellet",
+        "provincia": "Barcelona",
+        "lat": 41.66566,
+        "lon": 1.86387,
+        "poblacion": 10167
+      },
+      {
+        "municipio": "Sant Vicenç dels Horts",
+        "provincia": "Barcelona",
+        "lat": 41.39325,
+        "lon": 2.00952,
+        "poblacion": 28760
+      },
+      {
+        "municipio": "Cerdanyola del Vallès",
+        "provincia": "Barcelona",
+        "lat": 41.49104,
+        "lon": 2.14068,
+        "poblacion": 58264
+      },
+      {
+        "municipio": "Sitges",
+        "provincia": "Barcelona",
+        "lat": 41.23509,
+        "lon": 1.81186,
+        "poblacion": 32690
+      },
+      {
+        "municipio": "Terrassa",
+        "provincia": "Barcelona",
+        "lat": 41.56314,
+        "lon": 2.01013,
+        "poblacion": 232676
+      },
+      {
+        "municipio": "Tordera",
+        "provincia": "Barcelona",
+        "lat": 41.70172,
+        "lon": 2.71859,
+        "poblacion": 19047
+      },
+      {
+        "municipio": "Torelló",
+        "provincia": "Barcelona",
+        "lat": 42.0466,
+        "lon": 2.26284,
+        "poblacion": 15334
+      },
+      {
+        "municipio": "Vallirana",
+        "provincia": "Barcelona",
+        "lat": 41.38793,
+        "lon": 1.9319,
+        "poblacion": 16239
+      },
+      {
+        "municipio": "Vic",
+        "provincia": "Barcelona",
+        "lat": 41.92991,
+        "lon": 2.25505,
+        "poblacion": 50405
+      },
+      {
+        "municipio": "Viladecans",
+        "provincia": "Barcelona",
+        "lat": 41.31605,
+        "lon": 2.01994,
+        "poblacion": 67536
+      },
+      {
+        "municipio": "Vilanova del Camí",
+        "provincia": "Barcelona",
+        "lat": 41.57226,
+        "lon": 1.63418,
+        "poblacion": 12886
+      },
+      {
+        "municipio": "Vilafranca del Penedès",
+        "provincia": "Barcelona",
+        "lat": 41.3465,
+        "lon": 1.69803,
+        "poblacion": 42561
+      },
+      {
+        "municipio": "Vilanova i la Geltrú",
+        "provincia": "Barcelona",
+        "lat": 41.22403,
+        "lon": 1.72605,
+        "poblacion": 71305
+      },
+      {
+        "municipio": "Badia del Vallès",
+        "provincia": "Barcelona",
+        "lat": 41.50892,
+        "lon": 2.11372,
+        "poblacion": 13058
+      },
+      {
+        "municipio": "Banyoles",
+        "provincia": "Girona",
+        "lat": 42.11641,
+        "lon": 2.7638,
+        "poblacion": 20887
+      },
+      {
+        "municipio": "La Bisbal d'Empordà",
+        "provincia": "Girona",
+        "lat": 41.95902,
+        "lon": 3.03776,
+        "poblacion": 11731
+      },
+      {
+        "municipio": "Blanes",
+        "provincia": "Girona",
+        "lat": 41.67411,
+        "lon": 2.792,
+        "poblacion": 42446
+      },
+      {
+        "municipio": "Calonge i Sant Antoni",
+        "provincia": "Girona",
+        "lat": 41.86229,
+        "lon": 3.07314,
+        "poblacion": 12268
+      },
+      {
+        "municipio": "Cassà de la Selva",
+        "provincia": "Girona",
+        "lat": 41.88486,
+        "lon": 2.87431,
+        "poblacion": 11167
+      },
+      {
+        "municipio": "Castelló d'Empúries",
+        "provincia": "Girona",
+        "lat": 42.25806,
+        "lon": 3.07381,
+        "poblacion": 12275
+      },
+      {
+        "municipio": "Castell d'Aro, Platja d'Aro i s'Agaró",
+        "provincia": "Girona",
+        "lat": 41.81758,
+        "lon": 3.06732,
+        "poblacion": 12889
+      },
+      {
+        "municipio": "L'Escala",
+        "provincia": "Girona",
+        "lat": 42.12484,
+        "lon": 3.13226,
+        "poblacion": 10641
+      },
+      {
+        "municipio": "Figueres",
+        "provincia": "Girona",
+        "lat": 42.26726,
+        "lon": 2.96036,
+        "poblacion": 49556
+      },
+      {
+        "municipio": "Girona",
+        "provincia": "Girona",
+        "lat": 41.98307,
+        "lon": 2.82479,
+        "poblacion": 108352
+      },
+      {
+        "municipio": "Lloret de Mar",
+        "provincia": "Girona",
+        "lat": 41.69861,
+        "lon": 2.84759,
+        "poblacion": 41944
+      },
+      {
+        "municipio": "Olot",
+        "provincia": "Girona",
+        "lat": 42.18321,
+        "lon": 2.4846,
+        "poblacion": 39516
+      },
+      {
+        "municipio": "Palafrugell",
+        "provincia": "Girona",
+        "lat": 41.91497,
+        "lon": 3.16405,
+        "poblacion": 24556
+      },
+      {
+        "municipio": "Palamós",
+        "provincia": "Girona",
+        "lat": 41.84636,
+        "lon": 3.12908,
+        "poblacion": 18921
+      },
+      {
+        "municipio": "Puigcerdà",
+        "provincia": "Girona",
+        "lat": 42.43106,
+        "lon": 1.92726,
+        "poblacion": 10053
+      },
+      {
+        "municipio": "Ripoll",
+        "provincia": "Girona",
+        "lat": 42.20105,
+        "lon": 2.19078,
+        "poblacion": 10812
+      },
+      {
+        "municipio": "Roses",
+        "provincia": "Girona",
+        "lat": 42.26328,
+        "lon": 3.17505,
+        "poblacion": 20175
+      },
+      {
+        "municipio": "Salt",
+        "provincia": "Girona",
+        "lat": 41.97481,
+        "lon": 2.79269,
+        "poblacion": 34603
+      },
+      {
+        "municipio": "Sant Feliu de Guíxols",
+        "provincia": "Girona",
+        "lat": 41.78024,
+        "lon": 3.02903,
+        "poblacion": 23060
+      },
+      {
+        "municipio": "Santa Coloma de Farners",
+        "provincia": "Girona",
+        "lat": 41.86134,
+        "lon": 2.66298,
+        "poblacion": 14218
+      },
+      {
+        "municipio": "Torroella de Montgrí",
+        "provincia": "Girona",
+        "lat": 42.04108,
+        "lon": 3.12635,
+        "poblacion": 12507
+      },
+      {
+        "municipio": "Alcarràs",
+        "provincia": "Lleida",
+        "lat": 41.56283,
+        "lon": 0.52437,
+        "poblacion": 10556
+      },
+      {
+        "municipio": "Balaguer",
+        "provincia": "Lleida",
+        "lat": 41.78952,
+        "lon": 0.80459,
+        "poblacion": 17667
+      },
+      {
+        "municipio": "Lleida",
+        "provincia": "Lleida",
+        "lat": 41.6147,
+        "lon": 0.62673,
+        "poblacion": 147369
+      },
+      {
+        "municipio": "Mollerussa",
+        "provincia": "Lleida",
+        "lat": 41.62987,
+        "lon": 0.89414,
+        "poblacion": 16016
+      },
+      {
+        "municipio": "la Seu d'Urgell",
+        "provincia": "Lleida",
+        "lat": 42.35802,
+        "lon": 1.46245,
+        "poblacion": 13003
+      },
+      {
+        "municipio": "Tàrrega",
+        "provincia": "Lleida",
+        "lat": 41.64635,
+        "lon": 1.13895,
+        "poblacion": 18991
+      },
+      {
+        "municipio": "Alcanar",
+        "provincia": "Tarragona",
+        "lat": 40.54286,
+        "lon": 0.48192,
+        "poblacion": 10048
+      },
+      {
+        "municipio": "Amposta",
+        "provincia": "Tarragona",
+        "lat": 40.71351,
+        "lon": 0.58092,
+        "poblacion": 23047
+      },
+      {
+        "municipio": "Calafell",
+        "provincia": "Tarragona",
+        "lat": 41.201,
+        "lon": 1.56871,
+        "poblacion": 32429
+      },
+      {
+        "municipio": "Cambrils",
+        "provincia": "Tarragona",
+        "lat": 41.07101,
+        "lon": 1.05767,
+        "poblacion": 37068
+      },
+      {
+        "municipio": "Cunit",
+        "provincia": "Tarragona",
+        "lat": 41.19817,
+        "lon": 1.63471,
+        "poblacion": 16304
+      },
+      {
+        "municipio": "Mont-roig del Camp",
+        "provincia": "Tarragona",
+        "lat": 41.08284,
+        "lon": 0.95863,
+        "poblacion": 14652
+      },
+      {
+        "municipio": "Reus",
+        "provincia": "Tarragona",
+        "lat": 41.15545,
+        "lon": 1.10883,
+        "poblacion": 111911
+      },
+      {
+        "municipio": "La Ràpita",
+        "provincia": "Tarragona",
+        "lat": 40.6203,
+        "lon": 0.59241,
+        "poblacion": 16230
+      },
+      {
+        "municipio": "Tarragona",
+        "provincia": "Tarragona",
+        "lat": 41.11745,
+        "lon": 1.25416,
+        "poblacion": 143260
+      },
+      {
+        "municipio": "Torredembarra",
+        "provincia": "Tarragona",
+        "lat": 41.14607,
+        "lon": 1.39603,
+        "poblacion": 18190
+      },
+      {
+        "municipio": "Tortosa",
+        "provincia": "Tarragona",
+        "lat": 40.8109,
+        "lon": 0.52102,
+        "poblacion": 36258
+      },
+      {
+        "municipio": "Valls",
+        "provincia": "Tarragona",
+        "lat": 41.28437,
+        "lon": 1.24765,
+        "poblacion": 25540
+      },
+      {
+        "municipio": "El Vendrell",
+        "provincia": "Tarragona",
+        "lat": 41.22003,
+        "lon": 1.53484,
+        "poblacion": 41195
+      },
+      {
+        "municipio": "Vila-seca",
+        "provincia": "Tarragona",
+        "lat": 41.11084,
+        "lon": 1.14484,
+        "poblacion": 24158
+      },
+      {
+        "municipio": "Deltebre",
+        "provincia": "Tarragona",
+        "lat": 40.7193,
+        "lon": 0.72258,
+        "poblacion": 12074
+      },
+      {
+        "municipio": "Salou",
+        "provincia": "Tarragona",
+        "lat": 41.08195,
+        "lon": 1.1354,
+        "poblacion": 31018
+      }
+    ],
+    "Comunitat Valenciana": [
+      {
+        "municipio": "Albatera",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.17825,
+        "lon": -0.86914,
+        "poblacion": 13476
+      },
+      {
+        "municipio": "Alcoi/Alcoy",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.69764,
+        "lon": -0.47316,
+        "poblacion": 61613
+      },
+      {
+        "municipio": "l'Alfàs del Pi",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.57966,
+        "lon": -0.10182,
+        "poblacion": 21046
+      },
+      {
+        "municipio": "Alacant/Alicante",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.34531,
+        "lon": -0.48137,
+        "poblacion": 365586
+      },
+      {
+        "municipio": "Almoradí",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.10979,
+        "lon": -0.79191,
+        "poblacion": 22874
+      },
+      {
+        "municipio": "Altea",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.60219,
+        "lon": -0.04746,
+        "poblacion": 24731
+      },
+      {
+        "municipio": "Aspe",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.34609,
+        "lon": -0.76898,
+        "poblacion": 22354
+      },
+      {
+        "municipio": "Benidorm",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.53944,
+        "lon": -0.12863,
+        "poblacion": 77211
+      },
+      {
+        "municipio": "Benissa",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.71637,
+        "lon": 0.05319,
+        "poblacion": 12524
+      },
+      {
+        "municipio": "Calp",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.6448,
+        "lon": 0.04542,
+        "poblacion": 27440
+      },
+      {
+        "municipio": "Callosa de Segura",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.12241,
+        "lon": -0.87937,
+        "poblacion": 19895
+      },
+      {
+        "municipio": "el Campello",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.42601,
+        "lon": -0.39838,
+        "poblacion": 31567
+      },
+      {
+        "municipio": "Castalla",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.59521,
+        "lon": -0.67224,
+        "poblacion": 11900
+      },
+      {
+        "municipio": "Cocentaina",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.74408,
+        "lon": -0.44007,
+        "poblacion": 11486
+      },
+      {
+        "municipio": "Crevillent",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.24922,
+        "lon": -0.80985,
+        "poblacion": 30880
+      },
+      {
+        "municipio": "Dénia",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.84132,
+        "lon": 0.10588,
+        "poblacion": 47568
+      },
+      {
+        "municipio": "Elx/Elche",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.26536,
+        "lon": -0.69885,
+        "poblacion": 245575
+      },
+      {
+        "municipio": "Elda",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.47966,
+        "lon": -0.79721,
+        "poblacion": 55554
+      },
+      {
+        "municipio": "Guardamar del Segura",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.09013,
+        "lon": -0.65388,
+        "poblacion": 18541
+      },
+      {
+        "municipio": "Ibi",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.62654,
+        "lon": -0.57276,
+        "poblacion": 24662
+      },
+      {
+        "municipio": "Xàbia/Jávea",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.78906,
+        "lon": 0.16352,
+        "poblacion": 30817
+      },
+      {
+        "municipio": "Monòver/Monóvar",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.43694,
+        "lon": -0.839,
+        "poblacion": 13098
+      },
+      {
+        "municipio": "Mutxamel",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.41456,
+        "lon": -0.44431,
+        "poblacion": 28689
+      },
+      {
+        "municipio": "Novelda",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.38622,
+        "lon": -0.7649,
+        "poblacion": 26612
+      },
+      {
+        "municipio": "la Nucia",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.61761,
+        "lon": -0.12269,
+        "poblacion": 19329
+      },
+      {
+        "municipio": "Orihuela",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.08551,
+        "lon": -0.95016,
+        "poblacion": 84279
+      },
+      {
+        "municipio": "Pego",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.84199,
+        "lon": -0.11722,
+        "poblacion": 10852
+      },
+      {
+        "municipio": "Petrer",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.48499,
+        "lon": -0.77062,
+        "poblacion": 34035
+      },
+      {
+        "municipio": "Rojales",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.08759,
+        "lon": -0.72479,
+        "poblacion": 17488
+      },
+      {
+        "municipio": "Sant Joan d'Alacant",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.4013,
+        "lon": -0.43581,
+        "poblacion": 26772
+      },
+      {
+        "municipio": "Santa Pola",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.19001,
+        "lon": -0.55559,
+        "poblacion": 39622
+      },
+      {
+        "municipio": "Sant Vicent del Raspeig/San Vicente del Raspeig",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.39575,
+        "lon": -0.52247,
+        "poblacion": 60428
+      },
+      {
+        "municipio": "Sax",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.53865,
+        "lon": -0.81743,
+        "poblacion": 10360
+      },
+      {
+        "municipio": "Teulada",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.72833,
+        "lon": 0.10442,
+        "poblacion": 12932
+      },
+      {
+        "municipio": "Torrevieja",
+        "provincia": "Alacant/Alicante",
+        "lat": 37.97768,
+        "lon": -0.68338,
+        "poblacion": 100470
+      },
+      {
+        "municipio": "la Vila Joiosa/Villajoyosa",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.50511,
+        "lon": -0.23262,
+        "poblacion": 37578
+      },
+      {
+        "municipio": "Villena",
+        "provincia": "Alacant/Alicante",
+        "lat": 38.6314,
+        "lon": -0.86312,
+        "poblacion": 34729
+      },
+      {
+        "municipio": "Pilar de la Horadada",
+        "provincia": "Alacant/Alicante",
+        "lat": 37.86424,
+        "lon": -0.79269,
+        "poblacion": 24359
+      },
+      {
+        "municipio": "l'Alcora",
+        "provincia": "Castelló/Castellón",
+        "lat": 40.07434,
+        "lon": -0.21305,
+        "poblacion": 10646
+      },
+      {
+        "municipio": "Almassora",
+        "provincia": "Castelló/Castellón",
+        "lat": 39.94527,
+        "lon": -0.06331,
+        "poblacion": 29094
+      },
+      {
+        "municipio": "Benicarló",
+        "provincia": "Castelló/Castellón",
+        "lat": 40.41833,
+        "lon": 0.42314,
+        "poblacion": 30394
+      },
+      {
+        "municipio": "Benicàssim/Benicasim",
+        "provincia": "Castelló/Castellón",
+        "lat": 40.05607,
+        "lon": 0.06431,
+        "poblacion": 20586
+      },
+      {
+        "municipio": "Borriana/Burriana",
+        "provincia": "Castelló/Castellón",
+        "lat": 39.88998,
+        "lon": -0.08352,
+        "poblacion": 37803
+      },
+      {
+        "municipio": "Castelló de la Plana/Castellón de la Plana",
+        "provincia": "Castelló/Castellón",
+        "lat": 39.98605,
+        "lon": -0.03785,
+        "poblacion": 183709
+      },
+      {
+        "municipio": "Nules",
+        "provincia": "Castelló/Castellón",
+        "lat": 39.85337,
+        "lon": -0.15481,
+        "poblacion": 14382
+      },
+      {
+        "municipio": "Onda",
+        "provincia": "Castelló/Castellón",
+        "lat": 39.96266,
+        "lon": -0.26429,
+        "poblacion": 26297
+      },
+      {
+        "municipio": "Orpesa/Oropesa del Mar",
+        "provincia": "Castelló/Castellón",
+        "lat": 40.09461,
+        "lon": 0.13476,
+        "poblacion": 12483
+      },
+      {
+        "municipio": "la Vall d'Uixó",
+        "provincia": "Castelló/Castellón",
+        "lat": 39.82387,
+        "lon": -0.2324,
+        "poblacion": 32220
+      },
+      {
+        "municipio": "Vila-real",
+        "provincia": "Castelló/Castellón",
+        "lat": 39.93666,
+        "lon": -0.1013,
+        "poblacion": 53634
+      },
+      {
+        "municipio": "Vinaròs",
+        "provincia": "Castelló/Castellón",
+        "lat": 40.47065,
+        "lon": 0.47468,
+        "poblacion": 30516
+      },
+      {
+        "municipio": "Alaquàs",
+        "provincia": "València/Valencia",
+        "lat": 39.45715,
+        "lon": -0.46086,
+        "poblacion": 30352
+      },
+      {
+        "municipio": "Albal",
+        "provincia": "València/Valencia",
+        "lat": 39.3974,
+        "lon": -0.41317,
+        "poblacion": 17432
+      },
+      {
+        "municipio": "Alberic",
+        "provincia": "València/Valencia",
+        "lat": 39.11645,
+        "lon": -0.51764,
+        "poblacion": 11109
+      },
+      {
+        "municipio": "Alboraia/Alboraya",
+        "provincia": "València/Valencia",
+        "lat": 39.50124,
+        "lon": -0.3501,
+        "poblacion": 26324
+      },
+      {
+        "municipio": "Alcàsser",
+        "provincia": "València/Valencia",
+        "lat": 39.36986,
+        "lon": -0.44537,
+        "poblacion": 10843
+      },
+      {
+        "municipio": "Alzira",
+        "provincia": "València/Valencia",
+        "lat": 39.15225,
+        "lon": -0.44097,
+        "poblacion": 48604
+      },
+      {
+        "municipio": "l'Alcúdia",
+        "provincia": "València/Valencia",
+        "lat": 39.19393,
+        "lon": -0.50718,
+        "poblacion": 12574
+      },
+      {
+        "municipio": "Aldaia",
+        "provincia": "València/Valencia",
+        "lat": 39.46466,
+        "lon": -0.46077,
+        "poblacion": 34644
+      },
+      {
+        "municipio": "Alfafar",
+        "provincia": "València/Valencia",
+        "lat": 39.4226,
+        "lon": -0.39004,
+        "poblacion": 22266
+      },
+      {
+        "municipio": "Algemesí",
+        "provincia": "València/Valencia",
+        "lat": 39.18861,
+        "lon": -0.4368,
+        "poblacion": 28248
+      },
+      {
+        "municipio": "Alginet",
+        "provincia": "València/Valencia",
+        "lat": 39.26187,
+        "lon": -0.46972,
+        "poblacion": 14981
+      },
+      {
+        "municipio": "Benaguasil",
+        "provincia": "València/Valencia",
+        "lat": 39.59348,
+        "lon": -0.58491,
+        "poblacion": 12707
+      },
+      {
+        "municipio": "Benetússer",
+        "provincia": "València/Valencia",
+        "lat": 39.42406,
+        "lon": -0.39783,
+        "poblacion": 16759
+      },
+      {
+        "municipio": "Benifaió",
+        "provincia": "València/Valencia",
+        "lat": 39.28485,
+        "lon": -0.42711,
+        "poblacion": 12238
+      },
+      {
+        "municipio": "Bétera",
+        "provincia": "València/Valencia",
+        "lat": 39.59175,
+        "lon": -0.46224,
+        "poblacion": 28605
+      },
+      {
+        "municipio": "Burjassot",
+        "provincia": "València/Valencia",
+        "lat": 39.50858,
+        "lon": -0.41134,
+        "poblacion": 41743
+      },
+      {
+        "municipio": "Canals",
+        "provincia": "València/Valencia",
+        "lat": 38.96066,
+        "lon": -0.58398,
+        "poblacion": 13805
+      },
+      {
+        "municipio": "Carcaixent",
+        "provincia": "València/Valencia",
+        "lat": 39.1225,
+        "lon": -0.45086,
+        "poblacion": 21893
+      },
+      {
+        "municipio": "Carlet",
+        "provincia": "València/Valencia",
+        "lat": 39.22598,
+        "lon": -0.51963,
+        "poblacion": 16833
+      },
+      {
+        "municipio": "Catarroja",
+        "provincia": "València/Valencia",
+        "lat": 39.40304,
+        "lon": -0.40383,
+        "poblacion": 30612
+      },
+      {
+        "municipio": "Quart de Poblet",
+        "provincia": "València/Valencia",
+        "lat": 39.48287,
+        "lon": -0.44246,
+        "poblacion": 26939
+      },
+      {
+        "municipio": "Cullera",
+        "provincia": "València/Valencia",
+        "lat": 39.16552,
+        "lon": -0.25553,
+        "poblacion": 24621
+      },
+      {
+        "municipio": "Xirivella",
+        "provincia": "València/Valencia",
+        "lat": 39.46305,
+        "lon": -0.42866,
+        "poblacion": 32178
+      },
+      {
+        "municipio": "Chiva",
+        "provincia": "València/Valencia",
+        "lat": 39.47156,
+        "lon": -0.71698,
+        "poblacion": 18122
+      },
+      {
+        "municipio": "l'Eliana",
+        "provincia": "València/Valencia",
+        "lat": 39.56658,
+        "lon": -0.53018,
+        "poblacion": 19952
+      },
+      {
+        "municipio": "Gandia",
+        "provincia": "València/Valencia",
+        "lat": 38.96659,
+        "lon": -0.17989,
+        "poblacion": 82909
+      },
+      {
+        "municipio": "Godella",
+        "provincia": "València/Valencia",
+        "lat": 39.51828,
+        "lon": -0.40978,
+        "poblacion": 13556
+      },
+      {
+        "municipio": "Xàtiva",
+        "provincia": "València/Valencia",
+        "lat": 38.99041,
+        "lon": -0.51994,
+        "poblacion": 30925
+      },
+      {
+        "municipio": "Llíria",
+        "provincia": "València/Valencia",
+        "lat": 39.6249,
+        "lon": -0.59488,
+        "poblacion": 25613
+      },
+      {
+        "municipio": "Manises",
+        "provincia": "València/Valencia",
+        "lat": 39.49311,
+        "lon": -0.45727,
+        "poblacion": 32747
+      },
+      {
+        "municipio": "Massamagrell",
+        "provincia": "València/Valencia",
+        "lat": 39.57018,
+        "lon": -0.32993,
+        "poblacion": 17564
+      },
+      {
+        "municipio": "Massanassa",
+        "provincia": "València/Valencia",
+        "lat": 39.41131,
+        "lon": -0.39805,
+        "poblacion": 10634
+      },
+      {
+        "municipio": "Meliana",
+        "provincia": "València/Valencia",
+        "lat": 39.52694,
+        "lon": -0.34947,
+        "poblacion": 11046
+      },
+      {
+        "municipio": "Mislata",
+        "provincia": "València/Valencia",
+        "lat": 39.47521,
+        "lon": -0.41804,
+        "poblacion": 47003
+      },
+      {
+        "municipio": "Montcada/Moncada",
+        "provincia": "València/Valencia",
+        "lat": 39.54538,
+        "lon": -0.39446,
+        "poblacion": 22252
+      },
+      {
+        "municipio": "Montserrat",
+        "provincia": "València/Valencia",
+        "lat": 39.35783,
+        "lon": -0.6033,
+        "poblacion": 10095
+      },
+      {
+        "municipio": "Oliva",
+        "provincia": "València/Valencia",
+        "lat": 38.91986,
+        "lon": -0.11935,
+        "poblacion": 26820
+      },
+      {
+        "municipio": "Ontinyent",
+        "provincia": "València/Valencia",
+        "lat": 38.82129,
+        "lon": -0.60976,
+        "poblacion": 36847
+      },
+      {
+        "municipio": "Paiporta",
+        "provincia": "València/Valencia",
+        "lat": 39.42938,
+        "lon": -0.41765,
+        "poblacion": 28237
+      },
+      {
+        "municipio": "Paterna",
+        "provincia": "València/Valencia",
+        "lat": 39.50078,
+        "lon": -0.43944,
+        "poblacion": 75805
+      },
+      {
+        "municipio": "Picanya",
+        "provincia": "València/Valencia",
+        "lat": 39.43546,
+        "lon": -0.43326,
+        "poblacion": 11899
+      },
+      {
+        "municipio": "Picassent",
+        "provincia": "València/Valencia",
+        "lat": 39.36262,
+        "lon": -0.45752,
+        "poblacion": 23157
+      },
+      {
+        "municipio": "la Pobla de Vallbona",
+        "provincia": "València/Valencia",
+        "lat": 39.59075,
+        "lon": -0.55481,
+        "poblacion": 27777
+      },
+      {
+        "municipio": "Puçol",
+        "provincia": "València/Valencia",
+        "lat": 39.61579,
+        "lon": -0.30037,
+        "poblacion": 21685
+      },
+      {
+        "municipio": "Requena",
+        "provincia": "València/Valencia",
+        "lat": 39.4867,
+        "lon": -1.09815,
+        "poblacion": 21050
+      },
+      {
+        "municipio": "Riba-roja de Túria",
+        "provincia": "València/Valencia",
+        "lat": 39.54694,
+        "lon": -0.56662,
+        "poblacion": 24609
+      },
+      {
+        "municipio": "Sagunt/Sagunto",
+        "provincia": "València/Valencia",
+        "lat": 39.68004,
+        "lon": -0.27854,
+        "poblacion": 73416
+      },
+      {
+        "municipio": "Sedaví",
+        "provincia": "València/Valencia",
+        "lat": 39.42494,
+        "lon": -0.38557,
+        "poblacion": 10862
+      },
+      {
+        "municipio": "Silla",
+        "provincia": "València/Valencia",
+        "lat": 39.36242,
+        "lon": -0.41206,
+        "poblacion": 20484
+      },
+      {
+        "municipio": "Sueca",
+        "provincia": "València/Valencia",
+        "lat": 39.20254,
+        "lon": -0.31082,
+        "poblacion": 29544
+      },
+      {
+        "municipio": "Tavernes de la Valldigna",
+        "provincia": "València/Valencia",
+        "lat": 39.07163,
+        "lon": -0.26785,
+        "poblacion": 17933
+      },
+      {
+        "municipio": "Torrent",
+        "provincia": "València/Valencia",
+        "lat": 39.43672,
+        "lon": -0.46598,
+        "poblacion": 91353
+      },
+      {
+        "municipio": "Utiel",
+        "provincia": "València/Valencia",
+        "lat": 39.5671,
+        "lon": -1.20606,
+        "poblacion": 11639
+      },
+      {
+        "municipio": "València",
+        "provincia": "València/Valencia",
+        "lat": 39.4699,
+        "lon": -0.37739,
+        "poblacion": 841558
+      },
+      {
+        "municipio": "Vilamarxant",
+        "provincia": "València/Valencia",
+        "lat": 39.56781,
+        "lon": -0.62237,
+        "poblacion": 11552
+      },
+      {
+        "municipio": "San Antonio de Benagéber",
+        "provincia": "València/Valencia",
+        "lat": 39.56219,
+        "lon": -0.5007,
+        "poblacion": 11154
+      }
+    ],
+    "Extremadura": [
+      {
+        "municipio": "Almendralejo",
+        "provincia": "Badajoz",
+        "lat": 38.68474,
+        "lon": -6.40684,
+        "poblacion": 34544
+      },
+      {
+        "municipio": "Badajoz",
+        "provincia": "Badajoz",
+        "lat": 38.8789,
+        "lon": -6.9697,
+        "poblacion": 150870
+      },
+      {
+        "municipio": "Don Benito",
+        "provincia": "Badajoz",
+        "lat": 38.95432,
+        "lon": -5.86235,
+        "poblacion": 38009
+      },
+      {
+        "municipio": "Mérida",
+        "provincia": "Badajoz",
+        "lat": 38.91666,
+        "lon": -6.34572,
+        "poblacion": 60319
+      },
+      {
+        "municipio": "Montijo",
+        "provincia": "Badajoz",
+        "lat": 38.90826,
+        "lon": -6.61714,
+        "poblacion": 15195
+      },
+      {
+        "municipio": "Olivenza",
+        "provincia": "Badajoz",
+        "lat": 38.68552,
+        "lon": -7.10085,
+        "poblacion": 11775
+      },
+      {
+        "municipio": "Villafranca de los Barros",
+        "provincia": "Badajoz",
+        "lat": 38.56151,
+        "lon": -6.33887,
+        "poblacion": 12285
+      },
+      {
+        "municipio": "Villanueva de la Serena",
+        "provincia": "Badajoz",
+        "lat": 38.97413,
+        "lon": -5.80072,
+        "poblacion": 25751
+      },
+      {
+        "municipio": "Zafra",
+        "provincia": "Badajoz",
+        "lat": 38.42634,
+        "lon": -6.41856,
+        "poblacion": 16708
+      },
+      {
+        "municipio": "Cáceres",
+        "provincia": "Cáceres",
+        "lat": 39.47451,
+        "lon": -6.37185,
+        "poblacion": 96598
+      },
+      {
+        "municipio": "Coria",
+        "provincia": "Cáceres",
+        "lat": 39.98326,
+        "lon": -6.53519,
+        "poblacion": 12004
+      },
+      {
+        "municipio": "Navalmoral de la Mata",
+        "provincia": "Cáceres",
+        "lat": 39.89173,
+        "lon": -5.54071,
+        "poblacion": 17297
+      },
+      {
+        "municipio": "Plasencia",
+        "provincia": "Cáceres",
+        "lat": 40.03009,
+        "lon": -6.08954,
+        "poblacion": 40224
+      }
+    ],
+    "Galicia": [
+      {
+        "municipio": "Ames",
+        "provincia": "A Coruña",
+        "lat": 42.85946,
+        "lon": -8.65033,
+        "poblacion": 33213
+      },
+      {
+        "municipio": "Arteixo",
+        "provincia": "A Coruña",
+        "lat": 43.30474,
+        "lon": -8.50507,
+        "poblacion": 34389
+      },
+      {
+        "municipio": "Betanzos",
+        "provincia": "A Coruña",
+        "lat": 43.28116,
+        "lon": -8.21152,
+        "poblacion": 13508
+      },
+      {
+        "municipio": "Boiro",
+        "provincia": "A Coruña",
+        "lat": 42.64706,
+        "lon": -8.88272,
+        "poblacion": 18958
+      },
+      {
+        "municipio": "Cambre",
+        "provincia": "A Coruña",
+        "lat": 43.29263,
+        "lon": -8.3447,
+        "poblacion": 24771
+      },
+      {
+        "municipio": "Carballo",
+        "provincia": "A Coruña",
+        "lat": 43.21338,
+        "lon": -8.68927,
+        "poblacion": 32095
+      },
+      {
+        "municipio": "A Coruña",
+        "provincia": "A Coruña",
+        "lat": 43.37149,
+        "lon": -8.39583,
+        "poblacion": 251277
+      },
+      {
+        "municipio": "Culleredo",
+        "provincia": "A Coruña",
+        "lat": 43.28842,
+        "lon": -8.38925,
+        "poblacion": 31232
+      },
+      {
+        "municipio": "Fene",
+        "provincia": "A Coruña",
+        "lat": 43.47387,
+        "lon": -8.16258,
+        "poblacion": 12462
+      },
+      {
+        "municipio": "Ferrol",
+        "provincia": "A Coruña",
+        "lat": 43.48471,
+        "lon": -8.23311,
+        "poblacion": 64903
+      },
+      {
+        "municipio": "A Laracha",
+        "provincia": "A Coruña",
+        "lat": 43.24854,
+        "lon": -8.58215,
+        "poblacion": 11773
+      },
+      {
+        "municipio": "Narón",
+        "provincia": "A Coruña",
+        "lat": 43.50114,
+        "lon": -8.19245,
+        "poblacion": 39890
+      },
+      {
+        "municipio": "Noia",
+        "provincia": "A Coruña",
+        "lat": 42.7852,
+        "lon": -8.88782,
+        "poblacion": 14108
+      },
+      {
+        "municipio": "Oleiros",
+        "provincia": "A Coruña",
+        "lat": 43.33322,
+        "lon": -8.31716,
+        "poblacion": 38750
+      },
+      {
+        "municipio": "Ordes",
+        "provincia": "A Coruña",
+        "lat": 43.07662,
+        "lon": -8.40769,
+        "poblacion": 12970
+      },
+      {
+        "municipio": "Rianxo",
+        "provincia": "A Coruña",
+        "lat": 42.65198,
+        "lon": -8.81835,
+        "poblacion": 10755
+      },
+      {
+        "municipio": "Ribeira",
+        "provincia": "A Coruña",
+        "lat": 42.55492,
+        "lon": -8.99334,
+        "poblacion": 27110
+      },
+      {
+        "municipio": "Sada",
+        "provincia": "A Coruña",
+        "lat": 43.35153,
+        "lon": -8.25359,
+        "poblacion": 17469
+      },
+      {
+        "municipio": "Santiago de Compostela",
+        "provincia": "A Coruña",
+        "lat": 42.88014,
+        "lon": -8.54628,
+        "poblacion": 100842
+      },
+      {
+        "municipio": "Teo",
+        "provincia": "A Coruña",
+        "lat": 42.79505,
+        "lon": -8.549,
+        "poblacion": 19038
+      },
+      {
+        "municipio": "Foz",
+        "provincia": "Lugo",
+        "lat": 43.5685,
+        "lon": -7.25972,
+        "poblacion": 10415
+      },
+      {
+        "municipio": "Lugo",
+        "provincia": "Lugo",
+        "lat": 43.01002,
+        "lon": -7.55563,
+        "poblacion": 100071
+      },
+      {
+        "municipio": "Monforte de Lemos",
+        "provincia": "Lugo",
+        "lat": 42.52284,
+        "lon": -7.51684,
+        "poblacion": 18989
+      },
+      {
+        "municipio": "Sarria",
+        "provincia": "Lugo",
+        "lat": 42.77698,
+        "lon": -7.41629,
+        "poblacion": 13776
+      },
+      {
+        "municipio": "Vilalba",
+        "provincia": "Lugo",
+        "lat": 43.29711,
+        "lon": -7.68076,
+        "poblacion": 13946
+      },
+      {
+        "municipio": "Viveiro",
+        "provincia": "Lugo",
+        "lat": 43.66214,
+        "lon": -7.59522,
+        "poblacion": 15091
+      },
+      {
+        "municipio": "Barbadás",
+        "provincia": "Ourense",
+        "lat": 42.29905,
+        "lon": -7.88747,
+        "poblacion": 11192
+      },
+      {
+        "municipio": "O Barco de Valdeorras",
+        "provincia": "Ourense",
+        "lat": 42.41645,
+        "lon": -6.98465,
+        "poblacion": 13370
+      },
+      {
+        "municipio": "O Carballiño",
+        "provincia": "Ourense",
+        "lat": 42.42972,
+        "lon": -8.07754,
+        "poblacion": 14238
+      },
+      {
+        "municipio": "Ourense",
+        "provincia": "Ourense",
+        "lat": 42.33553,
+        "lon": -7.86384,
+        "poblacion": 105609
+      },
+      {
+        "municipio": "Verín",
+        "provincia": "Ourense",
+        "lat": 41.93841,
+        "lon": -7.43728,
+        "poblacion": 13921
+      },
+      {
+        "municipio": "Baiona",
+        "provincia": "Pontevedra",
+        "lat": 42.11921,
+        "lon": -8.84962,
+        "poblacion": 12366
+      },
+      {
+        "municipio": "Bueu",
+        "provincia": "Pontevedra",
+        "lat": 42.32663,
+        "lon": -8.78462,
+        "poblacion": 11829
+      },
+      {
+        "municipio": "Cambados",
+        "provincia": "Pontevedra",
+        "lat": 42.51547,
+        "lon": -8.81466,
+        "poblacion": 13863
+      },
+      {
+        "municipio": "Cangas",
+        "provincia": "Pontevedra",
+        "lat": 42.26368,
+        "lon": -8.78043,
+        "poblacion": 26698
+      },
+      {
+        "municipio": "A Estrada",
+        "provincia": "Pontevedra",
+        "lat": 42.68852,
+        "lon": -8.48902,
+        "poblacion": 20101
+      },
+      {
+        "municipio": "Gondomar",
+        "provincia": "Pontevedra",
+        "lat": 42.11064,
+        "lon": -8.76152,
+        "poblacion": 15109
+      },
+      {
+        "municipio": "O Grove",
+        "provincia": "Pontevedra",
+        "lat": 42.49651,
+        "lon": -8.86522,
+        "poblacion": 10877
+      },
+      {
+        "municipio": "Lalín",
+        "provincia": "Pontevedra",
+        "lat": 42.66061,
+        "lon": -8.11661,
+        "poblacion": 20255
+      },
+      {
+        "municipio": "Marín",
+        "provincia": "Pontevedra",
+        "lat": 42.39283,
+        "lon": -8.69898,
+        "poblacion": 23976
+      },
+      {
+        "municipio": "Moaña",
+        "provincia": "Pontevedra",
+        "lat": 42.28717,
+        "lon": -8.7333,
+        "poblacion": 19316
+      },
+      {
+        "municipio": "Mos",
+        "provincia": "Pontevedra",
+        "lat": 42.19134,
+        "lon": -8.64013,
+        "poblacion": 15221
+      },
+      {
+        "municipio": "Nigrán",
+        "provincia": "Pontevedra",
+        "lat": 42.14158,
+        "lon": -8.80653,
+        "poblacion": 18156
+      },
+      {
+        "municipio": "Pontevedra",
+        "provincia": "Pontevedra",
+        "lat": 42.43199,
+        "lon": -8.64686,
+        "poblacion": 83339
+      },
+      {
+        "municipio": "O Porriño",
+        "provincia": "Pontevedra",
+        "lat": 42.16178,
+        "lon": -8.62078,
+        "poblacion": 20935
+      },
+      {
+        "municipio": "Poio",
+        "provincia": "Pontevedra",
+        "lat": 42.44614,
+        "lon": -8.68577,
+        "poblacion": 17426
+      },
+      {
+        "municipio": "Ponteareas",
+        "provincia": "Pontevedra",
+        "lat": 42.17364,
+        "lon": -8.5032,
+        "poblacion": 23206
+      },
+      {
+        "municipio": "Redondela",
+        "provincia": "Pontevedra",
+        "lat": 42.28378,
+        "lon": -8.60891,
+        "poblacion": 28928
+      },
+      {
+        "municipio": "Salvaterra de Miño",
+        "provincia": "Pontevedra",
+        "lat": 42.0832,
+        "lon": -8.4982,
+        "poblacion": 10632
+      },
+      {
+        "municipio": "Sanxenxo",
+        "provincia": "Pontevedra",
+        "lat": 42.40028,
+        "lon": -8.80667,
+        "poblacion": 17990
+      },
+      {
+        "municipio": "Tomiño",
+        "provincia": "Pontevedra",
+        "lat": 41.99132,
+        "lon": -8.74283,
+        "poblacion": 13814
+      },
+      {
+        "municipio": "Tui",
+        "provincia": "Pontevedra",
+        "lat": 42.0465,
+        "lon": -8.64431,
+        "poblacion": 17499
+      },
+      {
+        "municipio": "Vigo",
+        "provincia": "Pontevedra",
+        "lat": 42.23589,
+        "lon": -8.72679,
+        "poblacion": 295735
+      },
+      {
+        "municipio": "Vilagarcía de Arousa",
+        "provincia": "Pontevedra",
+        "lat": 42.59726,
+        "lon": -8.76357,
+        "poblacion": 37975
+      },
+      {
+        "municipio": "Vilanova de Arousa",
+        "provincia": "Pontevedra",
+        "lat": 42.56208,
+        "lon": -8.82664,
+        "poblacion": 10182
+      }
+    ],
+    "Madrid, Comunidad de": [
+      {
+        "municipio": "El Álamo",
+        "provincia": "Madrid",
+        "lat": 40.23031,
+        "lon": -3.99067,
+        "poblacion": 10590
+      },
+      {
+        "municipio": "Alcalá de Henares",
+        "provincia": "Madrid",
+        "lat": 40.48179,
+        "lon": -3.36487,
+        "poblacion": 202549
+      },
+      {
+        "municipio": "Alcobendas",
+        "provincia": "Madrid",
+        "lat": 40.54746,
+        "lon": -3.64187,
+        "poblacion": 123222
+      },
+      {
+        "municipio": "Alcorcón",
+        "provincia": "Madrid",
+        "lat": 40.3495,
+        "lon": -3.82879,
+        "poblacion": 176806
+      },
+      {
+        "municipio": "Algete",
+        "provincia": "Madrid",
+        "lat": 40.59625,
+        "lon": -3.49784,
+        "poblacion": 21194
+      },
+      {
+        "municipio": "Alpedrete",
+        "provincia": "Madrid",
+        "lat": 40.65887,
+        "lon": -4.02348,
+        "poblacion": 15831
+      },
+      {
+        "municipio": "Aranjuez",
+        "provincia": "Madrid",
+        "lat": 40.03219,
+        "lon": -3.60352,
+        "poblacion": 63838
+      },
+      {
+        "municipio": "Arganda del Rey",
+        "provincia": "Madrid",
+        "lat": 40.30079,
+        "lon": -3.43746,
+        "poblacion": 60105
+      },
+      {
+        "municipio": "Arroyomolinos",
+        "provincia": "Madrid",
+        "lat": 40.26771,
+        "lon": -3.9202,
+        "poblacion": 38185
+      },
+      {
+        "municipio": "Boadilla del Monte",
+        "provincia": "Madrid",
+        "lat": 40.40782,
+        "lon": -3.87917,
+        "poblacion": 66319
+      },
+      {
+        "municipio": "Brunete",
+        "provincia": "Madrid",
+        "lat": 40.40543,
+        "lon": -3.99774,
+        "poblacion": 11261
+      },
+      {
+        "municipio": "Ciempozuelos",
+        "provincia": "Madrid",
+        "lat": 40.15895,
+        "lon": -3.61828,
+        "poblacion": 26254
+      },
+      {
+        "municipio": "Colmenar Viejo",
+        "provincia": "Madrid",
+        "lat": 40.65881,
+        "lon": -3.76615,
+        "poblacion": 58654
+      },
+      {
+        "municipio": "Collado Villalba",
+        "provincia": "Madrid",
+        "lat": 40.6458,
+        "lon": -3.99159,
+        "poblacion": 67956
+      },
+      {
+        "municipio": "Coslada",
+        "provincia": "Madrid",
+        "lat": 40.42628,
+        "lon": -3.56556,
+        "poblacion": 80365
+      },
+      {
+        "municipio": "Daganzo de Arriba",
+        "provincia": "Madrid",
+        "lat": 40.54494,
+        "lon": -3.45789,
+        "poblacion": 10758
+      },
+      {
+        "municipio": "El Escorial",
+        "provincia": "Madrid",
+        "lat": 40.5851,
+        "lon": -4.12958,
+        "poblacion": 17322
+      },
+      {
+        "municipio": "Fuenlabrada",
+        "provincia": "Madrid",
+        "lat": 40.28403,
+        "lon": -3.7998,
+        "poblacion": 189814
+      },
+      {
+        "municipio": "Galapagar",
+        "provincia": "Madrid",
+        "lat": 40.58053,
+        "lon": -4.00609,
+        "poblacion": 36805
+      },
+      {
+        "municipio": "Getafe",
+        "provincia": "Madrid",
+        "lat": 40.30555,
+        "lon": -3.73233,
+        "poblacion": 195628
+      },
+      {
+        "municipio": "Griñón",
+        "provincia": "Madrid",
+        "lat": 40.21313,
+        "lon": -3.85289,
+        "poblacion": 10785
+      },
+      {
+        "municipio": "Guadarrama",
+        "provincia": "Madrid",
+        "lat": 40.67252,
+        "lon": -4.08879,
+        "poblacion": 17545
+      },
+      {
+        "municipio": "Humanes de Madrid",
+        "provincia": "Madrid",
+        "lat": 40.25081,
+        "lon": -3.82904,
+        "poblacion": 20549
+      },
+      {
+        "municipio": "Leganés",
+        "provincia": "Madrid",
+        "lat": 40.32705,
+        "lon": -3.75838,
+        "poblacion": 195946
+      },
+      {
+        "municipio": "Madrid",
+        "provincia": "Madrid",
+        "lat": 40.41903,
+        "lon": -3.69198,
+        "poblacion": 3477497
+      },
+      {
+        "municipio": "Majadahonda",
+        "provincia": "Madrid",
+        "lat": 40.47286,
+        "lon": -3.87252,
+        "poblacion": 73662
+      },
+      {
+        "municipio": "Meco",
+        "provincia": "Madrid",
+        "lat": 40.55256,
+        "lon": -3.32445,
+        "poblacion": 15979
+      },
+      {
+        "municipio": "Mejorada del Campo",
+        "provincia": "Madrid",
+        "lat": 40.39607,
+        "lon": -3.48468,
+        "poblacion": 24976
+      },
+      {
+        "municipio": "Moralzarzal",
+        "provincia": "Madrid",
+        "lat": 40.67907,
+        "lon": -3.97174,
+        "poblacion": 14725
+      },
+      {
+        "municipio": "Móstoles",
+        "provincia": "Madrid",
+        "lat": 40.32271,
+        "lon": -3.8654,
+        "poblacion": 214293
+      },
+      {
+        "municipio": "Navalcarnero",
+        "provincia": "Madrid",
+        "lat": 40.29082,
+        "lon": -4.01514,
+        "poblacion": 33352
+      },
+      {
+        "municipio": "Paracuellos de Jarama",
+        "provincia": "Madrid",
+        "lat": 40.50513,
+        "lon": -3.53186,
+        "poblacion": 27649
+      },
+      {
+        "municipio": "Parla",
+        "provincia": "Madrid",
+        "lat": 40.23759,
+        "lon": -3.7727,
+        "poblacion": 138012
+      },
+      {
+        "municipio": "Pinto",
+        "provincia": "Madrid",
+        "lat": 40.24099,
+        "lon": -3.7001,
+        "poblacion": 56592
+      },
+      {
+        "municipio": "Pozuelo de Alarcón",
+        "provincia": "Madrid",
+        "lat": 40.43438,
+        "lon": -3.81393,
+        "poblacion": 89474
+      },
+      {
+        "municipio": "Rivas-Vaciamadrid",
+        "provincia": "Madrid",
+        "lat": 40.35498,
+        "lon": -3.54779,
+        "poblacion": 103243
+      },
+      {
+        "municipio": "Las Rozas de Madrid",
+        "provincia": "Madrid",
+        "lat": 40.49313,
+        "lon": -3.87437,
+        "poblacion": 99579
+      },
+      {
+        "municipio": "San Agustín del Guadalix",
+        "provincia": "Madrid",
+        "lat": 40.67838,
+        "lon": -3.61576,
+        "poblacion": 13947
+      },
+      {
+        "municipio": "San Fernando de Henares",
+        "provincia": "Madrid",
+        "lat": 40.42499,
+        "lon": -3.53516,
+        "poblacion": 39033
+      },
+      {
+        "municipio": "San Lorenzo de El Escorial",
+        "provincia": "Madrid",
+        "lat": 40.59144,
+        "lon": -4.14896,
+        "poblacion": 18942
+      },
+      {
+        "municipio": "San Martín de la Vega",
+        "provincia": "Madrid",
+        "lat": 40.20784,
+        "lon": -3.5686,
+        "poblacion": 20936
+      },
+      {
+        "municipio": "San Sebastián de los Reyes",
+        "provincia": "Madrid",
+        "lat": 40.54756,
+        "lon": -3.6264,
+        "poblacion": 97330
+      },
+      {
+        "municipio": "Torrejón de Ardoz",
+        "provincia": "Madrid",
+        "lat": 40.45917,
+        "lon": -3.47982,
+        "poblacion": 144211
+      },
+      {
+        "municipio": "Torrejón de la Calzada",
+        "provincia": "Madrid",
+        "lat": 40.20089,
+        "lon": -3.79933,
+        "poblacion": 10618
+      },
+      {
+        "municipio": "Torrelodones",
+        "provincia": "Madrid",
+        "lat": 40.5756,
+        "lon": -3.9293,
+        "poblacion": 25324
+      },
+      {
+        "municipio": "Valdemorillo",
+        "provincia": "Madrid",
+        "lat": 40.50104,
+        "lon": -4.06835,
+        "poblacion": 14395
+      },
+      {
+        "municipio": "Valdemoro",
+        "provincia": "Madrid",
+        "lat": 40.19077,
+        "lon": -3.677,
+        "poblacion": 86078
+      },
+      {
+        "municipio": "Velilla de San Antonio",
+        "provincia": "Madrid",
+        "lat": 40.36696,
+        "lon": -3.48786,
+        "poblacion": 14467
+      },
+      {
+        "municipio": "Villalbilla",
+        "provincia": "Madrid",
+        "lat": 40.43251,
+        "lon": -3.29869,
+        "poblacion": 18661
+      },
+      {
+        "municipio": "Villanueva de la Cañada",
+        "provincia": "Madrid",
+        "lat": 40.44658,
+        "lon": -4.00541,
+        "poblacion": 23784
+      },
+      {
+        "municipio": "Villanueva del Pardillo",
+        "provincia": "Madrid",
+        "lat": 40.4907,
+        "lon": -3.96427,
+        "poblacion": 18415
+      },
+      {
+        "municipio": "Villaviciosa de Odón",
+        "provincia": "Madrid",
+        "lat": 40.35861,
+        "lon": -3.90188,
+        "poblacion": 30068
+      },
+      {
+        "municipio": "Tres Cantos",
+        "provincia": "Madrid",
+        "lat": 40.59907,
+        "lon": -3.71221,
+        "poblacion": 54506
+      }
+    ],
+    "Murcia, Región de": [
+      {
+        "municipio": "Abarán",
+        "provincia": "Murcia",
+        "lat": 38.20281,
+        "lon": -1.40034,
+        "poblacion": 13225
+      },
+      {
+        "municipio": "Águilas",
+        "provincia": "Murcia",
+        "lat": 37.40418,
+        "lon": -1.58218,
+        "poblacion": 37761
+      },
+      {
+        "municipio": "Alcantarilla",
+        "provincia": "Murcia",
+        "lat": 37.97204,
+        "lon": -1.20954,
+        "poblacion": 43791
+      },
+      {
+        "municipio": "Alguazas",
+        "provincia": "Murcia",
+        "lat": 38.0513,
+        "lon": -1.24182,
+        "poblacion": 10419
+      },
+      {
+        "municipio": "Alhama de Murcia",
+        "provincia": "Murcia",
+        "lat": 37.85151,
+        "lon": -1.42643,
+        "poblacion": 24227
+      },
+      {
+        "municipio": "Archena",
+        "provincia": "Murcia",
+        "lat": 38.11416,
+        "lon": -1.29872,
+        "poblacion": 20795
+      },
+      {
+        "municipio": "Beniel",
+        "provincia": "Murcia",
+        "lat": 38.04634,
+        "lon": -1.00144,
+        "poblacion": 11548
+      },
+      {
+        "municipio": "Bullas",
+        "provincia": "Murcia",
+        "lat": 38.04955,
+        "lon": -1.67084,
+        "poblacion": 11999
+      },
+      {
+        "municipio": "Calasparra",
+        "provincia": "Murcia",
+        "lat": 38.23125,
+        "lon": -1.69753,
+        "poblacion": 10384
+      },
+      {
+        "municipio": "Caravaca de la Cruz",
+        "provincia": "Murcia",
+        "lat": 38.10767,
+        "lon": -1.85988,
+        "poblacion": 26236
+      },
+      {
+        "municipio": "Cartagena",
+        "provincia": "Murcia",
+        "lat": 37.60089,
+        "lon": -0.98493,
+        "poblacion": 220400
+      },
+      {
+        "municipio": "Cehegín",
+        "provincia": "Murcia",
+        "lat": 38.09601,
+        "lon": -1.79867,
+        "poblacion": 14650
+      },
+      {
+        "municipio": "Ceutí",
+        "provincia": "Murcia",
+        "lat": 38.07802,
+        "lon": -1.27446,
+        "poblacion": 13152
+      },
+      {
+        "municipio": "Cieza",
+        "provincia": "Murcia",
+        "lat": 38.23659,
+        "lon": -1.42773,
+        "poblacion": 35452
+      },
+      {
+        "municipio": "Fortuna",
+        "provincia": "Murcia",
+        "lat": 38.17987,
+        "lon": -1.12323,
+        "poblacion": 11563
+      },
+      {
+        "municipio": "Fuente Álamo de Murcia",
+        "provincia": "Murcia",
+        "lat": 37.72336,
+        "lon": -1.17009,
+        "poblacion": 19088
+      },
+      {
+        "municipio": "Jumilla",
+        "provincia": "Murcia",
+        "lat": 38.47468,
+        "lon": -1.3291,
+        "poblacion": 27434
+      },
+      {
+        "municipio": "Lorca",
+        "provincia": "Murcia",
+        "lat": 37.67649,
+        "lon": -1.69989,
+        "poblacion": 98613
+      },
+      {
+        "municipio": "Mazarrón",
+        "provincia": "Murcia",
+        "lat": 37.59736,
+        "lon": -1.31649,
+        "poblacion": 35642
+      },
+      {
+        "municipio": "Molina de Segura",
+        "provincia": "Murcia",
+        "lat": 38.055,
+        "lon": -1.2131,
+        "poblacion": 78210
+      },
+      {
+        "municipio": "Mula",
+        "provincia": "Murcia",
+        "lat": 38.04161,
+        "lon": -1.49109,
+        "poblacion": 17986
+      },
+      {
+        "municipio": "Murcia",
+        "provincia": "Murcia",
+        "lat": 37.98346,
+        "lon": -1.13021,
+        "poblacion": 477631
+      },
+      {
+        "municipio": "Puerto Lumbreras",
+        "provincia": "Murcia",
+        "lat": 37.56126,
+        "lon": -1.80862,
+        "poblacion": 18240
+      },
+      {
+        "municipio": "San Javier",
+        "provincia": "Murcia",
+        "lat": 37.8055,
+        "lon": -0.83475,
+        "poblacion": 36385
+      },
+      {
+        "municipio": "San Pedro del Pinatar",
+        "provincia": "Murcia",
+        "lat": 37.83616,
+        "lon": -0.79186,
+        "poblacion": 29726
+      },
+      {
+        "municipio": "Torre-Pacheco",
+        "provincia": "Murcia",
+        "lat": 37.7412,
+        "lon": -0.95377,
+        "poblacion": 41158
+      },
+      {
+        "municipio": "Las Torres de Cotillas",
+        "provincia": "Murcia",
+        "lat": 38.02771,
+        "lon": -1.23972,
+        "poblacion": 22814
+      },
+      {
+        "municipio": "Totana",
+        "provincia": "Murcia",
+        "lat": 37.76993,
+        "lon": -1.5028,
+        "poblacion": 34162
+      },
+      {
+        "municipio": "La Unión",
+        "provincia": "Murcia",
+        "lat": 37.61723,
+        "lon": -0.87813,
+        "poblacion": 21318
+      },
+      {
+        "municipio": "Yecla",
+        "provincia": "Murcia",
+        "lat": 38.61254,
+        "lon": -1.11667,
+        "poblacion": 36398
+      },
+      {
+        "municipio": "Santomera",
+        "provincia": "Murcia",
+        "lat": 38.06164,
+        "lon": -1.04884,
+        "poblacion": 16394
+      },
+      {
+        "municipio": "Los Alcázares",
+        "provincia": "Murcia",
+        "lat": 37.73923,
+        "lon": -0.85194,
+        "poblacion": 20163
+      }
+    ],
+    "Navarra,Comunidad Foral de": [
+      {
+        "municipio": "Ansoáin/Antsoain",
+        "provincia": "Navarra",
+        "lat": 42.83391,
+        "lon": -1.63864,
+        "poblacion": 10656
+      },
+      {
+        "municipio": "Aranguren",
+        "provincia": "Navarra",
+        "lat": 42.78906,
+        "lon": -1.53543,
+        "poblacion": 13200
+      },
+      {
+        "municipio": "Burlada/Burlata",
+        "provincia": "Navarra",
+        "lat": 42.8229,
+        "lon": -1.614,
+        "poblacion": 21229
+      },
+      {
+        "municipio": "Valle de Egüés/Eguesibar",
+        "provincia": "Navarra",
+        "lat": 42.81149,
+        "lon": -1.59391,
+        "poblacion": 22785
+      },
+      {
+        "municipio": "Estella-Lizarra",
+        "provincia": "Navarra",
+        "lat": 42.67046,
+        "lon": -2.03059,
+        "poblacion": 14356
+      },
+      {
+        "municipio": "Pamplona/Iruña",
+        "provincia": "Navarra",
+        "lat": 42.81856,
+        "lon": -1.64441,
+        "poblacion": 209676
+      },
+      {
+        "municipio": "Tafalla",
+        "provincia": "Navarra",
+        "lat": 42.52785,
+        "lon": -1.67484,
+        "poblacion": 10867
+      },
+      {
+        "municipio": "Tudela",
+        "provincia": "Navarra",
+        "lat": 42.06369,
+        "lon": -1.60605,
+        "poblacion": 38773
+      },
+      {
+        "municipio": "Barañáin/Barañain",
+        "provincia": "Navarra",
+        "lat": 42.80473,
+        "lon": -1.68432,
+        "poblacion": 19588
+      },
+      {
+        "municipio": "Berriozar",
+        "provincia": "Navarra",
+        "lat": 42.83556,
+        "lon": -1.67444,
+        "poblacion": 11317
+      },
+      {
+        "municipio": "Zizur Mayor/Zizur Nagusia",
+        "provincia": "Navarra",
+        "lat": 42.78723,
+        "lon": -1.69248,
+        "poblacion": 16466
+      }
+    ],
+    "País Vasco": [
+      {
+        "municipio": "Amurrio",
+        "provincia": "Araba/Álava",
+        "lat": 43.05266,
+        "lon": -3.00102,
+        "poblacion": 10346
+      },
+      {
+        "municipio": "Laudio/Llodio",
+        "provincia": "Araba/Álava",
+        "lat": 43.1432,
+        "lon": -2.96281,
+        "poblacion": 18063
+      },
+      {
+        "municipio": "Vitoria-Gasteiz",
+        "provincia": "Araba/Álava",
+        "lat": 42.84682,
+        "lon": -2.67234,
+        "poblacion": 260402
+      },
+      {
+        "municipio": "Andoain",
+        "provincia": "Gipuzkoa",
+        "lat": 43.21942,
+        "lon": -2.01998,
+        "poblacion": 14505
+      },
+      {
+        "municipio": "Azkoitia",
+        "provincia": "Gipuzkoa",
+        "lat": 43.17766,
+        "lon": -2.31245,
+        "poblacion": 11768
+      },
+      {
+        "municipio": "Azpeitia",
+        "provincia": "Gipuzkoa",
+        "lat": 43.18405,
+        "lon": -2.26605,
+        "poblacion": 15297
+      },
+      {
+        "municipio": "Beasain",
+        "provincia": "Gipuzkoa",
+        "lat": 43.04729,
+        "lon": -2.19605,
+        "poblacion": 14019
+      },
+      {
+        "municipio": "Eibar",
+        "provincia": "Gipuzkoa",
+        "lat": 43.18454,
+        "lon": -2.47342,
+        "poblacion": 27464
+      },
+      {
+        "municipio": "Elgoibar",
+        "provincia": "Gipuzkoa",
+        "lat": 43.21431,
+        "lon": -2.41716,
+        "poblacion": 11709
+      },
+      {
+        "municipio": "Hondarribia",
+        "provincia": "Gipuzkoa",
+        "lat": 43.36242,
+        "lon": -1.79153,
+        "poblacion": 16768
+      },
+      {
+        "municipio": "Hernani",
+        "provincia": "Gipuzkoa",
+        "lat": 43.26507,
+        "lon": -1.97594,
+        "poblacion": 20378
+      },
+      {
+        "municipio": "Irun",
+        "provincia": "Gipuzkoa",
+        "lat": 43.33771,
+        "lon": -1.7888,
+        "poblacion": 63737
+      },
+      {
+        "municipio": "Arrasate/Mondragón",
+        "provincia": "Gipuzkoa",
+        "lat": 43.06583,
+        "lon": -2.48984,
+        "poblacion": 22411
+      },
+      {
+        "municipio": "Oñati",
+        "provincia": "Gipuzkoa",
+        "lat": 43.0326,
+        "lon": -2.41316,
+        "poblacion": 11518
+      },
+      {
+        "municipio": "Oiartzun",
+        "provincia": "Gipuzkoa",
+        "lat": 43.29917,
+        "lon": -1.86029,
+        "poblacion": 10468
+      },
+      {
+        "municipio": "Pasaia",
+        "provincia": "Gipuzkoa",
+        "lat": 43.32458,
+        "lon": -1.91752,
+        "poblacion": 16172
+      },
+      {
+        "municipio": "Errenteria",
+        "provincia": "Gipuzkoa",
+        "lat": 43.31269,
+        "lon": -1.89877,
+        "poblacion": 39341
+      },
+      {
+        "municipio": "Donostia/San Sebastián",
+        "provincia": "Gipuzkoa",
+        "lat": 43.32152,
+        "lon": -1.98572,
+        "poblacion": 189507
+      },
+      {
+        "municipio": "Tolosa",
+        "provincia": "Gipuzkoa",
+        "lat": 43.13809,
+        "lon": -2.07192,
+        "poblacion": 20121
+      },
+      {
+        "municipio": "Bergara",
+        "provincia": "Gipuzkoa",
+        "lat": 43.11748,
+        "lon": -2.41307,
+        "poblacion": 14415
+      },
+      {
+        "municipio": "Ordizia",
+        "provincia": "Gipuzkoa",
+        "lat": 43.05369,
+        "lon": -2.17924,
+        "poblacion": 10792
+      },
+      {
+        "municipio": "Zarautz",
+        "provincia": "Gipuzkoa",
+        "lat": 43.2854,
+        "lon": -2.17509,
+        "poblacion": 23467
+      },
+      {
+        "municipio": "Zumaia",
+        "provincia": "Gipuzkoa",
+        "lat": 43.29689,
+        "lon": -2.25839,
+        "poblacion": 10154
+      },
+      {
+        "municipio": "Lasarte-Oria",
+        "provincia": "Gipuzkoa",
+        "lat": 43.26838,
+        "lon": -2.02036,
+        "poblacion": 19413
+      },
+      {
+        "municipio": "Amorebieta-Etxano",
+        "provincia": "Bizkaia",
+        "lat": 43.2203,
+        "lon": -2.73212,
+        "poblacion": 19639
+      },
+      {
+        "municipio": "Arrigorriaga",
+        "provincia": "Bizkaia",
+        "lat": 43.20591,
+        "lon": -2.88772,
+        "poblacion": 11938
+      },
+      {
+        "municipio": "Barakaldo",
+        "provincia": "Bizkaia",
+        "lat": 43.29759,
+        "lon": -2.98609,
+        "poblacion": 103084
+      },
+      {
+        "municipio": "Basauri",
+        "provincia": "Bizkaia",
+        "lat": 43.23535,
+        "lon": -2.89171,
+        "poblacion": 40262
+      },
+      {
+        "municipio": "Bermeo",
+        "provincia": "Bizkaia",
+        "lat": 43.42024,
+        "lon": -2.72307,
+        "poblacion": 17116
+      },
+      {
+        "municipio": "Bilbao",
+        "provincia": "Bizkaia",
+        "lat": 43.26422,
+        "lon": -2.92346,
+        "poblacion": 350975
+      },
+      {
+        "municipio": "Durango",
+        "provincia": "Bizkaia",
+        "lat": 43.16713,
+        "lon": -2.63203,
+        "poblacion": 30181
+      },
+      {
+        "municipio": "Etxebarri",
+        "provincia": "Bizkaia",
+        "lat": 43.24622,
+        "lon": -2.89229,
+        "poblacion": 12035
+      },
+      {
+        "municipio": "Ermua",
+        "provincia": "Bizkaia",
+        "lat": 43.18587,
+        "lon": -2.50226,
+        "poblacion": 15560
+      },
+      {
+        "municipio": "Galdakao",
+        "provincia": "Bizkaia",
+        "lat": 43.23109,
+        "lon": -2.84005,
+        "poblacion": 24767
+      },
+      {
+        "municipio": "Getxo",
+        "provincia": "Bizkaia",
+        "lat": 43.34324,
+        "lon": -3.00766,
+        "poblacion": 75967
+      },
+      {
+        "municipio": "Gernika-Lumo",
+        "provincia": "Bizkaia",
+        "lat": 43.31541,
+        "lon": -2.67863,
+        "poblacion": 17081
+      },
+      {
+        "municipio": "Leioa",
+        "provincia": "Bizkaia",
+        "lat": 43.32781,
+        "lon": -2.98632,
+        "poblacion": 32708
+      },
+      {
+        "municipio": "Mungia",
+        "provincia": "Bizkaia",
+        "lat": 43.35467,
+        "lon": -2.84656,
+        "poblacion": 18135
+      },
+      {
+        "municipio": "Portugalete",
+        "provincia": "Bizkaia",
+        "lat": 43.32127,
+        "lon": -3.01722,
+        "poblacion": 44864
+      },
+      {
+        "municipio": "Valle de Trápaga-Trapagaran",
+        "provincia": "Bizkaia",
+        "lat": 43.30539,
+        "lon": -3.0381,
+        "poblacion": 11795
+      },
+      {
+        "municipio": "Santurtzi",
+        "provincia": "Bizkaia",
+        "lat": 43.3288,
+        "lon": -3.033,
+        "poblacion": 46530
+      },
+      {
+        "municipio": "Sestao",
+        "provincia": "Bizkaia",
+        "lat": 43.30971,
+        "lon": -3.00763,
+        "poblacion": 28473
+      },
+      {
+        "municipio": "Sopela",
+        "provincia": "Bizkaia",
+        "lat": 43.38165,
+        "lon": -2.98107,
+        "poblacion": 15040
+      },
+      {
+        "municipio": "Erandio",
+        "provincia": "Bizkaia",
+        "lat": 43.30289,
+        "lon": -2.97546,
+        "poblacion": 24721
+      }
+    ],
+    "Rioja, La": [
+      {
+        "municipio": "Arnedo",
+        "provincia": "La Rioja",
+        "lat": 42.2278,
+        "lon": -2.10012,
+        "poblacion": 15076
+      },
+      {
+        "municipio": "Calahorra",
+        "provincia": "La Rioja",
+        "lat": 42.30361,
+        "lon": -1.96518,
+        "poblacion": 25292
+      },
+      {
+        "municipio": "Haro",
+        "provincia": "La Rioja",
+        "lat": 42.57712,
+        "lon": -2.84634,
+        "poblacion": 12153
+      },
+      {
+        "municipio": "Lardero",
+        "provincia": "La Rioja",
+        "lat": 42.42785,
+        "lon": -2.46261,
+        "poblacion": 12100
+      },
+      {
+        "municipio": "Logroño",
+        "provincia": "La Rioja",
+        "lat": 42.46631,
+        "lon": -2.4391,
+        "poblacion": 151681
+      }
+    ]
+  },
+  "facturacion_por_empleado_eur": {
+    "Industria": 517000,
+    "Comercio": 362000,
+    "Transporte y Almacenamiento": 179000,
+    "Hostelería": 75000,
+    "Educación, Sanidad y Servicios sociales": 61000,
+    "Resto de servicios": 122000,
+    "Construcción": 109000
+  },
+  "facturacion_sigma_lognormal": 0.3,
+  "p_proveedor_correo": {
+    "M365": 0.545,
+    "Google": 0.231,
+    "Otro": 0.224
+  },
+  "p_competidor_correo": {
+    "Ninguno": 0.825,
+    "Proofpoint": 0.095,
+    "Competidor": 0.053,
+    "Hornetsecurity": 0.026
+  },
+  "p_tiene_backup": 0.9041,
+  "p_formacion_ciber": 0.5502,
+  "p_incidente_previo": 0.0598,
+  "p_usa_windows": 0.7847,
+  "sectores_nis2": [
+    "Industria",
+    "Transporte y Almacenamiento",
+    "Educación, Sanidad y Servicios sociales"
+  ],
+  "empleados_min": 250,
+  "empleados_max": 300,
+  "_fuentes": {
+    "pesos_ccaa_sector": "INE DIRCE, empresas por comunidad y sector",
+    "municipios_por_ccaa": "CNIG Nomenclátor, municipios de 10.000+ habitantes",
+    "facturacion_por_empleado_eur": "INE Estadística Estructural de Empresas (Industria 2024, Comercio y Servicios 2023), tramo 250+",
+    "p_proveedor_correo": "Medición propia de MX, 189 organizaciones, 10/12/2026",
+    "p_competidor_correo": "Medición propia de MX, 189 organizaciones, 10/12/2026",
+    "p_tiene_backup / p_formacion_ciber / p_incidente_previo": "INE Encuesta TIC 2025, F.1.E / F.2.B / F.3",
+    "p_usa_windows": "StatCounter España escritorio, sept. 2026",
+    "sectores_nis2": "Directiva NIS2 anexos I/II (INCIBE)"
+  },
+  "ampliacion_hornetsecurity": {
+    "version": 1,
+    "columnas_csv": [
+      "cnae_code",
+      "peso_muestral_ccaa_sector",
+      "facturacion_por_empleado",
+      "proveedor_seguridad_detectado",
+      "competidor_externo_detectado",
+      "hornetsecurity_detectado",
+      "mx_microsoft_detectado",
+      "spf_microsoft_detectado",
+      "autodiscover_microsoft",
+      "num_registros_mx",
+      "spf_configurado",
+      "spf_policy",
+      "dmarc_configurado",
+      "dmarc_policy",
+      "usa_cloud",
+      "usa_ofimatica_cloud",
+      "tasa_adopcion_cloud_sector",
+      "tasa_incidentes_sector",
+      "tasa_backup_sector",
+      "tasa_formacion_ciber_sector",
+      "tasa_backup_tamano",
+      "tasa_formacion_ciber_tamano",
+      "tasa_incidentes_tamano",
+      "tasa_incidentes_region",
+      "tasa_aumento_inversion_ciber_sector"
+    ],
+    "semillas": {
+      "generacion_original": 42,
+      "ampliacion": 20261211,
+      "calibracion_dns": 20,
+      "calibracion_cloud": 21
+    },
+    "opciones_generacion_original": {
+      "n": 5000,
+      "locale": "es_ES",
+      "sigma_coordenadas": 0.01,
+      "peso_empleados_min": 1.5,
+      "peso_empleados_max": 1.0,
+      "p_windows_si_m365": 0.95
+    },
+    "ponderacion": {
+      "estratos": [
+        "ccaa",
+        "sector"
+      ],
+      "normalizacion": "Sobre estratos representados; peso medio 1.",
+      "iteraciones_calibracion": 160000
+    },
+    "cnae": {
+      "distribucion_por_sector": {
+        "Industria": {
+          "072": 0.003089598352214212,
+          "089": 0.0020597322348094747,
+          "101": 0.04531410916580845,
+          "102": 0.012358393408856848,
+          "103": 0.026776519052523172,
+          "104": 0.008238928939237899,
+          "105": 0.017507723995880537,
+          "106": 0.007209062821833162,
+          "107": 0.017507723995880537,
+          "108": 0.05458290422245108,
+          "109": 0.006179196704428424,
+          "110": 0.01956745623069001,
+          "120": 0.003089598352214212,
+          "131": 0.0010298661174047373,
+          "132": 0.0010298661174047373,
+          "133": 0.0020597322348094747,
+          "139": 0.003089598352214212,
+          "141": 0.004119464469618949,
+          "143": 0.0010298661174047373,
+          "151": 0.004119464469618949,
+          "152": 0.005149330587023687,
+          "162": 0.012358393408856848,
+          "171": 0.006179196704428424,
+          "172": 0.018537590113285273,
+          "181": 0.01544799176107106,
+          "192": 0.0010298661174047373,
+          "201": 0.025746652935118436,
+          "202": 0.003089598352214212,
+          "203": 0.008238928939237899,
+          "204": 0.029866117404737387,
+          "205": 0.008238928939237899,
+          "206": 0.003089598352214212,
+          "211": 0.021627188465499485,
+          "212": 0.0360453141091658,
+          "221": 0.007209062821833162,
+          "222": 0.05458290422245108,
+          "231": 0.011328527291452112,
+          "232": 0.0010298661174047373,
+          "233": 0.016477857878475798,
+          "234": 0.003089598352214212,
+          "235": 0.005149330587023687,
+          "236": 0.011328527291452112,
+          "237": 0.0020597322348094747,
+          "239": 0.007209062821833162,
+          "241": 0.005149330587023687,
+          "242": 0.004119464469618949,
+          "244": 0.016477857878475798,
+          "245": 0.01544799176107106,
+          "251": 0.021627188465499485,
+          "252": 0.003089598352214212,
+          "254": 0.0010298661174047373,
+          "255": 0.013388259526261586,
+          "256": 0.005149330587023687,
+          "257": 0.005149330587023687,
+          "259": 0.013388259526261586,
+          "261": 0.010298661174047374,
+          "263": 0.003089598352214212,
+          "265": 0.005149330587023687,
+          "266": 0.0020597322348094747,
+          "267": 0.0010298661174047373,
+          "271": 0.014418125643666324,
+          "272": 0.0010298661174047373,
+          "273": 0.003089598352214212,
+          "274": 0.004119464469618949,
+          "275": 0.006179196704428424,
+          "279": 0.004119464469618949,
+          "281": 0.011328527291452112,
+          "282": 0.032955715756951595,
+          "283": 0.0020597322348094747,
+          "284": 0.007209062821833162,
+          "289": 0.009268795056642637,
+          "291": 0.005149330587023687,
+          "292": 0.007209062821833162,
+          "293": 0.05458290422245108,
+          "301": 0.0010298661174047373,
+          "302": 0.0010298661174047373,
+          "303": 0.009268795056642637,
+          "309": 0.0020597322348094747,
+          "310": 0.01544799176107106,
+          "321": 0.0020597322348094747,
+          "323": 0.0010298661174047373,
+          "324": 0.0020597322348094747,
+          "325": 0.005149330587023687,
+          "329": 0.0010298661174047373,
+          "331": 0.029866117404737387,
+          "332": 0.006179196704428424,
+          "351": 0.014418125643666324,
+          "352": 0.004119464469618949,
+          "360": 0.02368692070030896,
+          "370": 0.0010298661174047373,
+          "381": 0.026776519052523172,
+          "382": 0.008238928939237899,
+          "383": 0.003089598352214212
+        },
+        "Comercio": {
+          "451": 0.08783783783783784,
+          "452": 0.005067567567567567,
+          "453": 0.033783783783783786,
+          "454": 0.0016891891891891893,
+          "461": 0.015202702702702702,
+          "462": 0.011824324324324325,
+          "463": 0.30574324324324326,
+          "464": 0.14527027027027026,
+          "465": 0.03885135135135136,
+          "466": 0.05067567567567567,
+          "467": 0.057432432432432436,
+          "469": 0.0016891891891891893,
+          "471": 0.06418918918918919,
+          "472": 0.015202702702702702,
+          "473": 0.0033783783783783786,
+          "474": 0.011824324324324325,
+          "475": 0.010135135135135134,
+          "476": 0.025337837837837836,
+          "477": 0.09628378378378379,
+          "479": 0.018581081081081082
+        },
+        "Construcción": {
+          "411": 0.044117647058823525,
+          "412": 0.2279411764705882,
+          "421": 0.21323529411764705,
+          "422": 0.06617647058823528,
+          "429": 0.03676470588235294,
+          "431": 0.014705882352941176,
+          "432": 0.32352941176470584,
+          "433": 0.022058823529411763,
+          "439": 0.051470588235294115
+        },
+        "Hostelería": {
+          "551": 0.4104803493449782,
+          "552": 0.039301310043668124,
+          "561": 0.30131004366812225,
+          "562": 0.23580786026200876,
+          "563": 0.013100436681222708
+        },
+        "Transporte y Almacenamiento": {
+          "491": 0.008333333333333333,
+          "492": 0.008333333333333333,
+          "493": 0.15,
+          "494": 0.27083333333333337,
+          "495": 0.008333333333333333,
+          "501": 0.004166666666666667,
+          "502": 0.008333333333333333,
+          "511": 0.0375,
+          "512": 0.004166666666666667,
+          "521": 0.05416666666666667,
+          "522": 0.4083333333333333,
+          "532": 0.0375
+        },
+        "Educación, Sanidad y Servicios sociales": {
+          "851": 0.016891891891891893,
+          "852": 0.07432432432432433,
+          "853": 0.1097972972972973,
+          "854": 0.0625,
+          "855": 0.10641891891891893,
+          "856": 0.006756756756756757,
+          "861": 0.15202702702702703,
+          "862": 0.04560810810810811,
+          "869": 0.07432432432432433,
+          "871": 0.020270270270270268,
+          "872": 0.033783783783783786,
+          "873": 0.08614864864864866,
+          "879": 0.02702702702702703,
+          "881": 0.11655405405405404,
+          "889": 0.06756756756756757
+        },
+        "Resto de servicios": {
+          "581": 0.011655011655011654,
+          "582": 0.006216006216006216,
+          "591": 0.013986013986013986,
+          "601": 0.003108003108003108,
+          "602": 0.006216006216006216,
+          "611": 0.004662004662004662,
+          "612": 0.003108003108003108,
+          "613": 0.000777000777000777,
+          "619": 0.010878010878010878,
+          "620": 0.09246309246309245,
+          "631": 0.015540015540015542,
+          "639": 0.002331002331002331,
+          "641": 0.022533022533022532,
+          "649": 0.0038850038850038854,
+          "651": 0.019425019425019424,
+          "661": 0.008547008547008546,
+          "662": 0.017871017871017872,
+          "663": 0.000777000777000777,
+          "681": 0.001554001554001554,
+          "682": 0.003108003108003108,
+          "683": 0.01320901320901321,
+          "691": 0.011655011655011654,
+          "692": 0.016317016317016316,
+          "701": 0.03496503496503497,
+          "702": 0.022533022533022532,
+          "711": 0.048174048174048176,
+          "712": 0.015540015540015542,
+          "721": 0.042735042735042736,
+          "722": 0.000777000777000777,
+          "731": 0.017094017094017092,
+          "732": 0.0038850038850038854,
+          "741": 0.000777000777000777,
+          "743": 0.002331002331002331,
+          "749": 0.016317016317016316,
+          "750": 0.0038850038850038854,
+          "771": 0.011655011655011654,
+          "773": 0.009324009324009324,
+          "774": 0.002331002331002331,
+          "781": 0.006993006993006993,
+          "782": 0.04351204351204351,
+          "783": 0.004662004662004662,
+          "791": 0.009324009324009324,
+          "799": 0.000777000777000777,
+          "801": 0.035742035742035744,
+          "802": 0.004662004662004662,
+          "811": 0.021756021756021756,
+          "812": 0.11421911421911421,
+          "813": 0.008547008547008546,
+          "821": 0.006993006993006993,
+          "822": 0.017094017094017092,
+          "823": 0.005439005439005439,
+          "829": 0.04972804972804973,
+          "900": 0.011655011655011654,
+          "910": 0.006216006216006216,
+          "920": 0.015540015540015542,
+          "931": 0.034188034188034185,
+          "932": 0.010878010878010878,
+          "941": 0.000777000777000777,
+          "942": 0.002331002331002331,
+          "949": 0.04895104895104895,
+          "951": 0.002331002331002331,
+          "952": 0.001554001554001554,
+          "960": 0.013986013986013986
+        }
+      },
+      "clasificacion": "CNAE-2009, grupo de tres dígitos",
+      "tamano_fuente": "250–999 asalariados"
+    },
+    "dns": {
+      "columnas": [
+        "mx_microsoft_detectado",
+        "spf_microsoft_detectado",
+        "autodiscover_microsoft",
+        "num_registros_mx",
+        "spf_configurado",
+        "spf_policy",
+        "dmarc_configurado",
+        "dmarc_policy"
+      ],
+      "senales_microsoft": [
+        "mx_microsoft_detectado",
+        "spf_microsoft_detectado",
+        "autodiscover_microsoft"
+      ],
+      "proveedor_compatible": "M365",
+      "n_muestra": 50,
+      "n_evaluable": 49,
+      "resolutor": "Google Public DNS",
+      "fecha": "2026-12-11",
+      "perfiles": [
+        {
+          "valores": {
+            "mx_microsoft_detectado": null,
+            "spf_microsoft_detectado": null,
+            "autodiscover_microsoft": null,
+            "num_registros_mx": null,
+            "spf_configurado": null,
+            "spf_policy": null,
+            "dmarc_configurado": null,
+            "dmarc_policy": null
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 0,
+            "spf_configurado": false,
+            "spf_policy": "ausente",
+            "dmarc_configurado": false,
+            "dmarc_policy": "ausente"
+          },
+          "frecuencia": 2
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 0,
+            "spf_configurado": true,
+            "spf_policy": "~all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "quarantine"
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 1,
+            "spf_configurado": true,
+            "spf_policy": "-all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "none"
+          },
+          "frecuencia": 3
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 1,
+            "spf_configurado": true,
+            "spf_policy": "-all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "quarantine"
+          },
+          "frecuencia": 2
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 1,
+            "spf_configurado": true,
+            "spf_policy": "otro",
+            "dmarc_configurado": false,
+            "dmarc_policy": "ausente"
+          },
+          "frecuencia": 2
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 1,
+            "spf_configurado": true,
+            "spf_policy": "otro",
+            "dmarc_configurado": true,
+            "dmarc_policy": "quarantine"
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 1,
+            "spf_configurado": true,
+            "spf_policy": "~all",
+            "dmarc_configurado": false,
+            "dmarc_policy": "ausente"
+          },
+          "frecuencia": 7
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 1,
+            "spf_configurado": true,
+            "spf_policy": "~all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "none"
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 1,
+            "spf_configurado": true,
+            "spf_policy": "~all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "reject"
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 2,
+            "spf_configurado": true,
+            "spf_policy": "-all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "quarantine"
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 2,
+            "spf_configurado": true,
+            "spf_policy": "~all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "none"
+          },
+          "frecuencia": 5
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 2,
+            "spf_configurado": true,
+            "spf_policy": "~all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "quarantine"
+          },
+          "frecuencia": 2
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 3,
+            "spf_configurado": true,
+            "spf_policy": "~all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "reject"
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 5,
+            "spf_configurado": true,
+            "spf_policy": "?all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "none"
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 5,
+            "spf_configurado": true,
+            "spf_policy": "~all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "none"
+          },
+          "frecuencia": 2
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 6,
+            "spf_configurado": true,
+            "spf_policy": "~all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "none"
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": false,
+            "spf_microsoft_detectado": true,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 2,
+            "spf_configurado": true,
+            "spf_policy": "-all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "none"
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": true,
+            "spf_microsoft_detectado": false,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 1,
+            "spf_configurado": true,
+            "spf_policy": "~all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "quarantine"
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": true,
+            "spf_microsoft_detectado": true,
+            "autodiscover_microsoft": false,
+            "num_registros_mx": 1,
+            "spf_configurado": true,
+            "spf_policy": "-all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "none"
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": true,
+            "spf_microsoft_detectado": true,
+            "autodiscover_microsoft": true,
+            "num_registros_mx": 1,
+            "spf_configurado": true,
+            "spf_policy": "-all",
+            "dmarc_configurado": false,
+            "dmarc_policy": "ausente"
+          },
+          "frecuencia": 2
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": true,
+            "spf_microsoft_detectado": true,
+            "autodiscover_microsoft": true,
+            "num_registros_mx": 1,
+            "spf_configurado": true,
+            "spf_policy": "-all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "none"
+          },
+          "frecuencia": 5
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": true,
+            "spf_microsoft_detectado": true,
+            "autodiscover_microsoft": true,
+            "num_registros_mx": 1,
+            "spf_configurado": true,
+            "spf_policy": "-all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "quarantine"
+          },
+          "frecuencia": 2
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": true,
+            "spf_microsoft_detectado": true,
+            "autodiscover_microsoft": true,
+            "num_registros_mx": 1,
+            "spf_configurado": true,
+            "spf_policy": "~all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "none"
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": true,
+            "spf_microsoft_detectado": true,
+            "autodiscover_microsoft": true,
+            "num_registros_mx": 2,
+            "spf_configurado": true,
+            "spf_policy": "~all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "quarantine"
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": true,
+            "spf_microsoft_detectado": true,
+            "autodiscover_microsoft": true,
+            "num_registros_mx": 5,
+            "spf_configurado": true,
+            "spf_policy": "-all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "reject"
+          },
+          "frecuencia": 1
+        },
+        {
+          "valores": {
+            "mx_microsoft_detectado": true,
+            "spf_microsoft_detectado": true,
+            "autodiscover_microsoft": true,
+            "num_registros_mx": 6,
+            "spf_configurado": true,
+            "spf_policy": "-all",
+            "dmarc_configurado": true,
+            "dmarc_policy": "none"
+          },
+          "frecuencia": 1
+        }
+      ]
+    },
+    "cloud": {
+      "p_cloud": 0.809,
+      "p_ofimatica_si_cloud": 0.935,
+      "proveedores_ancla_cloud": [
+        "M365",
+        "Google"
+      ],
+      "tamano_fuente": "250+ personas ocupadas",
+      "periodo": 2025
+    },
+    "seguridad": {
+      "categorias": {
+        "Ninguno": "Ninguno",
+        "Proofpoint": "Proofpoint",
+        "Competidor": "Desconocido",
+        "Hornetsecurity": "Hornetsecurity"
+      },
+      "valor_ausente": "Ninguno",
+      "proveedor_propio": "Hornetsecurity"
+    },
+    "tasas": {
+      "nace_por_sector": {
+        "Industria": "C-E",
+        "Comercio": "G",
+        "Construcción": "F",
+        "Hostelería": "I",
+        "Transporte y Almacenamiento": "H"
+      },
+      "nace_para_resto_servicios_por_division": {
+        "58": "J",
+        "59": "J",
+        "60": "J",
+        "61": "J",
+        "62": "J",
+        "63": "J",
+        "68": "L",
+        "69": "M",
+        "70": "M",
+        "71": "M",
+        "72": "M",
+        "73": "M",
+        "74": "M",
+        "75": "M",
+        "77": "N",
+        "78": "N",
+        "79": "N",
+        "80": "N",
+        "81": "N",
+        "82": "N"
+      },
+      "por_sector": {
+        "tasa_adopcion_cloud_sector": {
+          "C-F": 0.3797,
+          "C-E": 0.4011,
+          "C": 0.3974,
+          "C10-S951_X_K": 0.4165,
+          "C10-C18": 0.3496,
+          "C10-C12": 0.3536,
+          "C13-C15": 0.2933,
+          "C16-C18": 0.3885,
+          "C19-C23": 0.4685,
+          "C19": 1.0,
+          "C20": 0.5445,
+          "C21": 0.9388,
+          "C22_C23": 0.4103,
+          "C24_C25": 0.3776,
+          "C26-C33": 0.4439,
+          "C27_C28": 0.4672,
+          "C27": 0.5615,
+          "C28": 0.439,
+          "C29_C30": 0.4664,
+          "C31-C33": 0.4067,
+          "D_E": 0.4646,
+          "E": 0.4472,
+          "F": 0.3482,
+          "G": 0.4559,
+          "G45-S951_X_K": 0.4403,
+          "G45": 0.3697,
+          "G46": 0.5468,
+          "G47": 0.3327,
+          "H": 0.3748,
+          "I": 0.262,
+          "I55": 0.5168,
+          "J": 0.7741,
+          "J62_J63": 0.814,
+          "L_M": 0.5745,
+          "L": 0.6053,
+          "L68": 0.6053,
+          "M": 0.5711,
+          "M69-M71": 0.5646,
+          "M73-M75": 0.5417,
+          "N77-N82_X_N79": 0.3383,
+          "N": 0.3521,
+          "N79": 0.6379,
+          "S951": 0.6911,
+          "ICT": 0.7648
+        },
+        "tasa_incidentes_sector": {
+          "C-F": 0.1479,
+          "C-E": 0.16,
+          "C": 0.1594,
+          "C10-S951_X_K": 0.1588,
+          "C10-C18": 0.1936,
+          "C10-C12": 0.2254,
+          "C13-C15": 0.1375,
+          "C16-C18": 0.1676,
+          "C19-C23": 0.1753,
+          "C19": 0.0,
+          "C20": 0.1925,
+          "C21": 0.3177,
+          "C22_C23": 0.1592,
+          "C24_C25": 0.1033,
+          "C26-C33": 0.1386,
+          "C27_C28": 0.1806,
+          "C27": 0.1757,
+          "C28": 0.182,
+          "C29_C30": 0.1329,
+          "C31-C33": 0.1022,
+          "D_E": 0.1708,
+          "E": 0.1548,
+          "F": 0.1285,
+          "G": 0.1487,
+          "G45-S951_X_K": 0.1655,
+          "G45": 0.1602,
+          "G46": 0.159,
+          "G47": 0.1254,
+          "H": 0.1294,
+          "I": 0.1557,
+          "I55": 0.2286,
+          "J": 0.266,
+          "J62_J63": 0.2656,
+          "L_M": 0.2201,
+          "L": 0.1315,
+          "L68": 0.1315,
+          "M": 0.2321,
+          "M69-M71": 0.2131,
+          "M73-M75": 0.2878,
+          "N77-N82_X_N79": 0.1234,
+          "N": 0.127,
+          "N79": 0.2158,
+          "S951": 0.2473,
+          "ICT": 0.2643
+        },
+        "tasa_backup_sector": {
+          "C-F": 0.8126,
+          "C-E": 0.8457,
+          "C": 0.8434,
+          "C10-S951_X_K": 0.801,
+          "C10-C18": 0.8158,
+          "C10-C12": 0.836,
+          "C13-C15": 0.6797,
+          "C16-C18": 0.8789,
+          "C19-C23": 0.8719,
+          "C19": 1.0,
+          "C20": 0.9437,
+          "C21": 1.0,
+          "C22_C23": 0.8319,
+          "C24_C25": 0.8405,
+          "C26-C33": 0.8719,
+          "C27_C28": 0.8964,
+          "C27": 0.9291,
+          "C28": 0.8876,
+          "C29_C30": 0.8525,
+          "C31-C33": 0.845,
+          "D_E": 0.8864,
+          "E": 0.8714,
+          "F": 0.7595,
+          "G": 0.8437,
+          "G45-S951_X_K": 0.7938,
+          "G45": 0.8799,
+          "G46": 0.8952,
+          "G47": 0.7371,
+          "H": 0.8168,
+          "I": 0.5652,
+          "I55": 0.8797,
+          "J": 0.9441,
+          "J62_J63": 0.9726,
+          "L_M": 0.9313,
+          "L": 0.9048,
+          "L68": 0.9048,
+          "M": 0.9349,
+          "M69-M71": 0.9393,
+          "M73-M75": 0.9193,
+          "N77-N82_X_N79": 0.6927,
+          "N": 0.6991,
+          "N79": 0.8565,
+          "S951": 0.933,
+          "ICT": 0.9531
+        },
+        "tasa_formacion_ciber_sector": {
+          "C-F": 0.2065,
+          "C-E": 0.2199,
+          "C": 0.2133,
+          "C10-S951_X_K": 0.2523,
+          "C10-C18": 0.1788,
+          "C10-C12": 0.1916,
+          "C13-C15": 0.1361,
+          "C16-C18": 0.1842,
+          "C19-C23": 0.2499,
+          "C19": 1.0,
+          "C20": 0.2358,
+          "C21": 0.5994,
+          "C22_C23": 0.2334,
+          "C24_C25": 0.2231,
+          "C26-C33": 0.2384,
+          "C27_C28": 0.2741,
+          "C27": 0.3673,
+          "C28": 0.2488,
+          "C29_C30": 0.2838,
+          "C31-C33": 0.1937,
+          "D_E": 0.3389,
+          "E": 0.3043,
+          "F": 0.1851,
+          "G": 0.2759,
+          "G45-S951_X_K": 0.2808,
+          "G45": 0.3304,
+          "G46": 0.2989,
+          "G47": 0.2113,
+          "H": 0.2326,
+          "I": 0.2093,
+          "I55": 0.3313,
+          "J": 0.5127,
+          "J62_J63": 0.5868,
+          "L_M": 0.3627,
+          "L": 0.3445,
+          "L68": 0.3445,
+          "M": 0.3652,
+          "M69-M71": 0.39,
+          "M73-M75": 0.2854,
+          "N77-N82_X_N79": 0.1923,
+          "N": 0.1964,
+          "N79": 0.297,
+          "S951": 0.4544,
+          "ICT": 0.4897
+        }
+      },
+      "por_tamano": {
+        "tasa_backup_tamano": 0.9657,
+        "tasa_formacion_ciber_tamano": 0.665,
+        "tasa_incidentes_tamano": 0.3608
+      },
+      "incidentes_por_region": {
+        "Galicia": 0.1891,
+        "Principado de Asturias": 0.1131,
+        "Cantabria": 0.1636,
+        "País Vasco": 0.1416,
+        "Comunidad Foral de Navarra": 0.1485,
+        "La Rioja": 0.2725,
+        "Aragón": 0.1775,
+        "Comunidad de Madrid": 0.1678,
+        "Castilla y León": 0.1461,
+        "Castilla-La Mancha": 0.088,
+        "Extremadura": 0.1136,
+        "Cataluña": 0.1928,
+        "Comunitat Valenciana": 0.1394,
+        "Illes Balears": 0.1087,
+        "Andalucía": 0.1522,
+        "Región de Murcia": 0.133,
+        "Ciudad de Ceuta": 0.0605,
+        "Ciudad de Melilla": 0.0743,
+        "Canarias": 0.1494
+      },
+      "alias_region": {
+        "Asturias": "Principado de Asturias",
+        "Navarra": "Comunidad Foral de Navarra",
+        "Madrid": "Comunidad de Madrid",
+        "Comunidad Valenciana": "Comunitat Valenciana",
+        "Valencia": "Comunitat Valenciana",
+        "Baleares": "Illes Balears",
+        "Islas Baleares": "Illes Balears",
+        "Murcia": "Región de Murcia",
+        "Asturias, Principado de": "Principado de Asturias",
+        "Balears, Illes": "Illes Balears",
+        "Madrid, Comunidad de": "Comunidad de Madrid",
+        "Murcia, Región de": "Región de Murcia",
+        "Navarra,Comunidad Foral de": "Comunidad Foral de Navarra",
+        "Rioja, La": "La Rioja",
+        "Ceuta": "Ciudad de Ceuta",
+        "Melilla": "Ciudad de Melilla"
+      },
+      "aumento_inversion_por_sector": {
+        "Comercio": 0.169,
+        "Hostelería": 0.152,
+        "Industria": 0.229,
+        "Resto de servicios": 0.325,
+        "Construcción": 0.196
+      },
+      "tamano_fuente_sector_y_region": "10+ personas ocupadas; tasas marginales",
+      "tamano_fuente_tamano": "250+ personas ocupadas",
+      "periodo_tic_seguridad": 2024,
+      "periodo_tic_cloud": 2025,
+      "periodo_camara": 2025
+    },
+    "fuentes": {
+      "cnae": "https://www.ine.es/jaxiT3/Tabla.htm?t=39371",
+      "seguridad_por_tamano": "https://ec.europa.eu/eurostat/databrowser/view/isoc_cisce_ra/default/table",
+      "seguridad_por_sector": "https://ec.europa.eu/eurostat/databrowser/view/isoc_cisce_ran2/default/table",
+      "incidentes_por_tamano": "https://ec.europa.eu/eurostat/databrowser/view/isoc_cisce_ic/default/table",
+      "incidentes_por_sector": "https://ec.europa.eu/eurostat/databrowser/view/isoc_cisce_icn2/default/table",
+      "incidentes_por_region": "https://ec.europa.eu/eurostat/databrowser/view/isoc_r_cisce_icn2/default/table",
+      "cloud_por_tamano": "https://ec.europa.eu/eurostat/databrowser/view/isoc_cicce_use/default/table",
+      "cloud_por_sector": "https://ec.europa.eu/eurostat/databrowser/view/isoc_cicce_usen2/default/table",
+      "dns_marco": "https://aetical.com/empresas-asociadas/",
+      "inversion": "https://www.camara.es/no19-observatorio-de-competitividad-empresarial-de-la-camara-de-espana-ciberseguridad"
+    },
+    "limitaciones": [
+      "Los perfiles son sintéticos y reutilizan el patrón conjunto del piloto. Directorio tecnológico sesgado; plantilla y dominio de correo sin verificar.",
+      "Un perfil Microsoft se asigna a filas M365 como restricción de modelado, no como prueba de adopción ni de Windows.",
+      "Las tasas sectoriales y regionales son marginales. Una correspondencia ausente queda vacía.",
+      "Se conservan los supuestos originales de Windows y NIS2 como variables sintéticas de partida.",
+      "MTA-STS, correo cloud de pago y anexo NIS2 siguen sin calibrar."
+    ]
+  }
+}

@@ -12,3 +12,4 @@ ipykernel
 pytest
 httpx
 requests
+faker
