@@ -8,3 +8,5 @@ dist/
 .ipynb_checkpoints/
 data/raw/*
 !data/raw/.gitkeep
+notebooks/stats_datos_sinteticos/stats_datos_sinteticos/datos_brutos/*
+notebooks/generador_datos_git/generador_datos_git/empresas_sinteticas.csv
