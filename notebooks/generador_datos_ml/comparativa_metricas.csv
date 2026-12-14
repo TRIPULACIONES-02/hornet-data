@@ -1,0 +1,55 @@
+tipo,objetivo,métrica,antes,después
+Clasificación,tiene_backup,AUC,0.5249217958483394,0.775723386379569
+Clasificación,tiene_backup,PR-AUC (clase a vender),0.11002760650129498,0.34412245392678775
+Clasificación,tiene_backup,PR-AUC azar,0.09720930232558139,0.10023255813953488
+Clasificación,tiene_backup,Accuracy,0.6734883720930233,0.8220930232558139
+Clasificación,tiene_backup,Balanced acc.,0.5352442508547609,0.6836256903136898
+Clasificación,tiene_backup,Precision,0.11782945736434108,0.2842377260981912
+Clasificación,tiene_backup,Recall,0.36363636363636365,0.5104408352668214
+Clasificación,tiene_backup,F1,0.17798594847775176,0.3651452282157676
+Clasificación,tiene_backup,Log loss,0.36141976843085694,0.29569785962140127
+Clasificación,tiene_backup,Log loss azar,0.3189075543348739,0.3255936555953748
+Clasificación,tiene_backup,Brier,0.09319941242367423,0.08071920490712314
+Clasificación,tiene_backup,Brier azar,0.08775965386695513,0.09018599242833965
+Clasificación,formacion_ciber,AUC,0.5029431932318628,0.7324061354518179
+Clasificación,formacion_ciber,PR-AUC (clase a vender),0.448989753485839,0.7155889462012696
+Clasificación,formacion_ciber,PR-AUC azar,0.44,0.4846511627906977
+Clasificación,formacion_ciber,Accuracy,0.4434883720930233,0.626046511627907
+Clasificación,formacion_ciber,Balanced acc.,0.497451676230746,0.633539794341623
+Clasificación,formacion_ciber,Precision,0.4386780905752754,0.5747957259585167
+Clasificación,formacion_ciber,Recall,0.9471458773784355,0.8776391554702495
+Clasificación,formacion_ciber,F1,0.5996319223690815,0.6946448917584505
+Clasificación,formacion_ciber,Log loss,0.7332603834242747,0.621819626752529
+Clasificación,formacion_ciber,Log loss azar,0.6859298002523729,0.6926759329231591
+Clasificación,formacion_ciber,Brier,0.2665266744892194,0.21351767772193445
+Clasificación,formacion_ciber,Brier azar,0.2464,0.24976441319632237
+Clasificación,incidente_previo,AUC,0.4938086705356904,0.6333888661587597
+Clasificación,incidente_previo,PR-AUC (clase a vender),0.06361216349840657,0.09912423409941555
+Clasificación,incidente_previo,PR-AUC azar,0.06255813953488372,0.06488372093023256
+Clasificación,incidente_previo,Accuracy,0.11651162790697675,0.7467441860465116
+Clasificación,incidente_previo,Balanced acc.,0.5062259127449995,0.5844009808719277
+Clasificación,incidente_previo,Precision,0.06333498268184068,0.10755813953488372
+Clasificación,incidente_previo,Recall,0.9516728624535316,0.3978494623655914
+Clasificación,incidente_previo,F1,0.11876594757596845,0.16933638443935928
+Clasificación,incidente_previo,Log loss,0.2852925379761456,0.26981536733737915
+Clasificación,incidente_previo,Log loss azar,0.23394907464951661,0.24019897173697938
+Clasificación,incidente_previo,Brier,0.06244418915371944,0.06333690227268245
+Clasificación,incidente_previo,Brier azar,0.05864461871281773,0.06067382368848025
+Regresión,y_backup,R2,0.05582098580318873,0.17237836059785594
+Regresión,y_backup,MAE,12.873803359439108,11.502033635304205
+Regresión,y_backup,MAE azar,12.465311247836256,12.444346796097218
+Regresión,y_backup,RMSE,20.57823221806764,19.029761656302753
+Regresión,y_backup,Spearman (orden),0.37833741290367046,0.3922460436398375
+Regresión,y_backup,Top-20% acierto,0.2558139534883721,0.36627906976744184
+Regresión,y_awareness,R2,-0.08849338555630926,0.15633988885392147
+Regresión,y_awareness,MAE,37.03290833003323,29.735654048362413
+Regresión,y_awareness,MAE azar,36.992384259289544,37.68948744509508
+Regresión,y_awareness,RMSE,38.93592192845482,34.68653968672653
+Regresión,y_awareness,Spearman (orden),0.12735974889817148,0.5027335190832772
+Regresión,y_awareness,Top-20% acierto,0.26976744186046514,0.49767441860465117
+Regresión,y_lead_score,R2,0.9085962238742152,0.9336198906785697
+Regresión,y_lead_score,MAE,5.097613494616126,4.039639311291777
+Regresión,y_lead_score,MAE azar,22.764066227821285,22.53044254480725
+Regresión,y_lead_score,RMSE,7.504817236173895,6.388436737850054
+Regresión,y_lead_score,Spearman (orden),0.8588365572358436,0.8815160724513111
+Regresión,y_lead_score,Top-20% acierto,0.5755813953488372,0.6523255813953488
