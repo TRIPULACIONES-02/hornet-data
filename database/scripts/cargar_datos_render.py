@@ -1,3 +1,4 @@
+
 from pathlib import Path
 from decimal import Decimal
 
@@ -22,13 +23,15 @@ from conexion_render import engine
 
 BASE_DIR = Path(__file__).resolve().parents[1]
 
-CSV_PATH = BASE_DIR / "data" / "empresas_postgresql.csv"
+CSV_PATH = BASE_DIR / "data" / "empresas_postgresql_hash.csv"
+
+
+TABLE_NAME = "empresas"
 
 if not CSV_PATH.is_file():
     raise FileNotFoundError(
         f"No se encuentra el archivo: {CSV_PATH}"
     )
-
 
 # ==================================================
 # 2. CARGA DEL DATASET
@@ -44,6 +47,7 @@ print("=" * 60)
 print("CARGA DE DATOS - HORNETSECURITY")
 print("=" * 60)
 
+print("Archivo de origen:", CSV_PATH.name)
 print("Dataset cargado:", df.shape)
 
 
@@ -51,8 +55,22 @@ print("Dataset cargado:", df.shape)
 # 3. VALIDACIÓN INICIAL
 # ==================================================
 
-assert df.shape == (5000, 56), (
+assert df.shape == (5000, 57), (
     "Las dimensiones del dataset no son correctas"
+)
+
+assert df["hash_pk"].str.strip().ne("").all(), (
+    "Existen hashes vacíos"
+)
+
+assert df["hash_pk"].is_unique, (
+    "Existen hashes duplicados"
+)
+
+assert df["hash_pk"].str.fullmatch(
+    r"[a-fA-F0-9]{64}"
+).fillna(False).all(), (
+    "Existen hashes con formato incorrecto"
 )
 
 assert df["empresa_id"].str.strip().ne("").all(), (
@@ -68,6 +86,9 @@ assert df["dataset_split"].value_counts().to_dict() == {
     "test": 700
 }, "La partición original no coincide"
 
+print("Hashes únicos:", df["hash_pk"].nunique())
+print("Identificadores únicos:", df["empresa_id"].nunique())
+print("Dataset preparado:", df.shape)
 print("Validación inicial correcta")
 
 
@@ -129,8 +150,15 @@ columnas_requeridas = (
     + columnas_economicas
     + columnas_booleanas
     + columnas_decimales
-    + ["empresa_id", "dominio", "sector",
-       "ccaa", "cnae_code", "dataset_split"]
+    + [
+        "hash_pk",
+        "empresa_id",
+        "dominio",
+        "sector",
+        "ccaa",
+        "cnae_code",
+        "dataset_split"
+    ]
 )
 
 columnas_ausentes = set(columnas_requeridas) - set(df.columns)
@@ -146,6 +174,7 @@ if columnas_ausentes:
 # ==================================================
 
 # Por defecto, las columnas se almacenan como texto.
+# Se conserva hash_pk, empresa_id y cnae_code como texto.
 
 tipos_sql = {
     col: Text()
@@ -311,7 +340,22 @@ for col in columnas_y:
         f"Valores fuera de rango en {col}"
     )
 
-assert df["y_lead_score"].isna().sum() == 100
+# Comprobar los valores nulos de las seis etiquetas.
+
+nulos_esperados = {
+    "y_compatibilidad": 35,
+    "y_email_security": 100,
+    "y_backup": 0,
+    "y_awareness": 0,
+    "y_dmarc": 100,
+    "y_lead_score": 100
+}
+
+for col, cantidad in nulos_esperados.items():
+
+    assert df[col].isna().sum() == cantidad, (
+        f"Número de valores nulos incorrecto en {col}"
+    )
 
 assert df["y_lead_score"].notna().sum() == 4900
 
@@ -319,7 +363,22 @@ assert df["cnae_code"].str.fullmatch(
     r"\d{3}"
 ).fillna(False).all()
 
+assert len(columnas_faltantes) == 6
+
 assert df[columnas_faltantes].notna().all().all()
+
+# Comprobar la disponibilidad de las etiquetas por partición.
+
+scores_por_particion = (
+    df.groupby("dataset_split")["y_lead_score"]
+    .count()
+    .to_dict()
+)
+
+assert scores_por_particion == {
+    "train": 4200,
+    "test": 700
+}, "La distribución de etiquetas no coincide"
 
 print("\nEtiquetas y trazabilidad verificadas")
 
@@ -330,10 +389,10 @@ print("\nEtiquetas y trazabilidad verificadas")
 
 inspector = inspect(engine)
 
-if inspector.has_table("empresas", schema="public"):
+if inspector.has_table(TABLE_NAME, schema="public"):
 
     raise RuntimeError(
-        "La tabla empresas ya existe. "
+        f"La tabla {TABLE_NAME} ya existe. "
         "Se cancela la carga para evitar sobrescribir datos."
     )
 
@@ -347,7 +406,7 @@ print("\nConectando con PostgreSQL...")
 with engine.begin() as conn:
 
     df.to_sql(
-        name="empresas",
+        name=TABLE_NAME,
         con=conn,
         schema="public",
         if_exists="fail",
@@ -356,26 +415,29 @@ with engine.begin() as conn:
         chunksize=500
     )
 
-    print("Tabla empresas creada")
+    print(f"Tabla {TABLE_NAME} creada")
 
-
-    # Crear clave primaria.
+    # Crear nueva clave primaria.
+    # Mantener empresa_id como identificador único.
 
     conn.execute(text("""
         ALTER TABLE public.empresas
-        ADD PRIMARY KEY (empresa_id)
+        ADD PRIMARY KEY (hash_pk),
+        ALTER COLUMN empresa_id SET NOT NULL,
+        ADD CONSTRAINT uq_empresas_empresa_id
+        UNIQUE (empresa_id),
+        ADD CONSTRAINT check_empresas_formato
+        CHECK (hash_pk ~ '^[a-fA-F0-9]{64}$')
     """))
-
 
     # Proteger la partición original.
 
     conn.execute(text("""
         ALTER TABLE public.empresas
         ALTER COLUMN dataset_split SET NOT NULL,
-        ADD CONSTRAINT check_dataset_split
+        ADD CONSTRAINT check_empresas_dataset_split
         CHECK (dataset_split IN ('train', 'test'))
     """))
-
 
     # Crear índices.
 
@@ -408,7 +470,6 @@ with engine.begin() as conn:
 
     assert total == 5000
 
-
     total_columnas = conn.execute(text("""
         SELECT COUNT(*)
         FROM information_schema.columns
@@ -416,8 +477,30 @@ with engine.begin() as conn:
           AND table_name = 'empresas'
     """)).scalar_one()
 
-    assert total_columnas == 56
+    assert total_columnas == 57
 
+    hashes_unicos = conn.execute(text("""
+        SELECT COUNT(DISTINCT hash_pk)
+        FROM public.empresas
+    """)).scalar_one()
+
+    assert hashes_unicos == 5000
+
+    ids_unicos = conn.execute(text("""
+        SELECT COUNT(DISTINCT empresa_id)
+        FROM public.empresas
+    """)).scalar_one()
+
+    assert ids_unicos == 5000
+
+    hashes_invalidos = conn.execute(text("""
+        SELECT COUNT(*)
+        FROM public.empresas
+        WHERE hash_pk IS NULL
+           OR hash_pk !~ '^[a-fA-F0-9]{64}$'
+    """)).scalar_one()
+
+    assert hashes_invalidos == 0
 
     distribucion = conn.execute(text("""
         SELECT dataset_split, COUNT(*)
@@ -431,14 +514,12 @@ with engine.begin() as conn:
         "test": 700
     }
 
-
     scores_disponibles = conn.execute(text("""
         SELECT COUNT(y_lead_score)
         FROM public.empresas
     """)).scalar_one()
 
     assert scores_disponibles == 4900
-
 
     scores_nulos = conn.execute(text("""
         SELECT COUNT(*)
@@ -448,6 +529,16 @@ with engine.begin() as conn:
 
     assert scores_nulos == 100
 
+    scores_por_particion_sql = conn.execute(text("""
+        SELECT dataset_split, COUNT(y_lead_score)
+        FROM public.empresas
+        GROUP BY dataset_split
+    """)).fetchall()
+
+    assert dict(scores_por_particion_sql) == {
+        "train": 4200,
+        "test": 700
+    }
 
     mx_desconocidos = conn.execute(text("""
         SELECT COUNT(*)
@@ -457,7 +548,6 @@ with engine.begin() as conn:
 
     assert mx_desconocidos == 100
 
-
     mx_imputados = conn.execute(text("""
         SELECT COUNT(*)
         FROM public.empresas
@@ -465,6 +555,12 @@ with engine.begin() as conn:
     """)).scalar_one()
 
     assert mx_imputados == 100
+
+    base_de_datos = conn.execute(text("""
+        SELECT current_database()
+    """)).scalar_one()
+
+
 
 
 # ==================================================
@@ -475,11 +571,15 @@ print("\n" + "=" * 60)
 print("CARGA COMPLETADA CORRECTAMENTE")
 print("=" * 60)
 
-print("Servidor:", engine.url.host)
-print("Base de datos:", engine.url.database)
-print("Tabla: public.empresas")
+print("Archivo de origen:", CSV_PATH.name)
+print("Base de datos:", base_de_datos)
+print("Tabla:", f"public.{TABLE_NAME}")
+print("Clave primaria: hash_pk")
 print("Empresas importadas:", total)
 print("Columnas:", total_columnas)
+print("Hashes únicos:", hashes_unicos)
+print("Identificadores únicos:", ids_unicos)
+print("Hashes inválidos:", hashes_invalidos)
 print("Lead scores disponibles:", scores_disponibles)
 print("Lead scores nulos:", scores_nulos)
 print("Señales MX Microsoft desconocidas:", mx_desconocidos)
@@ -489,6 +589,12 @@ print("\nDistribución del dataset:")
 
 for conjunto, cantidad in distribucion:
     print(f"  {conjunto}: {cantidad}")
+
+print("\nLead scores disponibles por partición:")
+
+for conjunto, cantidad in scores_por_particion_sql:
+    print(f"  {conjunto}: {cantidad}")
+
 
 print("\nTodas las validaciones superadas")
 
