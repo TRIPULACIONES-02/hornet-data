@@ -14,6 +14,25 @@ Utiliza un modelo de Machine Learning entrenado y serializado en formato `.pkl`:
 
 La API carga el modelo automáticamente al arrancar.
 
+### Trazabilidad del modelo
+
+- **Notebook de referencia:** `notebooks/ml/modelo_lead_score.ipynb`.
+- **Algoritmo seleccionado:** `HistGradientBoostingRegressor`.
+- **Versión de scikit-learn utilizada en la serialización:** `1.9.1`.
+- **Variable objetivo:** `y_lead_score`.
+- **Escala del Lead Score:** 0–100.
+- **Datos de entrenamiento:** dataset sintético.
+
+Los archivos `ml_api/models/modelo_lead_score.pkl` y
+`notebooks/ml/modelo_lead_score.joblib` contienen el mismo
+modelo, verificado mediante SHA256 el 16/12/2026.
+
+SHA256:
+`72badd4636161c069a8893dfd9557b98e65ffc40f5e79653781722dad0da7f5c`
+
+Random Forest se conserva exclusivamente como modelo
+comparativo en los notebooks experimentales.
+
 ## 2. URLs
 
 | Entorno | URL |
@@ -218,6 +237,13 @@ La API estará disponible en:
 - API: http://localhost:8001
 - Swagger: http://localhost:8001/docs
 - ReDoc: http://localhost:8001/redoc
+
+**macOS / Linux:**
+
+```bash
+source .venv/bin/activate
+python -m uvicorn ml_api.main:app --reload --port 8001
+```
 
 ## 7. Despliegue
 
