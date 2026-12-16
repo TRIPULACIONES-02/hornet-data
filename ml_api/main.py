@@ -2,6 +2,8 @@ import pandas as pd
 from fastapi import FastAPI
 from ml_api.services.model_loader import load_model
 from ml_api.schemas import LeadScoreInput
+from ml_api.security import verify_api_key
+from fastapi import Depends
 
 # Cargamos el modelo al iniciar la API
 model = load_model()
@@ -32,7 +34,7 @@ def health_check():
 
 
 @app.get("/model/info")
-def model_info():
+def model_info(api_key: str = Depends(verify_api_key)):
     return {
         "model_type": type(model.named_steps["m"]).__name__,
         "pipeline_steps": list(model.named_steps.keys()),
@@ -42,7 +44,8 @@ def model_info():
 
 
 @app.post("/predict")
-def predict_lead_score(datos: LeadScoreInput):
+@app.post("/predict")
+def predict_lead_score(datos: LeadScoreInput,api_key: str = Depends(verify_api_key)):
 
     # Convertimos los datos recibidos en un diccionario
     datos_empresa = datos.model_dump()
