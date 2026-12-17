@@ -5,14 +5,12 @@
 
 
 -- 1. Identificación de la base de datos
-
 SELECT
     current_database() AS base_de_datos,
     current_user AS usuario;
 
 
 -- 2. Validación general del dataset
-
 SELECT
     COUNT(*) AS total_empresas,
     COUNT(DISTINCT hash_pk) AS hashes_unicos,
@@ -33,7 +31,6 @@ FROM public.empresas;
 
 
 -- 3. Número de columnas
-
 SELECT COUNT(*) AS total_columnas
 FROM information_schema.columns
 WHERE table_schema = 'public'
@@ -41,7 +38,6 @@ WHERE table_schema = 'public'
 
 
 -- 4. Distribución de entrenamiento y prueba
-
 SELECT
     dataset_split,
     COUNT(*) AS empresas,
@@ -53,7 +49,6 @@ ORDER BY dataset_split;
 
 
 -- 5. Comprobación de la clave primaria
-
 SELECT
     conname AS restriccion,
     pg_get_constraintdef(oid) AS definicion
@@ -63,7 +58,6 @@ WHERE conrelid = 'public.empresas'::regclass
 
 
 -- 6. Valores nulos de las etiquetas
-
 SELECT
     COUNT(*) - COUNT(y_compatibilidad)
         AS compatibilidad_nulos,
@@ -82,7 +76,6 @@ FROM public.empresas;
 
 -- 7. Huella digital del dataset
 -- Permite comparar PostgreSQL local y Render.
-
 SELECT
     current_database() AS base_de_datos,
     COUNT(*) AS total_empresas,
@@ -97,7 +90,6 @@ FROM public.empresas AS e;
 
 -- 8. Comprobación de la tabla de respaldo
 -- Disponible en las bases de datos migradas.
-
 SELECT
     to_regclass('public.empresas_backup')
     IS NOT NULL AS backup_disponible;

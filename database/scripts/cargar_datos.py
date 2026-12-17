@@ -1,19 +1,7 @@
-
 from pathlib import Path
 from decimal import Decimal
-
 import pandas as pd
-
-from sqlalchemy import (
-    text,
-    Text,
-    Integer,
-    Boolean,
-    Float,
-    Numeric,
-    inspect
-)
-
+from sqlalchemy import (text, Text, Integer, Boolean, Float, Numeric, inspect)
 from conexion_bbdd import engine
 
 
@@ -24,7 +12,6 @@ from conexion_bbdd import engine
 BASE_DIR = Path(__file__).resolve().parents[1]
 
 CSV_PATH = BASE_DIR / "data" / "empresas_postgresql_hash.csv"
-
 
 TABLE_NAME = "empresas"
 
@@ -37,11 +24,7 @@ if not CSV_PATH.is_file():
 # 2. CARGA DEL DATASET
 # ==================================================
 
-df = pd.read_csv(
-    CSV_PATH,
-    dtype=str,
-    keep_default_na=False
-)
+df = pd.read_csv(CSV_PATH, dtype=str, keep_default_na=False)
 
 print("=" * 60)
 print("CARGA DE DATOS - HORNETSECURITY")
@@ -189,11 +172,7 @@ tipos_sql = {
 # Los valores vacíos se convierten en nulos.
 # No se modifican los archivos CSV originales.
 
-df = df.replace(
-    r"^\s*$",
-    None,
-    regex=True
-)
+df = df.replace(r"^\s*$", None, regex=True)
 
 
 # ==================================================
@@ -276,7 +255,6 @@ print("\nConversión de variables booleanas:")
 for col in columnas_booleanas:
 
     # Normalizar mayúsculas y espacios.
-
     valores = (
         df[col]
         .astype("string")
@@ -285,14 +263,12 @@ for col in columnas_booleanas:
     )
 
     # Convertir estados desconocidos en nulos.
-
     valores = valores.mask(
         valores.isin(valores_desconocidos),
         pd.NA
     )
 
     # Detectar valores inesperados.
-
     invalidos = valores[
         valores.notna()
         & ~valores.isin(mapa_booleanos)
@@ -308,7 +284,6 @@ for col in columnas_booleanas:
         )
 
     # Convertir a booleano nullable.
-
     df[col] = valores.map(
         mapa_booleanos
     ).astype("boolean")
@@ -341,7 +316,6 @@ for col in columnas_y:
     )
 
 # Comprobar los valores nulos de las seis etiquetas.
-
 nulos_esperados = {
     "y_compatibilidad": 35,
     "y_email_security": 100,
@@ -368,7 +342,6 @@ assert len(columnas_faltantes) == 6
 assert df[columnas_faltantes].notna().all().all()
 
 # Comprobar la disponibilidad de las etiquetas por partición.
-
 scores_por_particion = (
     df.groupby("dataset_split")["y_lead_score"]
     .count()
@@ -431,7 +404,6 @@ with engine.begin() as conn:
     """))
 
     # Proteger la partición original.
-
     conn.execute(text("""
         ALTER TABLE public.empresas
         ALTER COLUMN dataset_split SET NOT NULL,
@@ -440,7 +412,6 @@ with engine.begin() as conn:
     """))
 
     # Crear índices.
-
     conn.execute(text("""
         CREATE INDEX idx_empresas_dominio
         ON public.empresas (dominio)
