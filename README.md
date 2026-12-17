@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
-  <img src="assets/logo.png" alt="Spearhead" width="520">
+  <source media="(prefers-color-scheme: dark)" srcset="./img/logo-dark.png">
+  <img src="./img/logo.png" alt="Spearhead" width="520">
 </picture>
 
 ### Hornet Data · Del dominio de una empresa a un lead priorizado
