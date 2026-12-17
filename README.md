@@ -1,19 +1,17 @@
-[Uploading README.md…]()
 <div align="center">
 
-```text
- __    __
-/  \__/  \__     H O R N E T   D A T A
-\__/  \__/  \    ----------------------------------------
-/  \__/  \__/    Del dominio de una empresa a un lead
-\__/  \__/       priorizado
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+  <img src="assets/logo.png" alt="Spearhead" width="520">
+</picture>
+
+### Hornet Data · Del dominio de una empresa a un lead priorizado
 
 **Desafío de Tripulaciones · The Bridge · Data Science**
 
 `Python 3.13` &nbsp; `FastAPI` &nbsp; `scikit-learn` &nbsp; `PostgreSQL` &nbsp; `Render`
 
-[01 El reto](#01--el-reto) &nbsp;/&nbsp; [02 Arquitectura](#02--arquitectura) &nbsp;/&nbsp; [03 Forma de trabajo](#03--forma-de-trabajo) &nbsp;/&nbsp; [04 Repositorio](#04--repositorio) &nbsp;/&nbsp; [05 Puesta en marcha](#05--puesta-en-marcha) &nbsp;/&nbsp; [06 Modelo](#06--modelo)
+[01 El reto](#01--el-reto) &nbsp;/&nbsp; [02 Arquitectura](#02--arquitectura) &nbsp;/&nbsp; [03 Forma de trabajo](#03--forma-de-trabajo) &nbsp;/&nbsp; [04 Repositorio](#04--repositorio) &nbsp;/&nbsp; [05 Puesta en marcha](#05--puesta-en-marcha) &nbsp;/&nbsp; [06 Modelo](#06--modelo) &nbsp;/&nbsp; [07 Base de datos](#07--base-de-datos)
 
 </div>
 
@@ -70,7 +68,7 @@ Así se ve una empresa al pasar por el modelo:
 | Consulta por dominio (detección de señales DNS) | Pendiente en este repositorio |
 | Recomendación de productos en la API | Pendiente en este repositorio |
 
-La API recibe las 26 variables ya calculadas, no un dominio. El mapa de calor corresponde a la parte Full Stack.
+La API recibe las 26 variables ya calculadas. El mapa de calor corresponde a la parte Full Stack.
 
 ## 02 · Arquitectura
 
@@ -137,6 +135,13 @@ flowchart LR
     T2 -->|checks en verde| D["Render<br/>despliegue"]
 ```
 
+Cada entorno levanta dos servicios web en Render (región Frankfurt), definidos en [`render.yaml`](render.yaml):
+
+| Servicio | DEV (`develop`) | PRE (`preproduction`) | PRO (`main`) |
+|---|---|---|---|
+| API general (`src.main`) | `hornet-data-dev` | `hornet-data-pre` | `hornet-data-pro` |
+| API de lead score (`ml_api.main`) | `hornet-lead-score-dev` | `hornet-lead-score-pre` | `hornet-lead-score-pro` |
+
 El workflow [`ci.yml`](.github/workflows/ci.yml) se ejecuta en cada Pull Request y cada push hacia `develop`, `preproduction` y `main`: instala Python 3.13 y las dependencias y lanza `pytest`. [`render.yaml`](render.yaml) solo despliega si los checks pasan.
 
 En los servicios de lead score hay que configurar `LEAD_SCORE_API_KEY` en el panel de Render.
@@ -150,26 +155,26 @@ En los servicios de lead score hay que configurar `LEAD_SCORE_API_KEY` en el pan
 ├── notebooks/
 │   ├── stats_datos_sinteticos/   Parámetros a partir de fuentes públicas
 │   ├── generador_datos_ml/       Generador de empresas y comparativa de métricas
-│   ├── generador_datos_git/      Otra versión del generador
 │   ├── manejo_nulls/             Limpieza y partición train/test
 │   ├── eda/                      Análisis exploratorio
 │   ├── id_hashing/               Identificador HMAC-SHA256 por empresa
-│   ├── ml/                       Modelo de lead score
-│   └── machine_learning/         Experimentos con arquitecturas alternativas
+│   └── ml/                       Notebook documentado, modelo entrenado y metadatos
 ├── .github/              Workflow de CI, plantilla de PR y revisores
-├── data/                 Carpetas para datos
+├── data/                 Carpetas para datos (raw/ no se versiona)
 ├── tests/                Pruebas con pytest
+├── .python-version       Versión de Python fijada (3.13)
+├── requirements.txt      Dependencias con versión fijada
 └── render.yaml           Despliegue en Render
 ```
 
 ## 05 · Puesta en marcha
 
-Requisitos: **Python 3.13** y Git.
+Requisitos: **Python 3.13** (la versión exacta está en [`.python-version`](.python-version)) y Git.
 
 ```bash
 git clone https://github.com/TRIPULACIONES-02/hornet-data.git
 cd hornet-data
-git checkout develop
+git checkout preproduction       # o develop para trabajar en lo último
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
@@ -217,6 +222,23 @@ Expone `/`, `/health` e `/info`.
 python notebooks/generador_datos_ml/generar_empresas.py --n 5000 --salida empresas.csv
 ```
 
+| Opción | Por defecto | Para qué |
+|---|---|---|
+| `--n` | el valor de `parametros_generador.json` | Número de empresas a generar desde cero |
+| `--salida` | `empresas_sinteticas.csv` junto al script | CSV de salida |
+| `--parametros` | `parametros_generador.json` junto al script | Parámetros del generador |
+| `--base` | — | CSV original de 18 columnas que se amplía conservando sus valores (no se combina con `--n`) |
+
+### Variables de entorno
+
+Se leen de un archivo `.env` en la raíz del repositorio, que **nunca** se sube a Git.
+
+| Variable | La usa |
+|---|---|
+| `LEAD_SCORE_API_KEY` | API de lead score (cabecera `X-API-Key`) |
+| `HASH_SALT` | [`id_hashing.py`](notebooks/id_hashing/id_hashing.py), para el identificador HMAC-SHA256 |
+| `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`, `DB_NAME` | Scripts de [`database/scripts`](database/scripts) |
+
 ### Tests
 
 ```bash
@@ -235,13 +257,16 @@ El modelo desplegado en la API es un `HistGradientBoostingRegressor` (pipeline d
 | MAE (puntos sobre 100) | 3,87 | 4,76 |
 | RMSE | 6,12 | 7,79 |
 | Spearman | 0,922 | 0,902 |
+| Precisión en el top 20 % | 63,1 % | — |
+
+Entrenado con 4.200 empresas y 26 variables (10 categóricas y 16 numéricas). Hiperparámetros principales: `learning_rate=0.03`, `max_iter=200`, `max_leaf_nodes=15`, `min_samples_leaf=40`, `l2_regularization=0.1`. La lista completa está en [`modelo_lead_score_meta.json`](notebooks/ml/modelo_lead_score_meta.json) y el proceso, en el [notebook documentado](notebooks/ml/modelo_lead_score_v2_documentado.ipynb).
 
 Cómo interpretarlo:
 
 - El score sirve para **ordenar** empresas. No es una probabilidad de compra.
-- La etiqueta es sintética, así que las métricas miden lo bien que el modelo reproduce esa puntuación simulada, no su acierto comercial.
+- La etiqueta es sintética, así que las métricas miden lo bien que el modelo reproduce esa puntuación simulada.
 
-## Base de datos
+## 07 · Base de datos
 
 PostgreSQL, en local o en Render, con la tabla `public.empresas` (5.000 empresas). La configuración y la carga se explican en [`database/README.md`](database/README.md).
 
@@ -251,4 +276,26 @@ Crea tu rama desde `develop`, abre la Pull Request y completa la plantilla. Guí
 
 ## Equipo
 
-_Pendiente: integrantes por vertical y mentor._
+Mentor: Guillermo Rubio
+
+Data Science: 
+- Ivan López
+- Ameerah Furjun
+- Máxima Milano
+- David Cantolla
+- Jaime Matea
+- Paula Huerga
+
+Full Stack:
+- Alejandro Shinojosa
+- Daniel Lopez
+- Erik Buitrago
+- Julian Muñoz
+
+Ciber Seguridad:
+- Álvaro Benito
+- Jon Iturburuaga
+- Luis Lopez
+- Manuel Garcia
+- Michael Carcelle
+- Sebastián Scuturici 
