@@ -23,6 +23,7 @@ def build_base(parameters, options, count, seed):
     fake.seed_instance(seed)
     names = [fake.unique.company() for _ in range(count)]
     domains, seen = [], set()
+
     for name in names:
         stem = re.sub(r'\s+S\.[A-Za-z.]*$', '', name)
         stem = unicodedata.normalize('NFKD', stem).encode('ascii', 'ignore').decode().lower()
@@ -39,16 +40,20 @@ def build_base(parameters, options, count, seed):
     indices = rng.choice(len(pairs), size=count, p=pairs['peso']/pairs['peso'].sum())
     df['ccaa'] = pairs['ccaa'].to_numpy()[indices]
     df['sector'] = pairs['sector'].to_numpy()[indices]
+
     for column in ('provincia', 'municipio'):
         df[column] = ''
+
     for column in ('lat', 'lon'):
         df[column] = 0.0
+
     for region, indices in df.groupby('ccaa').groups.items():
         towns = pd.DataFrame(parameters['municipios_por_ccaa'][region])
         population = towns['poblacion'].to_numpy(dtype=float)
         sampled = towns.iloc[rng.choice(len(towns), size=len(indices), p=population/population.sum())]
         for column in ('provincia', 'municipio', 'lat', 'lon'):
             df.loc[indices, column] = sampled[column].to_numpy()
+
     for column in ('lat', 'lon'):
         df[column] = (df[column] + rng.normal(0, options['sigma_coordenadas'], count)).round(5)
     employees = np.arange(parameters['empleados_min'], parameters['empleados_max']+1)
@@ -62,11 +67,13 @@ def build_base(parameters, options, count, seed):
     m365_weight = mail_weights.get('M365', 0)/sum(mail_weights.values())
     windows_m365 = options['p_windows_si_m365']
     windows_other = (parameters['p_usa_windows']-m365_weight*windows_m365)/(1-m365_weight) if m365_weight < 1 else windows_m365
+
     if not 0 <= windows_other <= 1:
         raise ValueError('Los parámetros de correo y Windows implican una probabilidad fuera de 0–1.')
     windows = np.where(df['proveedor_correo']=='M365', windows_m365, windows_other)
     df['usa_windows'] = rng.random(count) < windows
     df['competidor_correo'] = choose(rng, parameters['p_competidor_correo'], count)
+
     for name in ('tiene_backup','formacion_ciber','incidente_previo'):
         df[name] = rng.random(count) < parameters['p_'+name]
     df['sector_nis2'] = df['sector'].isin(parameters['sectores_nis2'])
@@ -78,6 +85,7 @@ def stratification_weights(df, parameters, fields):
     counts = Counter(strata)
     targets = {tuple(row[key] for key in fields):row['peso'] for row in parameters['pesos_ccaa_sector']}
     unmatched = counts.keys()-targets.keys()
+
     if unmatched:
         raise ValueError(f'Cruces CCAA × sector sin peso en JSON: {sorted(unmatched)}')
     covered = sum(targets[key] for key in counts)
@@ -89,6 +97,7 @@ def allocate_counts(probabilities, count):
     allocated = [int(x) for x in expected]
     remainder = count-sum(allocated)
     order = sorted(range(len(expected)), key=lambda i: expected[i]-allocated[i], reverse=True)
+
     for i in order[:remainder]:
         allocated[i] += 1
     return allocated
@@ -98,9 +107,11 @@ def calibrate(labels, weights, probabilities, allowed, iterations, seed):
     """Improve weighted totals by exchanging labels without changing their counts."""
     rng = random.Random(seed)
     sums = defaultdict(float)
+
     for label, weight in zip(labels, weights):
         sums[label] += weight
     targets = {label:sum(weights)*p for label,p in probabilities.items()}
+
     for _ in range(iterations):
         i,j = rng.randrange(len(labels)),rng.randrange(len(labels))
         a,b = labels[i],labels[j]
@@ -108,6 +119,7 @@ def calibrate(labels, weights, probabilities, allowed, iterations, seed):
         if a==b or change==0 or not allowed(i,b) or not allowed(j,a):
             continue
         error_a,error_b = sums[a]-targets[a],sums[b]-targets[b]
+
         if change*(error_a-error_b+change)<-1e-12:
             labels[i],labels[j] = b,a
             sums[a] += change
@@ -123,6 +135,7 @@ def dns_profiles(df, weights, settings, rng):
     microsoft = {k for k,p in enumerate(profiles) if any(p['valores'][key] is True for key in dns['senales_microsoft'])}
     eligible = {i for i,provider in enumerate(df['proveedor_correo']) if provider==dns['proveedor_compatible']}
     positive = [k for k in microsoft for _ in range(counts[k])]
+
     if len(positive)>len(eligible):
         raise ValueError('La base tiene menos filas M365 que perfiles DNS Microsoft requeridos.')
     remaining = [k for k in range(len(profiles)) if k not in microsoft for _ in range(counts[k])]
@@ -153,6 +166,7 @@ def enrich(df, parameters):
     rng = random.Random(settings['semillas']['ampliacion'])
     columns = settings['columnas_csv']
     overlap = set(columns) & set(df.columns)
+
     if overlap:
         raise ValueError(f'La base ya incluye columnas de ampliación: {sorted(overlap)}')
     extra = pd.DataFrame(index=df.index)
@@ -166,6 +180,7 @@ def enrich(df, parameters):
     extra['competidor_externo_detectado'] = ~vendor.isin([security['valor_ausente'],security['proveedor_propio']])
     extra['hornetsecurity_detectado'] = vendor==security['proveedor_propio']
     dns = dns_profiles(df,weights,settings,rng)
+
     for column in dns:
         extra[column] = dns[column].astype('Int64') if column=='num_registros_mx' else dns[column]
     categories = cloud_profiles(df,weights,settings,rng)
@@ -175,8 +190,10 @@ def enrich(df, parameters):
     nace = df['sector'].map(rates['nace_por_sector'])
     services = df['sector']=='Resto de servicios'
     nace.loc[services] = extra.loc[services,'cnae_code'].str[:2].map(rates['nace_para_resto_servicios_por_division'])
+
     for column,lookup in rates['por_sector'].items():
         extra[column] = nace.map(lookup)
+
     for column,value in rates['por_tamano'].items():
         extra[column] = value
     extra['tasa_incidentes_region'] = df['ccaa'].replace(rates['alias_region']).map(rates['incidentes_por_region'])
@@ -192,6 +209,7 @@ def logit(p):
 def bernoulli_with_mean(base_logit, target, rng):
     """Sample 0/1 so that the average probability equals the target rate (INE)."""
     low, high = -30.0, 30.0
+
     for _ in range(80):
         shift = (low+high)/2
         mean = (1/(1+np.exp(-(base_logit+shift)))).mean()
@@ -221,6 +239,7 @@ def add_maturity(df, parameters):
                 + coef['cloud']*df['usa_cloud'].astype(str).eq('True').astype(float)
                 + rng.normal(0, cfg['ruido'], len(df)))
     maturity = (maturity-maturity.mean())/maturity.std()
+
     for column, rate_column, effect in cfg['necesidades']:
         national = parameters['p_'+column]
         sector_rate = df[rate_column].fillna(national) if rate_column else pd.Series(national, index=df.index)
@@ -237,21 +256,26 @@ def main():
     parser.add_argument('--base',type=Path,help='CSV original opcional de 18 columnas; conserva sus valores y orden.')
     parser.add_argument('--n',type=int,help='Número de filas para generar desde cero.')
     args = parser.parse_args()
+
     if args.base and args.salida.resolve()==args.base.resolve():
         parser.error('La salida debe ser distinta del CSV de entrada.')
+
     if args.base and args.n is not None:
         parser.error('--n solo se aplica al generar desde cero.')
     parameters = json.loads(args.parametros.read_text(encoding='utf-8-sig'))
     settings = parameters['ampliacion_hornetsecurity']
     options = settings['opciones_generacion_original']
     count = options['n'] if args.n is None else args.n
+
     if count < 1:
         parser.error('--n debe ser positivo.')
     df = (pd.read_csv(args.base,dtype=str,keep_default_na=False) if args.base else
           build_base(parameters,options,count,settings['semillas']['generacion_original']))
+    
     if df.empty:
         parser.error('El CSV base está vacío.')
     result = enrich(df,parameters)
+    
     if 'madurez' in parameters:
         result = add_maturity(result,parameters)
     result.to_csv(args.salida,index=False,encoding='utf-8',lineterminator='\r\n')

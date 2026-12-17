@@ -1,53 +1,32 @@
-# ==========================================
-# PYTHON
-# ==========================================
-__pycache__/
+==========================================PYTHON==========================================
+pycache/
 *.pyc
 *.egg-info/
 dist/
 
-# ==========================================
-# ENTORNOS VIRTUALES
-# ==========================================
-.venv/
+==========================================ENTORNOS VIRTUALES==========================================.venv/
 venv/
 
-# ==========================================
-# CREDENCIALES Y VARIABLES DE ENTORNO
-# ==========================================
-.env
+==========================================CREDENCIALES Y VARIABLES DE ENTORNO==========================================.env
 .env.render
 
-# ==========================================
-# ARCHIVOS DE MACOS
-# ==========================================
+==========================================ARCHIVOS DE MACOS==========================================
 .DS_Store
 
-# ==========================================
-# JUPYTER NOTEBOOKS
-# ==========================================
+==========================================JUPYTER NOTEBOOKS==========================================
 .ipynb_checkpoints/
 
-# ==========================================
-# DATOS BRUTOS
-# ==========================================
+==========================================DATOS BRUTOS==========================================
 data/raw/*
 !data/raw/.gitkeep
 
-# ==========================================
-# DATASETS GENERADOS
-# ==========================================
+==========================================DATASETS GENERADOS==========================================
 notebooks/stats_datos_sinteticos/stats_datos_sinteticos/datos_brutos/*
 notebooks/generador_datos_git/generador_datos_git/empresas_sinteticas.csv
 notebooks/manejo_nulls/empresas_sinteticas_limpias_con_y.csv
 notebooks/manejo_nulls/empresas_sinteticas_train.csv
 notebooks/id_hashing/empresas_con_hash.csv
 
-# ==========================================
-# ARCHIVOS TEMPORALES DE POSTGRESQL
-# ==========================================
-*.dump
+==========================================ARCHIVOS TEMPORALES DE POSTGRESQL==========================================*.dump
 *.backup
-
-# Datasets generados para PostgreSQL
-/database/data/*.csv
+Datasets generados para PostgreSQL/database/data/*.csv
