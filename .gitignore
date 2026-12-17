@@ -1,10 +1,53 @@
+# ==========================================
+# PYTHON
+# ==========================================
 __pycache__/
 *.pyc
-.env
-.venv/
-venv/
 *.egg-info/
 dist/
+
+# ==========================================
+# ENTORNOS VIRTUALES
+# ==========================================
+.venv/
+venv/
+
+# ==========================================
+# CREDENCIALES Y VARIABLES DE ENTORNO
+# ==========================================
+.env
+.env.render
+
+# ==========================================
+# ARCHIVOS DE MACOS
+# ==========================================
+.DS_Store
+
+# ==========================================
+# JUPYTER NOTEBOOKS
+# ==========================================
 .ipynb_checkpoints/
+
+# ==========================================
+# DATOS BRUTOS
+# ==========================================
 data/raw/*
 !data/raw/.gitkeep
+
+# ==========================================
+# DATASETS GENERADOS
+# ==========================================
+notebooks/stats_datos_sinteticos/stats_datos_sinteticos/datos_brutos/*
+notebooks/generador_datos_git/generador_datos_git/empresas_sinteticas.csv
+notebooks/manejo_nulls/empresas_sinteticas_limpias_con_y.csv
+notebooks/manejo_nulls/empresas_sinteticas_train.csv
+notebooks/id_hashing/empresas_con_hash.csv
+
+# ==========================================
+# ARCHIVOS TEMPORALES DE POSTGRESQL
+# ==========================================
+*.dump
+*.backup
+
+# Datasets generados para PostgreSQL
+/database/data/*.csv
