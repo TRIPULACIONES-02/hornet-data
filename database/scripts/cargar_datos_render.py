@@ -1,19 +1,7 @@
-
 from pathlib import Path
 from decimal import Decimal
-
 import pandas as pd
-
-from sqlalchemy import (
-    text,
-    Text,
-    Integer,
-    Boolean,
-    Float,
-    Numeric,
-    inspect
-)
-
+from sqlalchemy import (text, Text, Integer, Boolean, Float, Numeric, inspect)
 from conexion_render import engine
 
 
@@ -176,10 +164,7 @@ if columnas_ausentes:
 # Por defecto, las columnas se almacenan como texto.
 # Se conserva hash_pk, empresa_id y cnae_code como texto.
 
-tipos_sql = {
-    col: Text()
-    for col in df.columns
-}
+tipos_sql = {col: Text() for col in df.columns}
 
 
 # ==================================================
@@ -189,11 +174,7 @@ tipos_sql = {
 # Los valores vacíos se convierten en nulos.
 # No se modifican los archivos CSV originales.
 
-df = df.replace(
-    r"^\s*$",
-    None,
-    regex=True
-)
+df = df.replace(r"^\s*$", None, regex=True)
 
 
 # ==================================================
@@ -237,10 +218,7 @@ print("Variables económicas convertidas correctamente")
 
 for col in columnas_decimales:
 
-    df[col] = pd.to_numeric(
-        df[col],
-        errors="raise"
-    )
+    df[col] = pd.to_numeric(df[col], errors="raise")
 
     tipos_sql[col] = Float(53)
 
@@ -276,7 +254,6 @@ print("\nConversión de variables booleanas:")
 for col in columnas_booleanas:
 
     # Normalizar mayúsculas y espacios.
-
     valores = (
         df[col]
         .astype("string")
@@ -285,21 +262,18 @@ for col in columnas_booleanas:
     )
 
     # Convertir estados desconocidos en nulos.
-
     valores = valores.mask(
         valores.isin(valores_desconocidos),
         pd.NA
     )
 
     # Detectar valores inesperados.
-
     invalidos = valores[
         valores.notna()
         & ~valores.isin(mapa_booleanos)
     ]
 
     if not invalidos.empty:
-
         print(f"\nERROR EN COLUMNA: {col}")
         print(invalidos.value_counts())
 
